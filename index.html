@@ -1,0 +1,4986 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1320">
+  <meta
+    name="description"
+    content="Insurance Monday Angebotsplattform – Stellen Sie Ihr Leistungspaket aus Podcast, Audio-Werbung, Reichweite und Thought Leadership modular zusammen."
+  >
+  <meta name="color-scheme" content="dark">
+  <title>Insurance Monday Leistungs-Konfigurator · Der Podcast der Versicherungsbranche</title>
+
+  <link rel="canonical" href="https://angebote.insurancemonday.de/">
+
+  <!-- Open Graph / LinkedIn / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Insurance Monday">
+  <meta property="og:title" content="Insurance Monday Angebotsplattform – Ihr Thema. Im Ohr der Branche.">
+  <meta property="og:description" content="Der reichweitenstärkste Podcast der Versicherungsbranche: Sponsoring, Episoden, Audio-Ads und Fachcontent modular zusammenstellen – transparent kalkuliert, Antwort in 24 h.">
+  <meta property="og:url" content="https://angebote.insurancemonday.de/">
+  <meta property="og:image" content="https://angebote.insurancemonday.de/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Insurance Monday Angebotsplattform – Ihr Thema. Im Ohr der Branche.">
+  <meta name="twitter:description" content="Leistungen des VersicherungsTech Magazins modular zusammenstellen – mit sofortiger Preisübersicht.">
+  <meta name="twitter:image" content="https://angebote.insurancemonday.de/assets/og-image.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%230e1320'/%3E%3Cg%3E%3Crect%20x='14'%20y='40'%20width='9'%20height='20'%20rx='4.5'%20fill='%23ffb547'/%3E%3Crect%20x='29'%20y='28'%20width='9'%20height='44'%20rx='4.5'%20fill='%23ffb547'/%3E%3Crect%20x='44'%20y='16'%20width='9'%20height='68'%20rx='4.5'%20fill='%23ffb547'/%3E%3Crect%20x='59'%20y='30'%20width='9'%20height='40'%20rx='4.5'%20fill='%234f8df7'/%3E%3Crect%20x='74'%20y='42'%20width='9'%20height='16'%20rx='4.5'%20fill='%234f8df7'/%3E%3C/g%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400;1,600&amp;display=swap"
+    rel="stylesheet"
+  >
+
+  <style>
+    /* =========================================================
+       VTM ANGEBOTSPLATTFORM
+       Basiert auf VTM Brand & Design System 4.2
+       Luminous Editorial Edition
+    ========================================================= */
+
+    :root {
+      --c-cobalt-950: #121e39;
+      --c-cobalt-900: #172645;
+      --c-cobalt-800: #203255;
+
+      --c-blue-800: #0e3387;
+      --c-blue-700: #123fa6;
+      --c-blue-600: #2468e8;
+      --c-blue-500: #427ef0;
+      --c-blue-100: #dce8ff;
+      --c-blue-050: #f2f6ff;
+
+      --c-brass-700: #9b7017;
+      --c-brass-600: #b48220;
+      --c-brass-500: #c99b32;
+      --c-brass-300: #e4c36e;
+      --c-brass-100: #f8edcf;
+
+      --c-white: #ffffff;
+      --c-paper: #fbfcfe;
+      --c-paper-blue: #f7f9fd;
+      --c-neutral-100: #edf0f5;
+      --c-neutral-200: #dce1e9;
+      --c-neutral-300: #c7ced9;
+      --c-neutral-500: #6e7888;
+      --c-neutral-700: #3f4958;
+
+      --c-success: #17663a;
+      --c-success-bg: #e8f6ee;
+
+      --surface-page: var(--c-white);
+      --text-primary: var(--c-cobalt-950);
+      --text-secondary: var(--c-neutral-700);
+      --text-muted: var(--c-neutral-500);
+
+      --border-soft: rgb(18 30 57 / 0.10);
+      --border-medium: rgb(18 30 57 / 0.18);
+      --border-electric: rgb(18 63 166 / 0.24);
+      --border-brass: rgb(155 112 23 / 0.26);
+
+      --action: var(--c-blue-700);
+      --action-hover: var(--c-blue-800);
+      --focus: var(--c-blue-600);
+
+      --font-display: "Plus Jakarta Sans", "Aptos Display", "Segoe UI", Arial, sans-serif;
+      --font-body: "Inter", "Aptos", "Segoe UI", Arial, sans-serif;
+      --font-editorial: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+      --font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+
+      --step--1: clamp(0.76rem, 0.73rem + 0.10vw, 0.82rem);
+      --step-0: clamp(1rem, 0.97rem + 0.16vw, 1.08rem);
+      --step-1: clamp(1.18rem, 1.10rem + 0.35vw, 1.38rem);
+      --step-2: clamp(1.45rem, 1.28rem + 0.74vw, 1.88rem);
+      --step-3: clamp(1.86rem, 1.56rem + 1.20vw, 2.56rem);
+      --step-4: clamp(2.35rem, 1.84rem + 2.08vw, 3.55rem);
+      --step-hero: clamp(2.9rem, 1.6rem + 5vw, 6.2rem);
+
+      --content-max: 1200px;
+      --wide-max: 1440px;
+      --nav-height: 76px;
+
+      --space-3: 0.75rem;
+      --space-4: 1rem;
+      --space-5: 1.5rem;
+      --space-6: 2rem;
+      --space-7: 3rem;
+
+      --radius-s: 6px;
+      --radius-m: 12px;
+      --radius-l: 18px;
+      --radius-xl: 24px;
+
+      --shadow-soft:
+        0 1px 2px rgb(18 30 57 / 0.04),
+        0 12px 32px rgb(18 30 57 / 0.055);
+      --glow-electric:
+        0 0 0 1px rgb(18 63 166 / 0.08),
+        0 14px 44px rgb(18 63 166 / 0.13);
+      --glow-brass:
+        0 0 0 1px rgb(155 112 23 / 0.13),
+        0 14px 42px rgb(155 112 23 / 0.13);
+
+      --gradient-brand-deep:
+        linear-gradient(125deg, var(--c-cobalt-950) 0%, #172f64 42%, var(--c-blue-700) 76%, var(--c-blue-600) 100%);
+      --gradient-signature:
+        linear-gradient(135deg, var(--c-brass-300), var(--c-brass-500) 46%, var(--c-brass-700));
+      --gradient-electric-beam:
+        linear-gradient(90deg, transparent 0%, rgb(18 63 166 / 0.08) 18%, rgb(36 104 232 / 0.82) 47%, rgb(255 255 255 / 0.92) 52%, rgb(36 104 232 / 0.44) 59%, transparent 100%);
+      --gradient-hero-atmosphere:
+        radial-gradient(circle at 78% 18%, rgb(36 104 232 / 0.15), transparent 31%),
+        radial-gradient(circle at 92% 68%, rgb(18 63 166 / 0.09), transparent 28%),
+        radial-gradient(circle at 16% 86%, rgb(201 155 50 / 0.065), transparent 25%),
+        linear-gradient(180deg, #f2f6ff 0%, #fafcff 52%, #ffffff 100%);
+
+      --motion-fast: 160ms;
+      --motion-medium: 320ms;
+      --motion-slow: 780ms;
+      --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+      --ease-signal: cubic-bezier(0.22, 1, 0.36, 1);
+
+      --z-nav: 100;
+      --z-bar: 90;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-height) + 24px);
+      background: var(--surface-page);
+    }
+
+    body {
+      min-width: 320px;
+      margin: 0;
+      overflow-x: hidden;
+      color: var(--text-primary);
+      background:
+        linear-gradient(180deg, rgb(18 63 166 / 0.018), transparent 420px),
+        var(--surface-page);
+      font-family: var(--font-body);
+      font-size: var(--step-0);
+      font-weight: 400;
+      line-height: 1.72;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    [hidden] { display: none !important; }
+
+    img, svg { display: block; max-width: 100%; }
+    img { height: auto; }
+    button, input, textarea, select { color: inherit; font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+
+    a {
+      color: var(--action);
+      text-decoration-thickness: 0.08em;
+      text-underline-offset: 0.18em;
+    }
+    a:hover { color: var(--action-hover); }
+
+    p, ul, ol, figure, table { margin-top: 0; }
+
+    h1, h2, h3, h4 {
+      margin-top: 0;
+      color: var(--text-primary);
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+
+    h1 {
+      font-size: var(--step-hero);
+      font-weight: 800;
+      line-height: 0.96;
+      letter-spacing: -0.055em;
+    }
+    h2 { font-size: var(--step-4); }
+    h3 { font-size: var(--step-2); letter-spacing: -0.025em; }
+    h4 { font-size: var(--step-1); letter-spacing: -0.018em; }
+
+    ::selection { color: var(--c-white); background: var(--c-blue-700); }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    [id] { scroll-margin-top: calc(var(--nav-height) + 28px); }
+
+    .wrap {
+      width: min(calc(100% - clamp(2rem, 7vw, 7rem)), var(--content-max));
+      margin-inline: auto;
+    }
+
+    .wrap-wide {
+      width: min(calc(100% - clamp(2rem, 5vw, 5rem)), var(--wide-max));
+      margin-inline: auto;
+    }
+
+    .sr-only {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      z-index: 1000;
+      padding: 0.75rem 1rem;
+      color: var(--c-white);
+      background: var(--c-blue-700);
+      border-radius: var(--radius-s);
+      font-weight: 700;
+      transform: translateY(-180%);
+      transition: transform var(--motion-fast) ease;
+    }
+    .skip-link:focus { color: var(--c-white); transform: translateY(0); }
+
+    .meta, .kicker {
+      margin-bottom: var(--space-3);
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: var(--step--1);
+      font-weight: 600;
+      line-height: 1.45;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      color: var(--action);
+    }
+
+    .kicker::before {
+      content: "";
+      width: 1.9rem;
+      height: 2px;
+      flex: none;
+      background: linear-gradient(90deg, var(--c-blue-700), var(--c-blue-600));
+      box-shadow: 0 0 12px rgb(36 104 232 / 0.25);
+    }
+
+    .lead {
+      max-width: 66ch;
+      color: var(--text-secondary);
+      font-size: var(--step-1);
+      line-height: 1.65;
+      text-wrap: pretty;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: var(--space-4);
+      color: var(--action);
+      font-family: var(--font-mono);
+      font-size: var(--step--1);
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      background: var(--c-blue-600);
+      border: 2px solid var(--c-white);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 4px rgb(36 104 232 / 0.09),
+        0 0 16px rgb(36 104 232 / 0.30);
+    }
+
+    /* ------- Brand Rail ------- */
+
+    .brand-rail {
+      position: relative;
+      height: 4px;
+      overflow: hidden;
+      background: var(--c-cobalt-950);
+    }
+
+    .brand-rail::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg,
+          var(--c-cobalt-950) 0%,
+          var(--c-blue-700) 48%,
+          var(--c-blue-600) 78%,
+          var(--c-brass-500) 96%,
+          var(--c-brass-300) 100%);
+    }
+
+    .brand-rail::after {
+      content: "";
+      position: absolute;
+      top: 0; bottom: 0; left: -28%;
+      width: 24%;
+      background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.88), transparent);
+      filter: blur(2px);
+      opacity: 0;
+      animation: vtm-rail-pass 10s 1.4s ease-in-out infinite;
+    }
+
+    @keyframes vtm-rail-pass {
+      0%, 68% { left: -28%; opacity: 0; }
+      74% { opacity: 0.92; }
+      90% { opacity: 0.42; }
+      100% { left: 108%; opacity: 0; }
+    }
+
+    /* ------- Navigation ------- */
+
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: var(--z-nav);
+      height: var(--nav-height);
+      border-bottom: 1px solid rgb(18 30 57 / 0.08);
+      background: rgb(255 255 255 / 0.90);
+      box-shadow: 0 8px 30px rgb(18 30 57 / 0.035);
+      backdrop-filter: blur(16px) saturate(130%);
+      -webkit-backdrop-filter: blur(16px) saturate(130%);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      gap: var(--space-6);
+    }
+
+    /* Bildmarke: Inline-SVG, keine externe Bildabhängigkeit */
+    .brand-mark {
+      display: block;
+      width: auto;
+      height: 36px;
+      flex: none;
+    }
+
+    .logo-link { gap: 0.6rem; }
+
+    .wordmark-footer + p { margin-top: 1.25rem; }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .footer-brand .brand-mark { height: 44px; }
+
+    /* Wortmarke: selbst gerendert, keine externe Bildabhängigkeit */
+    .wordmark {
+      display: inline-block;
+      color: var(--c-cobalt-950);
+      font-family: var(--font-display);
+      font-size: clamp(1rem, 0.9rem + 0.5vw, 1.22rem);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .wordmark em {
+      margin-left: 0.32ch;
+      color: var(--c-blue-700);
+      font-style: normal;
+    }
+
+    .wordmark-footer {
+      color: var(--c-white);
+      font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.7rem);
+    }
+
+    .wordmark-footer em { color: var(--c-blue-500); }
+
+    .logo-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      flex: none;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(0.75rem, 1.5vw, 1.45rem);
+      min-width: 0;
+      margin: 0;
+      padding: 0.5rem 0;
+      overflow-x: auto;
+      list-style: none;
+      scrollbar-width: thin;
+      scrollbar-color: var(--c-blue-100) transparent;
+    }
+
+    .nav-links li { flex: none; }
+
+    .nav-links a {
+      position: relative;
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.055em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: color var(--motion-fast) ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      right: 0; bottom: 5px; left: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--c-blue-700), var(--c-blue-600));
+      box-shadow: 0 0 12px rgb(36 104 232 / 0.24);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform var(--motion-medium) var(--ease-signal);
+    }
+
+    .nav-links a:hover { color: var(--action); }
+    .nav-links a:hover::after,
+    .nav-links a:focus-visible::after { transform: scaleX(1); transform-origin: left; }
+
+    .nav-links a.nav-cta {
+      padding: 0.45rem 0.9rem;
+      min-height: 38px;
+      color: var(--c-white);
+      background: var(--c-blue-700);
+      border-radius: var(--radius-s);
+      box-shadow: 0 6px 18px rgb(18 63 166 / 0.22);
+      transition: background var(--motion-fast) ease, transform var(--motion-fast) var(--ease-signal);
+    }
+
+    .nav-links a.nav-cta:hover {
+      color: var(--c-white);
+      background: var(--c-blue-800);
+      transform: translateY(-1px);
+    }
+
+    .nav-links a.nav-cta::after { content: none; }
+
+    /* ------- Hero ------- */
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      align-items: center;
+      min-height: calc(100svh - var(--nav-height) - 4px);
+      overflow: hidden;
+      background: var(--gradient-hero-atmosphere);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .hero > .wrap {
+      position: relative;
+      z-index: 2;
+      padding-block: clamp(4rem, 8vw, 7rem) clamp(5rem, 9vw, 8rem);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.42fr) minmax(290px, 0.58fr);
+      align-items: center;
+      gap: clamp(3rem, 7vw, 7rem);
+    }
+
+    /* Kinetic Type: Worte steigen versetzt auf */
+    .kinetic .rise {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(0.4em);
+      animation: vtm-rise 780ms var(--ease-signal) var(--d, 0ms) forwards;
+    }
+
+    @keyframes vtm-rise {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Aurora: langsamer Video-Loop-Ersatz, rein CSS */
+    .hero-aurora {
+      position: absolute;
+      inset: -18%;
+      z-index: 0;
+      filter: blur(64px);
+      opacity: 0.6;
+      background:
+        radial-gradient(36% 30% at 26% 28%, rgb(36 104 232 / 0.20), transparent 62%),
+        radial-gradient(28% 26% at 74% 16%, rgb(201 155 50 / 0.13), transparent 60%),
+        radial-gradient(34% 32% at 82% 72%, rgb(18 63 166 / 0.17), transparent 62%);
+      animation: vtm-aurora 16s var(--ease-standard) infinite alternate;
+      pointer-events: none;
+    }
+
+    @keyframes vtm-aurora {
+      from { transform: translate3d(-2%, -1.5%, 0) scale(1); }
+      to { transform: translate3d(2.5%, 2%, 0) scale(1.07); }
+    }
+
+    /* Video-Loop im Hero: KI-generierter Micro-Loop, lädt nur auf
+       Desktop und ohne Reduced-Motion-Präferenz (JS-gesteuert) */
+    .hero-video-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 1400ms ease;
+    }
+
+    .hero.has-video .hero-video-layer { opacity: 1; }
+
+    .hero.has-video .hero-aurora,
+    .hero.has-video .hero-atmosphere { display: none; }
+
+    .hero-video-layer video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: right center;
+      transform: scale(1.05);
+      will-change: transform;
+    }
+
+    /* Lesbarkeits-Verlauf über dem Video, links am stärksten */
+    .hero-video-layer::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg,
+          rgb(255 255 255 / 0.94) 0%,
+          rgb(255 255 255 / 0.72) 38%,
+          rgb(255 255 255 / 0.18) 72%,
+          rgb(255 255 255 / 0.04) 100%);
+    }
+
+    .scroll-cue {
+      position: absolute;
+      bottom: 1.4rem;
+      left: 50%;
+      z-index: 2;
+      display: grid;
+      justify-items: center;
+      gap: 0.4rem;
+      transform: translateX(-50%);
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      pointer-events: none;
+    }
+
+    .scroll-cue::after {
+      content: "";
+      width: 1px;
+      height: 34px;
+      background: linear-gradient(180deg, var(--c-blue-600), transparent);
+      animation: vtm-cue 2.2s ease-in-out infinite;
+    }
+
+    @keyframes vtm-cue {
+      0%, 100% { transform: scaleY(0.5); transform-origin: top; opacity: 0.4; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+
+    .hero h1 { max-width: 14ch; margin-bottom: var(--space-6); }
+    .hero .lead { max-width: 58ch; margin-bottom: var(--space-6); }
+
+    .gradient-text { color: var(--action); }
+
+    @supports ((background-clip: text) or (-webkit-background-clip: text)) {
+      .gradient-text {
+        color: transparent;
+        background:
+          linear-gradient(105deg,
+            var(--c-blue-700) 0%,
+            var(--c-blue-700) 28%,
+            var(--c-blue-600) 42%,
+            #789eff 49%,
+            var(--c-blue-700) 58%,
+            var(--c-cobalt-950) 100%);
+        background-position: 100% 50%;
+        background-size: 240% 100%;
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: vtm-headline-glint 1.55s 720ms var(--ease-signal) both;
+      }
+    }
+
+    @keyframes vtm-headline-glint {
+      from { background-position: 100% 50%; }
+      to { background-position: 0% 50%; }
+    }
+
+    .signal-line {
+      position: relative;
+      height: 2px;
+      overflow: visible;
+      background:
+        linear-gradient(90deg,
+          var(--c-cobalt-950) 0 16%,
+          var(--c-blue-700) 16% 74%,
+          var(--c-brass-500) 74% 77%,
+          transparent 77%);
+      margin-bottom: var(--space-6);
+    }
+
+    .signal-line::before {
+      content: "";
+      position: absolute;
+      top: 50%; left: 16%;
+      width: 9px; height: 9px;
+      background: var(--c-blue-600);
+      border: 2px solid var(--c-white);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 4px rgb(36 104 232 / 0.10),
+        0 0 18px rgb(36 104 232 / 0.32);
+      transform: translate(-50%, -50%);
+    }
+
+    .hero-claim {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      max-width: 44rem;
+      margin-top: var(--space-7);
+      padding-top: var(--space-5);
+      border-top: 1px solid rgb(18 30 57 / 0.13);
+      color: var(--text-primary);
+      font-family: var(--font-display);
+      font-size: clamp(1rem, 0.94rem + 0.3vw, 1.2rem);
+      font-weight: 700;
+    }
+
+    .hero-claim::before {
+      content: "";
+      width: 38px;
+      height: 3px;
+      flex: none;
+      background: var(--gradient-signature);
+      box-shadow: 0 0 14px rgb(201 155 50 / 0.28);
+    }
+
+    .hero-atmosphere {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .hero-atmosphere::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.30;
+      background-image:
+        linear-gradient(rgb(18 30 57 / 0.052) 1px, transparent 1px),
+        linear-gradient(90deg, rgb(18 30 57 / 0.052) 1px, transparent 1px);
+      background-size: 72px 72px;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgb(0 0 0 / 0.46) 42%, #000 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, rgb(0 0 0 / 0.46) 42%, #000 100%);
+    }
+
+    .hero-orbit {
+      position: absolute;
+      border: 1px solid rgb(18 63 166 / 0.12);
+      border-radius: 50%;
+      transform: rotate(-12deg);
+    }
+
+    .hero-orbit-a { top: -46%; right: -18%; width: min(62vw, 840px); aspect-ratio: 1; }
+    .hero-orbit-b {
+      top: 10%; right: 7%;
+      width: min(38vw, 540px);
+      aspect-ratio: 1;
+      border-color: rgb(155 112 23 / 0.12);
+    }
+
+    .hero-signal {
+      position: absolute;
+      top: 18%; right: -10%;
+      width: min(62vw, 900px);
+      height: 1px;
+      background: var(--gradient-electric-beam);
+      box-shadow: 0 0 18px rgb(36 104 232 / 0.28);
+      transform: rotate(-17deg);
+      animation: vtm-signal-breathe 7s ease-in-out infinite;
+    }
+
+    @keyframes vtm-signal-breathe {
+      0%, 100% { opacity: 0.34; transform: rotate(-17deg) translateX(-3%); }
+      50% { opacity: 0.92; transform: rotate(-17deg) translateX(3%); }
+    }
+
+    .hero-node {
+      position: absolute;
+      width: 7px; height: 7px;
+      background: var(--c-blue-600);
+      border: 2px solid var(--c-white);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 5px rgb(36 104 232 / 0.09),
+        0 0 24px rgb(36 104 232 / 0.38);
+    }
+
+    .hero-node-a { top: 32%; right: 18%; animation: vtm-node-pulse 3.8s ease-in-out infinite; }
+    .hero-node-b {
+      right: 8%; bottom: 25%;
+      width: 6px; height: 6px;
+      background: var(--c-brass-500);
+      box-shadow:
+        0 0 0 5px rgb(201 155 50 / 0.08),
+        0 0 20px rgb(201 155 50 / 0.28);
+      animation: vtm-node-pulse 4.6s 1.2s ease-in-out infinite;
+    }
+
+    @keyframes vtm-node-pulse {
+      0%, 100% { opacity: 0.58; transform: scale(0.85); }
+      50% { opacity: 1; transform: scale(1.14); }
+    }
+
+    .hero-panel {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+      color: rgb(255 255 255 / 0.82);
+      background:
+        linear-gradient(145deg, rgb(255 255 255 / 0.07), transparent 40%),
+        linear-gradient(125deg, rgb(18 30 57 / 0.88) 0%, rgb(23 47 100 / 0.86) 42%, rgb(18 63 166 / 0.84) 100%);
+      backdrop-filter: blur(18px) saturate(140%);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      border: 1px solid rgb(255 255 255 / 0.16);
+      border-radius: var(--radius-l);
+      box-shadow:
+        0 24px 70px rgb(18 30 57 / 0.22),
+        inset 0 1px 0 rgb(255 255 255 / 0.14);
+    }
+
+    .hero-panel::before {
+      content: "";
+      position: absolute;
+      top: -45%; right: -25%;
+      width: 260px;
+      aspect-ratio: 1;
+      border: 1px solid rgb(255 255 255 / 0.10);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 34px rgb(255 255 255 / 0.025),
+        0 0 0 70px rgb(255 255 255 / 0.018);
+    }
+
+    .hero-panel > * { position: relative; z-index: 1; }
+
+    .hero-panel h2 {
+      margin-bottom: var(--space-5);
+      color: var(--c-white);
+      font-size: var(--step-2);
+    }
+
+    .hero-panel .meta { color: var(--c-brass-300); }
+
+    .hero-steps {
+      display: grid;
+      gap: 0;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: steps;
+    }
+
+    .hero-steps li {
+      display: grid;
+      grid-template-columns: 2rem 1fr;
+      align-items: start;
+      gap: 0.8rem;
+      padding-block: 0.9rem;
+      border-top: 1px solid rgb(255 255 255 / 0.12);
+      counter-increment: steps;
+    }
+
+    .hero-steps li::before {
+      content: "0" counter(steps);
+      color: var(--c-brass-300);
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+    }
+
+    /* ------- Conversational Quickstart (Hero) ------- */
+
+    .hero-prompt-form { margin-bottom: 1rem; }
+
+    .hero-prompt {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.45rem 0.45rem 0.45rem 1.1rem;
+      background: rgb(255 255 255 / 0.09);
+      border: 1px solid rgb(255 255 255 / 0.22);
+      border-radius: 999px;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.10);
+      transition: border-color var(--motion-fast) ease, background var(--motion-fast) ease;
+    }
+
+    .hero-prompt:focus-within {
+      background: rgb(255 255 255 / 0.14);
+      border-color: var(--c-brass-300);
+    }
+
+    .hero-prompt input {
+      flex: 1;
+      min-width: 0;
+      padding: 0.35rem 0;
+      background: transparent;
+      border: 0;
+      outline: none;
+      color: var(--c-white);
+      font-size: 16px;
+      caret-color: var(--c-brass-300);
+    }
+
+    .hero-prompt input::placeholder { color: rgb(255 255 255 / 0.55); }
+
+    .prompt-send {
+      flex: none;
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border: 1px solid rgb(255 255 255 / 0.30);
+      border-radius: 50%;
+      background: rgb(255 255 255 / 0.12);
+      color: var(--c-white);
+      font-size: 1.05rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: background var(--motion-fast) ease, border-color var(--motion-fast) ease, transform var(--motion-fast) var(--ease-signal);
+    }
+
+    .prompt-send:hover {
+      background: var(--c-blue-600);
+      border-color: transparent;
+      transform: translateX(1px);
+    }
+
+    .goal-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .goal-chip {
+      min-height: 40px;
+      padding: 0.45rem 0.95rem;
+      background: rgb(255 255 255 / 0.08);
+      border: 1px solid rgb(255 255 255 / 0.22);
+      border-radius: 999px;
+      color: var(--c-white);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition:
+        background var(--motion-fast) ease,
+        border-color var(--motion-fast) ease,
+        transform var(--motion-fast) var(--ease-signal),
+        box-shadow var(--motion-medium) ease;
+    }
+
+    .goal-chip:hover {
+      background: rgb(255 255 255 / 0.16);
+      border-color: var(--c-brass-300);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgb(0 0 0 / 0.2);
+    }
+
+    .goal-hint {
+      margin: 1rem 0 0;
+      color: rgb(255 255 255 / 0.5);
+      font-size: 0.78rem;
+    }
+
+    /* ------- Buttons & Tags ------- */
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+      margin-block: var(--space-5);
+    }
+
+    .button {
+      position: relative;
+      isolation: isolate;
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      overflow: hidden;
+      padding: 0.7rem 1.1rem;
+      border: 1px solid transparent;
+      border-radius: var(--radius-s);
+      font-family: var(--font-body);
+      font-size: 0.94rem;
+      font-weight: 700;
+      line-height: 1.2;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+      transition:
+        color var(--motion-fast) ease,
+        background var(--motion-fast) ease,
+        border-color var(--motion-fast) ease,
+        box-shadow var(--motion-medium) ease,
+        transform var(--motion-fast) var(--ease-signal);
+    }
+
+    .button-primary {
+      color: var(--c-white);
+      background: var(--c-blue-700);
+      box-shadow:
+        0 8px 22px rgb(18 63 166 / 0.16),
+        inset 0 1px 0 rgb(255 255 255 / 0.16);
+    }
+
+    .button-primary::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(105deg, transparent 0 34%, rgb(255 255 255 / 0.25) 46%, transparent 58% 100%);
+      transform: translateX(-120%);
+      transition: transform 620ms var(--ease-signal);
+    }
+
+    .button-primary:hover {
+      color: var(--c-white);
+      background: var(--c-blue-800);
+      box-shadow:
+        0 12px 30px rgb(18 63 166 / 0.25),
+        0 0 0 1px rgb(36 104 232 / 0.18);
+      transform: translateY(-2px);
+    }
+
+    .button-primary:hover::before { transform: translateX(120%); }
+
+    .button-secondary {
+      color: var(--action);
+      background: var(--c-white);
+      border-color: rgb(18 63 166 / 0.30);
+    }
+
+    .button-secondary:hover {
+      color: var(--action-hover);
+      background: var(--c-blue-050);
+      border-color: var(--c-blue-700);
+      box-shadow: 0 10px 26px rgb(18 63 166 / 0.10);
+      transform: translateY(-2px);
+    }
+
+    .button:active { transform: translateY(0); transition-duration: 80ms; }
+
+    .tag {
+      display: inline-flex;
+      min-height: 28px;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.28rem 0.55rem;
+      border: 1px solid var(--border-medium);
+      border-radius: var(--radius-s);
+      color: var(--text-secondary);
+      background: var(--c-white);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      line-height: 1.25;
+      letter-spacing: 0.045em;
+      text-transform: uppercase;
+    }
+
+    .tag-electric {
+      color: var(--c-blue-800);
+      background: var(--c-blue-050);
+      border-color: rgb(18 63 166 / 0.24);
+    }
+
+    .tag-brass {
+      color: #6a4905;
+      background: var(--c-brass-100);
+      border-color: rgb(155 112 23 / 0.28);
+    }
+
+    .tag-success {
+      color: var(--c-success);
+      background: var(--c-success-bg);
+      border-color: rgb(23 102 58 / 0.24);
+    }
+
+    /* ------- Leser-Band (Social Proof) ------- */
+
+    .client-band {
+      border-bottom: 1px solid var(--border-soft);
+      background: var(--c-paper-blue);
+    }
+
+    .client-band .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem clamp(1.25rem, 3vw, 2.5rem);
+      padding-block: 1.1rem;
+    }
+
+    .client-band .band-label {
+      margin: 0;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    .client-band .band-names {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem clamp(1.25rem, 3vw, 2.25rem);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .client-band .band-names li {
+      color: var(--c-neutral-700);
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      opacity: 0.75;
+    }
+
+    /* ------- Beliebte Pakete (Presets) ------- */
+
+    .preset-block { margin-bottom: clamp(2.5rem, 5vw, 3.5rem); }
+
+    .preset-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem 1.5rem;
+      margin-bottom: var(--space-5);
+    }
+
+    .preset-head h3 { margin-bottom: 0; }
+    .preset-head .meta { margin-bottom: 0; }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(1rem, 2vw, 1.5rem);
+    }
+
+    .preset-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      overflow: hidden;
+      padding: clamp(1.25rem, 2.5vw, 1.6rem);
+      background:
+        linear-gradient(180deg, var(--c-blue-050), var(--c-white) 55%);
+      border: 1px solid var(--border-electric);
+      border-radius: var(--radius-m);
+      box-shadow: var(--shadow-soft);
+      transition:
+        transform var(--motion-medium) var(--ease-signal),
+        border-color var(--motion-medium) ease,
+        box-shadow var(--motion-medium) ease;
+    }
+
+    .preset-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--c-blue-700), var(--c-blue-600), var(--c-brass-500));
+    }
+
+    .preset-card:hover {
+      border-color: var(--c-blue-700);
+      box-shadow: var(--glow-electric);
+      transform: translateY(-3px);
+    }
+
+    .preset-card.is-featured {
+      background:
+        radial-gradient(circle at 90% 0%, rgb(36 104 232 / 0.24), transparent 34%),
+        var(--gradient-brand-deep);
+      border-color: rgb(255 255 255 / 0.14);
+      color: rgb(255 255 255 / 0.82);
+      box-shadow: 0 22px 54px rgb(18 30 57 / 0.20);
+    }
+
+    .preset-card.is-featured h4 { color: var(--c-white); }
+    .preset-card.is-featured .preset-price { color: var(--c-white); }
+    .preset-card.is-featured .offer-includes { color: rgb(255 255 255 / 0.78); }
+    .preset-card.is-featured .offer-includes li::before { background: var(--c-brass-300); }
+
+    .preset-badge {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      padding: 0.22rem 0.55rem;
+      border-radius: var(--radius-s);
+      background: var(--c-brass-100);
+      border: 1px solid rgb(155 112 23 / 0.28);
+      color: #6a4905;
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    .preset-card.is-featured .preset-badge {
+      background: var(--c-brass-500);
+      border-color: transparent;
+      color: var(--c-cobalt-950);
+    }
+
+    .preset-card h4 { margin-bottom: 0; }
+
+    .preset-price {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .preset-price span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .preset-card.is-featured .preset-price span { color: rgb(255 255 255 / 0.6); }
+
+    .preset-card .offer-includes { flex: 1; }
+
+    .preset-card .button { width: 100%; }
+
+    /* ------- Badges auf Leistungs-Cards ------- */
+
+    .offer-format-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .offer-format-row .offer-format { margin: 0; }
+
+    .offer-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.14rem 0.45rem;
+      border-radius: var(--radius-s);
+      background: var(--c-brass-100);
+      border: 1px solid rgb(155 112 23 / 0.28);
+      color: #6a4905;
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    /* ------- Reassurance ------- */
+
+    .summary-reassure {
+      display: grid;
+      gap: 0.35rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 0.8rem;
+      color: rgb(255 255 255 / 0.66);
+    }
+
+    .summary-reassure li {
+      position: relative;
+      padding-left: 1.3rem;
+    }
+
+    .summary-reassure li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--c-brass-300);
+      font-weight: 700;
+    }
+
+    .form-reassure {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 1.25rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+    }
+
+    .form-reassure li {
+      position: relative;
+      padding-left: 1.2rem;
+    }
+
+    .form-reassure li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--c-success);
+      font-weight: 700;
+    }
+
+    /* ------- FAQ ------- */
+
+    .faq-list {
+      display: grid;
+      gap: 0.75rem;
+      max-width: 860px;
+    }
+
+    .faq-item {
+      background: var(--c-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-m);
+      box-shadow: var(--shadow-soft);
+      transition: border-color var(--motion-fast) ease, box-shadow var(--motion-medium) ease;
+    }
+
+    .faq-item:hover { border-color: var(--border-electric); }
+
+    .faq-item[open] {
+      border-color: var(--border-electric);
+      box-shadow: var(--glow-electric);
+    }
+
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.1rem 1.3rem;
+      cursor: pointer;
+      list-style: none;
+      font-family: var(--font-display);
+      font-size: 1.02rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .faq-item summary::-webkit-details-marker { display: none; }
+
+    .faq-item summary::after {
+      content: "+";
+      flex: none;
+      display: grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border: 1px solid var(--border-medium);
+      border-radius: 50%;
+      color: var(--action);
+      font-weight: 600;
+      transition: transform var(--motion-medium) var(--ease-signal), background var(--motion-fast) ease;
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+      background: var(--c-blue-050);
+      transform: rotate(180deg);
+    }
+
+    .faq-item .faq-body {
+      padding: 0 1.3rem 1.2rem;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    .faq-item .faq-body p { margin-bottom: 0; }
+
+    /* ------- Chapter ------- */
+
+    .chapter {
+      position: relative;
+      isolation: isolate;
+      padding-block: clamp(4.5rem, 9vw, 8rem);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .chapter:nth-of-type(even) {
+      background:
+        linear-gradient(180deg, rgb(18 63 166 / 0.026), transparent 190px),
+        var(--surface-page);
+    }
+
+    .chapter-head {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 0.72fr);
+      align-items: end;
+      gap: clamp(2rem, 6vw, 6rem);
+      margin-bottom: clamp(3rem, 7vw, 5rem);
+      padding-top: clamp(1.5rem, 4vw, 3rem);
+    }
+
+    .chapter-head::before {
+      content: attr(data-index);
+      position: absolute;
+      top: 0; right: 0;
+      z-index: -1;
+      color: transparent;
+      font-family: var(--font-display);
+      font-size: clamp(5.5rem, 15vw, 12.5rem);
+      font-weight: 800;
+      line-height: 0.78;
+      letter-spacing: -0.09em;
+      -webkit-text-stroke: 1px rgb(18 63 166 / 0.085);
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .chapter-head h2 { max-width: 16ch; margin-bottom: 0; }
+    .chapter-head .lead { margin-bottom: 0; }
+
+    .chapter-head::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: calc(-1 * var(--space-6));
+      left: 0;
+      height: 2px;
+      background:
+        linear-gradient(90deg,
+          var(--c-cobalt-950) 0 14%,
+          var(--c-blue-700) 14% 46%,
+          var(--c-brass-500) 46% 48%,
+          rgb(18 30 57 / 0.08) 48% 100%);
+    }
+
+    /* ------- Konfigurator-Layout ------- */
+
+    .config-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(320px, 400px);
+      align-items: start;
+      gap: clamp(1.5rem, 3vw, 2.5rem);
+    }
+
+    .config-groups { display: grid; gap: clamp(2.5rem, 5vw, 3.5rem); }
+
+    .config-group-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem 1.5rem;
+      margin-bottom: var(--space-5);
+    }
+
+    .config-group-head h3 { margin-bottom: 0; }
+
+    .config-group-head .meta { margin-bottom: 0; }
+
+    .config-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(1rem, 2vw, 1.5rem);
+    }
+
+    /* ------- Leistungs-Card ------- */
+
+    .offer-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      overflow: hidden;
+      padding: clamp(1.25rem, 2.5vw, 1.75rem);
+      background: linear-gradient(180deg, rgb(255 255 255 / 0.99), var(--c-white));
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-m);
+      box-shadow: var(--shadow-soft);
+      transition:
+        transform var(--motion-medium) var(--ease-signal),
+        border-color var(--motion-medium) ease,
+        box-shadow var(--motion-medium) ease;
+    }
+
+    .offer-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: clamp(64px, 24%, 148px);
+      height: 2px;
+      opacity: 0.68;
+      background: linear-gradient(90deg, var(--c-blue-700), var(--c-blue-600), transparent);
+      transition: width var(--motion-slow) var(--ease-signal), opacity var(--motion-medium) ease;
+    }
+
+    .offer-card:hover {
+      z-index: 2;
+      border-color: var(--border-electric);
+      box-shadow: var(--glow-electric);
+      transform: translateY(-3px);
+    }
+
+    .offer-card:hover::before { width: 54%; opacity: 1; }
+
+    .offer-card.is-selected {
+      border-color: var(--c-blue-700);
+      box-shadow:
+        0 0 0 1px var(--c-blue-700),
+        0 14px 44px rgb(18 63 166 / 0.16);
+    }
+
+    .offer-card.is-selected::before { width: 100%; opacity: 1; }
+
+    .offer-card.is-request { border-color: var(--border-brass); }
+    .offer-card.is-request::before {
+      background: linear-gradient(90deg, var(--c-brass-700), var(--c-brass-500), transparent);
+    }
+    .offer-card.is-request:hover { box-shadow: var(--glow-brass); }
+    .offer-card.is-request.is-selected {
+      border-color: var(--c-brass-600);
+      box-shadow:
+        0 0 0 1px var(--c-brass-600),
+        0 14px 42px rgb(155 112 23 / 0.18);
+    }
+
+    .offer-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .offer-top h4 { margin-bottom: 0.25rem; }
+
+    .offer-format {
+      margin: 0 0 0.35rem;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    .offer-check {
+      flex: none;
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      margin: -6px -6px 0 0;
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+    }
+
+    .offer-check .box {
+      display: grid;
+      place-items: center;
+      width: 24px;
+      height: 24px;
+      border: 2px solid var(--border-medium);
+      border-radius: var(--radius-s);
+      background: var(--c-white);
+      transition:
+        border-color var(--motion-fast) ease,
+        background var(--motion-fast) ease,
+        box-shadow var(--motion-medium) ease;
+    }
+
+    .offer-check svg {
+      width: 14px;
+      height: 14px;
+      opacity: 0;
+      transform: scale(0.5);
+      transition:
+        opacity var(--motion-fast) ease,
+        transform var(--motion-medium) var(--ease-signal);
+    }
+
+    .is-selected .offer-check .box {
+      border-color: var(--c-blue-700);
+      background: var(--c-blue-700);
+      box-shadow: 0 0 0 4px rgb(18 63 166 / 0.12);
+    }
+
+    .is-request.is-selected .offer-check .box {
+      border-color: var(--c-brass-600);
+      background: var(--c-brass-600);
+      box-shadow: 0 0 0 4px rgb(155 112 23 / 0.14);
+    }
+
+    .is-selected .offer-check svg { opacity: 1; transform: scale(1); }
+
+    .offer-desc {
+      margin-bottom: 0;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .offer-includes {
+      display: grid;
+      gap: 0.3rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+    }
+
+    .offer-includes li {
+      position: relative;
+      padding-left: 1.1rem;
+    }
+
+    .offer-includes li::before {
+      content: "";
+      position: absolute;
+      top: 0.55em;
+      left: 0.15rem;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--c-blue-600);
+      box-shadow: 0 0 8px rgb(36 104 232 / 0.4);
+    }
+
+    .offer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-top: auto;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .offer-price {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+
+    .offer-price strong {
+      font-family: var(--font-display);
+      font-size: 1.28rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .offer-price span {
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .offer-price .price-request {
+      font-size: 1.02rem;
+      color: var(--c-brass-700);
+    }
+
+    /* ------- Stepper ------- */
+
+    .stepper {
+      display: inline-flex;
+      align-items: stretch;
+      border: 1px solid var(--border-medium);
+      border-radius: var(--radius-s);
+      overflow: hidden;
+      background: var(--c-white);
+      opacity: 0;
+      transform: translateY(4px);
+      pointer-events: none;
+      transition: opacity var(--motion-fast) ease, transform var(--motion-medium) var(--ease-signal);
+    }
+
+    .is-selected .stepper {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .stepper button {
+      width: 40px;
+      min-height: 40px;
+      border: 0;
+      background: var(--c-blue-050);
+      color: var(--action);
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background var(--motion-fast) ease, color var(--motion-fast) ease;
+    }
+
+    .stepper button:hover { background: var(--c-blue-100); color: var(--action-hover); }
+
+    .stepper button:disabled {
+      color: var(--c-neutral-300);
+      background: var(--c-neutral-100);
+      cursor: not-allowed;
+    }
+
+    .stepper output {
+      display: grid;
+      place-items: center;
+      min-width: 76px;
+      padding-inline: 0.4rem;
+      border-inline: 1px solid var(--border-soft);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .offer-hint {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+    }
+
+    .offer-hint strong { color: var(--c-success); }
+
+    /* ------- Summary ------- */
+
+    .summary-panel {
+      position: sticky;
+      top: calc(var(--nav-height) + 20px);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      color: rgb(255 255 255 / 0.80);
+      background:
+        radial-gradient(circle at 90% 0%, rgb(36 104 232 / 0.24), transparent 34%),
+        var(--gradient-brand-deep);
+      border: 1px solid rgb(255 255 255 / 0.12);
+      border-radius: var(--radius-l);
+      box-shadow: 0 22px 54px rgb(18 30 57 / 0.20);
+    }
+
+    .summary-panel::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 148px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--c-brass-300), var(--c-blue-500), transparent);
+    }
+
+    .summary-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      padding: clamp(1.4rem, 2.5vw, 1.9rem);
+      max-height: calc(100vh - var(--nav-height) - 40px);
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: rgb(255 255 255 / 0.25) transparent;
+    }
+
+    .summary-panel .meta { color: var(--c-brass-300); margin-bottom: 0; }
+
+    .summary-panel h3 { color: var(--c-white); margin-bottom: 0; }
+
+    .summary-empty {
+      margin: 0;
+      padding: 1rem 0 0.5rem;
+      color: rgb(255 255 255 / 0.62);
+      font-size: 0.92rem;
+      border-top: 1px solid rgb(255 255 255 / 0.12);
+    }
+
+    .summary-list {
+      display: grid;
+      gap: 0;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .summary-list li {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: baseline;
+      gap: 0.25rem 1rem;
+      padding-block: 0.7rem;
+      border-top: 1px solid rgb(255 255 255 / 0.12);
+      font-size: 0.9rem;
+    }
+
+    .summary-list .item-name { color: var(--c-white); font-weight: 600; }
+
+    .summary-list .item-detail {
+      grid-column: 1;
+      color: rgb(255 255 255 / 0.56);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .summary-list .item-amount {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--c-white);
+      white-space: nowrap;
+    }
+
+    .summary-list .item-amount.is-request { color: var(--c-brass-300); }
+
+    .summary-list .item-remove {
+      grid-column: 2;
+      justify-self: end;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: rgb(255 255 255 / 0.45);
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .summary-list .item-remove:hover { color: var(--c-brass-300); }
+
+    .summary-total {
+      display: grid;
+      gap: 0.2rem;
+      padding-top: 1rem;
+      border-top: 2px solid rgb(255 255 255 / 0.25);
+    }
+
+    .summary-total .total-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .summary-total .total-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgb(255 255 255 / 0.62);
+    }
+
+    .summary-total .total-value {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--c-white);
+    }
+
+    .summary-total .total-note {
+      margin: 0;
+      color: rgb(255 255 255 / 0.5);
+      font-size: 0.76rem;
+    }
+
+    .summary-savings {
+      margin: 0;
+      color: var(--c-brass-300);
+      font-size: 0.8rem;
+    }
+
+    .summary-panel .button { width: 100%; }
+
+    .summary-panel .button-primary {
+      background: var(--c-white);
+      color: var(--c-blue-800);
+      box-shadow: 0 10px 30px rgb(0 0 0 / 0.25);
+    }
+
+    .summary-panel .button-primary:hover {
+      background: var(--c-blue-050);
+      color: var(--c-blue-800);
+    }
+
+    .summary-panel .button-secondary {
+      background: transparent;
+      color: var(--c-white);
+      border-color: rgb(255 255 255 / 0.35);
+    }
+
+    .summary-panel .button-secondary:hover {
+      background: rgb(255 255 255 / 0.08);
+      color: var(--c-white);
+      border-color: rgb(255 255 255 / 0.6);
+    }
+
+    .summary-actions { display: grid; gap: 0.6rem; }
+
+    /* ------- Mobile Summary Bar ------- */
+
+    .mobile-bar {
+      position: fixed;
+      right: 0; bottom: 0; left: 0;
+      z-index: var(--z-bar);
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.8rem clamp(1rem, 4vw, 1.5rem);
+      padding-bottom: calc(0.8rem + env(safe-area-inset-bottom, 0px));
+      color: var(--c-white);
+      background: rgb(18 30 57 / 0.88);
+      backdrop-filter: blur(16px) saturate(140%);
+      -webkit-backdrop-filter: blur(16px) saturate(140%);
+      border-top: 1px solid rgb(255 255 255 / 0.14);
+      box-shadow: 0 -12px 40px rgb(18 30 57 / 0.35);
+    }
+
+    .mobile-bar .bar-info { display: grid; line-height: 1.3; }
+
+    .mobile-bar .bar-label {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgb(255 255 255 / 0.6);
+    }
+
+    .mobile-bar .bar-total {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .mobile-bar .button { min-height: 42px; padding: 0.5rem 1rem; }
+
+    /* ------- Programm-Bildband ------- */
+
+    .program-hero {
+      position: relative;
+      overflow: hidden;
+      margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+      border-radius: var(--radius-xl);
+      background: var(--gradient-brand-deep);
+      box-shadow: 0 22px 54px rgb(18 30 57 / 0.20);
+      aspect-ratio: 21 / 7;
+    }
+
+    .program-hero img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.92;
+    }
+
+    .program-hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgb(18 30 57 / 0.88) 0%, rgb(18 30 57 / 0.55) 45%, rgb(18 30 57 / 0.30) 100%);
+    }
+
+    .program-hero .program-hero-copy {
+      position: absolute;
+      inset: auto auto 0 0;
+      z-index: 1;
+      max-width: 34ch;
+      padding: clamp(1.25rem, 3vw, 2.25rem);
+      color: var(--c-white);
+    }
+
+    .program-hero .program-hero-copy .meta { color: var(--c-brass-300); margin-bottom: 0.4rem; }
+
+    .program-hero .program-hero-copy p:last-child {
+      margin-bottom: 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.1rem, 1rem + 0.9vw, 1.7rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    /* ------- Jahresprogramme: Story Stack ------- */
+
+    .stack-wrap { display: grid; gap: 1.25rem; }
+
+    .program-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 1rem clamp(1.5rem, 4vw, 3.5rem);
+      overflow: hidden;
+      padding: clamp(1.5rem, 3.5vw, 2.75rem);
+      background: var(--c-white);
+      border: 1px solid var(--border-medium);
+      border-radius: var(--radius-xl);
+      box-shadow:
+        0 -10px 30px rgb(18 30 57 / 0.06),
+        0 24px 60px rgb(18 30 57 / 0.14);
+    }
+
+    .program-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      opacity: 0.75;
+      background: linear-gradient(90deg, var(--c-blue-700), var(--c-blue-600), transparent 70%);
+    }
+
+    .program-card h4 { margin-bottom: 0; font-size: var(--step-2); }
+
+    .program-card .program-price {
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .program-card .program-price span {
+      display: block;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .program-card p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 0; }
+
+    .program-card .program-side {
+      display: grid;
+      align-content: center;
+      gap: 0.75rem;
+    }
+
+    .program-card .program-main {
+      display: grid;
+      align-content: center;
+      gap: 0.85rem;
+    }
+
+    .program-card.is-alt { background: linear-gradient(180deg, var(--c-blue-050), var(--c-white) 60%); }
+
+    .program-card.is-dark {
+      color: rgb(255 255 255 / 0.78);
+      background:
+        radial-gradient(circle at 88% 10%, rgb(36 104 232 / 0.32), transparent 40%),
+        var(--gradient-brand-deep);
+      border-color: rgb(255 255 255 / 0.16);
+    }
+
+    .program-card.is-dark h4 { color: var(--c-white); }
+    .program-card.is-dark .program-price { color: var(--c-white); }
+    .program-card.is-dark .program-price span { color: rgb(255 255 255 / 0.55); }
+    .program-card.is-dark p { color: rgb(255 255 255 / 0.72); }
+    .program-card.is-dark .meta { color: var(--c-brass-300); }
+    .program-card.is-dark .offer-includes { color: rgb(255 255 255 / 0.78); }
+    .program-card.is-dark .offer-includes li::before { background: var(--c-brass-300); }
+    .program-card.is-dark::before {
+      background: linear-gradient(90deg, var(--c-brass-300), var(--c-blue-500), transparent 70%);
+    }
+
+    /* Card Stacking: Karten schieben sich beim Scrollen übereinander */
+    @media (min-width: 861px) {
+      .stack-wrap { gap: 1.5rem; }
+
+      .stack-wrap .stack-card { position: sticky; }
+      .stack-wrap .stack-card:nth-child(1) { top: calc(var(--nav-height) + 20px); }
+      .stack-wrap .stack-card:nth-child(2) { top: calc(var(--nav-height) + 44px); }
+      .stack-wrap .stack-card:nth-child(3) { top: calc(var(--nav-height) + 68px); }
+    }
+
+    /* ------- Anfrage-Formular ------- */
+
+    .request-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: start;
+    }
+
+    .request-visual {
+      position: relative;
+      overflow: hidden;
+      margin-bottom: var(--space-6);
+      border-radius: var(--radius-l);
+      background: var(--gradient-hero-atmosphere);
+      box-shadow: var(--shadow-soft);
+      aspect-ratio: 3 / 2;
+    }
+
+    .request-visual img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .request-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      box-shadow: inset 0 0 0 1px rgb(18 30 57 / 0.06);
+      border-radius: inherit;
+    }
+
+    .form-grid { display: grid; gap: 1rem; }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .field { display: grid; gap: 0.35rem; }
+
+    .field label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 0.75rem 0.9rem;
+      background: var(--c-white);
+      border: 1px solid var(--border-medium);
+      border-radius: var(--radius-s);
+      font-size: 0.95rem;
+      transition: border-color var(--motion-fast) ease, box-shadow var(--motion-fast) ease;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--c-blue-600);
+      box-shadow: 0 0 0 3px rgb(36 104 232 / 0.15);
+    }
+
+    .field textarea { min-height: 120px; resize: vertical; }
+
+    /* Honeypot: für Menschen unsichtbar, Bots füllen es aus */
+    .field-hp {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+    }
+
+    .form-status {
+      padding: 1rem 1.2rem;
+      border-radius: var(--radius-m);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .form-status.is-error {
+      color: var(--c-danger, #a52626);
+      background: #fdeaea;
+      border: 1px solid rgb(165 38 38 / 0.24);
+    }
+
+    .form-success {
+      display: grid;
+      gap: 0.75rem;
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+      background:
+        linear-gradient(90deg, rgb(23 102 58 / 0.06), transparent),
+        var(--c-success-bg);
+      border: 1px solid rgb(23 102 58 / 0.24);
+      border-left: 3px solid var(--c-success);
+      border-radius: 0 var(--radius-m) var(--radius-m) 0;
+    }
+
+    .form-success h3 { margin-bottom: 0; color: var(--c-success); }
+    .form-success p { margin-bottom: 0; color: var(--text-secondary); }
+
+    .button.is-loading {
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    /* ------- Konfigurations-Recap am Formular ------- */
+
+    .form-recap {
+      display: grid;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+      padding: 1rem 1.2rem;
+      background: var(--c-paper-blue);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-m);
+    }
+
+    .form-recap .recap-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .form-recap .recap-title {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .form-recap .recap-edit {
+      font-size: 0.78rem;
+      white-space: nowrap;
+    }
+
+    .form-recap ul {
+      display: grid;
+      gap: 0.25rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .form-recap li {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .form-recap li .recap-price {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      white-space: nowrap;
+    }
+
+    .form-recap .recap-total {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--border-medium);
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .form-recap .recap-empty {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .note {
+      position: relative;
+      margin-top: var(--space-6);
+      padding: 1.2rem 1.3rem 1.2rem 1.5rem;
+      color: var(--text-secondary);
+      background:
+        linear-gradient(90deg, rgb(18 63 166 / 0.055), transparent),
+        var(--c-blue-050);
+      border: 1px solid rgb(18 63 166 / 0.15);
+      border-left: 3px solid var(--c-blue-700);
+      border-radius: 0 var(--radius-m) var(--radius-m) 0;
+      font-size: 0.92rem;
+    }
+
+    /* ------- Bento Grid ------- */
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: clamp(0.9rem, 2vw, 1.4rem);
+    }
+
+    .bento-tile {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      gap: 0.5rem;
+      overflow: hidden;
+      padding: clamp(1.4rem, 2.8vw, 2rem);
+      background: linear-gradient(180deg, var(--c-paper-blue), var(--c-white) 70%);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-soft);
+      transition:
+        transform var(--motion-medium) var(--ease-signal),
+        border-color var(--motion-medium) ease,
+        box-shadow var(--motion-medium) ease;
+    }
+
+    .bento-tile:hover {
+      border-color: var(--border-electric);
+      box-shadow: var(--glow-electric);
+      transform: translateY(-3px);
+    }
+
+    .bento-tile .meta { margin-bottom: auto; }
+
+    /* Foto-Hintergrund für Kacheln (mit Brand-Scrim für Lesbarkeit) */
+    .tile-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .tile-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.9;
+    }
+
+    .tile-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgb(18 30 57 / 0.45) 0%, rgb(18 30 57 / 0.82) 62%, rgb(18 30 57 / 0.94) 100%);
+    }
+
+    .bento-tile.has-photo > *:not(.tile-media) { position: relative; z-index: 1; }
+
+    .bento-num {
+      margin: 0.75rem 0 0;
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+
+    .bento-tile > p:last-child {
+      margin-bottom: 0;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .bento-a { grid-column: span 7; grid-row: span 2; min-height: 340px; }
+    .bento-b, .bento-c { grid-column: span 5; }
+    .bento-d { grid-column: span 7; }
+    .bento-e { grid-column: span 5; }
+
+    /* Dunkle Kachel mit leuchtender Akzentkante */
+    .bento-tile.is-dark {
+      color: rgb(255 255 255 / 0.78);
+      background:
+        radial-gradient(circle at 85% 8%, rgb(36 104 232 / 0.35), transparent 42%),
+        radial-gradient(circle at 12% 95%, rgb(201 155 50 / 0.14), transparent 34%),
+        var(--gradient-brand-deep);
+      border-color: rgb(255 255 255 / 0.14);
+      box-shadow:
+        0 0 0 1px rgb(36 104 232 / 0.20),
+        0 24px 60px rgb(18 30 57 / 0.25);
+    }
+
+    .bento-tile.is-dark::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--c-blue-500), var(--c-brass-300), transparent);
+      opacity: 0.85;
+    }
+
+    .bento-tile.is-dark .bento-num { color: var(--c-white); }
+    .bento-tile.is-dark .meta { color: var(--c-brass-300); }
+    .bento-tile.is-dark > p:last-child { color: rgb(255 255 255 / 0.72); }
+
+    .bento-tile.is-dark:hover {
+      border-color: rgb(255 255 255 / 0.26);
+      box-shadow:
+        0 0 0 1px rgb(36 104 232 / 0.35),
+        0 28px 70px rgb(18 30 57 / 0.32);
+    }
+
+    /* Brass-Kachel */
+    .bento-tile.is-brass {
+      background:
+        linear-gradient(90deg, rgb(155 112 23 / 0.08), transparent 60%),
+        #fffdf7;
+      border-color: var(--border-brass);
+    }
+
+    .bento-tile.is-brass .bento-num { color: var(--c-brass-700); }
+    .bento-tile.is-brass:hover { box-shadow: var(--glow-brass); }
+
+    .bento-names {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.5rem;
+      margin: 0.5rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .bento-names li {
+      color: var(--c-neutral-700);
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      opacity: 0.78;
+    }
+
+    /* ------- Scroll Reveal ------- */
+
+    .reveal { opacity: 1; transform: none; }
+
+    body.motion-on .reveal:not(.is-visible) {
+      opacity: 0;
+      transform: translate3d(0, 20px, 0);
+    }
+
+    body.motion-on .reveal.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+      transition:
+        opacity 680ms ease,
+        transform 820ms var(--ease-signal);
+    }
+
+    body.motion-on .reveal.d1.is-visible { transition-delay: 90ms; }
+    body.motion-on .reveal.d2.is-visible { transition-delay: 180ms; }
+    body.motion-on .reveal.d3.is-visible { transition-delay: 270ms; }
+
+    /* ------- Footer ------- */
+
+    .site-footer {
+      position: relative;
+      overflow: hidden;
+      padding-block: clamp(4rem, 8vw, 7rem) 2rem;
+      color: rgb(255 255 255 / 0.72);
+      background:
+        radial-gradient(circle at 84% 12%, rgb(36 104 232 / 0.28), transparent 28%),
+        radial-gradient(circle at 18% 100%, rgb(201 155 50 / 0.10), transparent 24%),
+        var(--c-cobalt-950);
+    }
+
+    .site-footer::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.22;
+      background-image:
+        linear-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgb(255 255 255 / 0.07) 1px, transparent 1px);
+      background-size: 72px 72px;
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000);
+      mask-image: linear-gradient(90deg, transparent, #000);
+      pointer-events: none;
+    }
+
+    .site-footer > .wrap { position: relative; z-index: 1; }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr 0.75fr;
+      gap: clamp(2rem, 6vw, 6rem);
+    }
+
+    .footer-grid h3, .footer-grid strong { color: var(--c-white); }
+    .site-footer .meta { color: var(--c-brass-300); }
+    .site-footer a { color: var(--c-white); }
+
+    .footer-list {
+      display: grid;
+      gap: 0.4rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-top: clamp(3rem, 7vw, 6rem);
+      padding-top: 1.5rem;
+      border-top: 1px solid rgb(255 255 255 / 0.12);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.035em;
+      text-transform: uppercase;
+    }
+
+    .footer-bottom p { margin-bottom: 0; }
+
+    /* ------- Toast ------- */
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      z-index: 200;
+      padding: 0.8rem 1.3rem;
+      color: var(--c-white);
+      background: rgb(23 38 69 / 0.88);
+      backdrop-filter: blur(14px) saturate(140%);
+      -webkit-backdrop-filter: blur(14px) saturate(140%);
+      border: 1px solid rgb(255 255 255 / 0.2);
+      border-radius: var(--radius-m);
+      box-shadow: 0 18px 48px rgb(18 30 57 / 0.35);
+      font-size: 0.9rem;
+      font-weight: 600;
+      opacity: 0;
+      transform: translate(-50%, 12px);
+      pointer-events: none;
+      transition: opacity var(--motion-medium) ease, transform var(--motion-medium) var(--ease-signal);
+    }
+
+    .toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+
+    /* ------- Responsive ------- */
+
+    @media (max-width: 1080px) {
+      .config-layout { grid-template-columns: 1fr; }
+
+      .summary-panel { position: static; }
+      .summary-inner { max-height: none; }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        align-items: start;
+      }
+
+      .mobile-bar { display: flex; }
+      body { padding-bottom: 90px; }
+    }
+
+    @media (max-width: 860px) {
+      .chapter-head { grid-template-columns: 1fr; align-items: start; }
+      .preset-grid { grid-template-columns: 1fr; }
+      .request-layout { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+
+      /* Mobile Reflow: Bento und Story Stack werden zum vertikalen Stapel */
+      .bento-grid { grid-template-columns: 1fr; }
+      .bento-a, .bento-b, .bento-c, .bento-d, .bento-e { grid-column: auto; grid-row: auto; }
+      .bento-a { min-height: 240px; }
+
+      .program-card { grid-template-columns: 1fr; }
+      .program-hero { aspect-ratio: 16 / 10; }
+      .program-hero .program-hero-copy { max-width: none; }
+
+      .hero { min-height: 0; }
+      .scroll-cue { display: none; }
+    }
+
+    @media (max-width: 700px) {
+      :root { --nav-height: 60px; }
+
+      .config-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+
+      .nav-inner { gap: 0.75rem; }
+      .nav-links { gap: 0.85rem; }
+      .nav-links a { font-size: 0.66rem; min-height: 40px; }
+      .nav-links a.nav-cta { min-height: 34px; padding: 0.35rem 0.7rem; }
+
+      .hero > .wrap { padding-block: clamp(3rem, 8vw, 4.5rem); }
+      .hero-grid { gap: 2rem; }
+      .hero .lead { font-size: 1.02rem; }
+      .hero-claim { margin-top: var(--space-5); }
+
+      .chapter { padding-block: clamp(3.5rem, 9vw, 5rem); }
+      .chapter-head { margin-bottom: clamp(2.5rem, 7vw, 3.5rem); }
+
+      /* Touch-Targets vergrößern */
+      .stepper button { width: 46px; min-height: 46px; }
+      .stepper output { min-width: 68px; }
+
+      /* iOS zoomt bei Inputs unter 16px – verhindern */
+      .field input,
+      .field textarea { font-size: 16px; }
+
+      .offer-card { padding: 1.15rem 1.05rem; }
+      .summary-inner { padding: 1.25rem 1.1rem; }
+
+      .footer-bottom { justify-content: center; text-align: center; }
+    }
+
+    @media (max-width: 1080px) {
+      /* Toast über der Mobile-Bar anzeigen */
+      .toast {
+        bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+        width: max-content;
+        max-width: calc(100vw - 2rem);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay: 0ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      /* Inhalte müssen ohne Animation vollständig sichtbar sein */
+      .kinetic .rise {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .hero-aurora, .scroll-cue { display: none; }
+    }
+
+    /* =========================================================
+       INSURANCE MONDAY DARK THEME
+       Override-Layer über dem VTM-Basissystem.
+       Nachtblau-Anthrazit + Amber/Blau (Waveform-Duotone).
+       Platzhalter-Branding bis finale IM-Assets vorliegen.
+    ========================================================= */
+
+    :root {
+      --surface-page: #0e1320;
+      --text-primary: #f2f5fa;
+      --text-secondary: #b9c2d4;
+      --text-muted: #8791a3;
+
+      --border-soft: rgb(255 255 255 / 0.08);
+      --border-medium: rgb(255 255 255 / 0.16);
+      --border-electric: rgb(255 181 71 / 0.35);
+      --border-brass: rgb(255 181 71 / 0.28);
+
+      --action: #ffb547;
+      --action-hover: #ffc76e;
+      --action-soft: rgb(255 181 71 / 0.12);
+      --focus: #ffb547;
+
+      --c-cobalt-950: #0a0e19;
+      --c-cobalt-900: #0f1524;
+      --c-cobalt-800: #151c2e;
+
+      --c-paper: #131a2c;
+      --c-paper-blue: #10172a;
+      --c-neutral-100: #1c2337;
+      --c-neutral-200: #242d45;
+      --c-neutral-300: #33405f;
+      --c-neutral-500: #8791a3;
+      --c-neutral-700: #b9c2d4;
+
+      --c-blue-050: #1b2440;
+      --c-blue-100: #233054;
+
+      --c-brass-700: #c98418;
+      --c-brass-600: #d99226;
+      --c-brass-500: #ffb547;
+      --c-brass-300: #ffcf85;
+      --c-brass-100: #33260e;
+
+      --c-success-bg: #10291c;
+
+      --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px rgb(0 0 0 / 0.35);
+      --glow-electric: 0 0 0 1px rgb(255 181 71 / 0.14), 0 14px 44px rgb(255 181 71 / 0.10);
+      --glow-brass: 0 0 0 1px rgb(255 181 71 / 0.16), 0 14px 42px rgb(255 181 71 / 0.12);
+
+      --gradient-signature: linear-gradient(135deg, #ffcf85, #ffb547 46%, #c98418);
+      --gradient-electric-beam: linear-gradient(90deg, transparent 0%, rgb(255 181 71 / 0.08) 18%, rgb(255 181 71 / 0.85) 47%, rgb(255 244 220 / 0.95) 52%, rgb(79 141 247 / 0.5) 59%, transparent 100%);
+      --gradient-hero-atmosphere:
+        radial-gradient(circle at 78% 22%, rgb(255 181 71 / 0.10), transparent 30%),
+        radial-gradient(circle at 88% 70%, rgb(79 141 247 / 0.12), transparent 30%),
+        radial-gradient(circle at 12% 88%, rgb(255 181 71 / 0.05), transparent 24%),
+        linear-gradient(180deg, #0c1120 0%, #0e1320 55%, #0d1220 100%);
+    }
+
+    body {
+      color: var(--text-primary);
+      background: linear-gradient(180deg, rgb(255 181 71 / 0.02), transparent 420px), var(--surface-page);
+    }
+
+    ::selection { color: #161006; background: var(--c-brass-500); }
+
+    /* ------- Navigation ------- */
+    .site-nav {
+      background: rgb(14 19 32 / 0.86);
+      border-bottom: 1px solid rgb(255 255 255 / 0.08);
+      box-shadow: 0 8px 30px rgb(0 0 0 / 0.35);
+    }
+    .nav-links a::after {
+      background: linear-gradient(90deg, var(--c-brass-500), var(--c-brass-300));
+      box-shadow: 0 0 12px rgb(255 181 71 / 0.3);
+    }
+    .nav-links a.nav-cta {
+      color: #161006;
+      background: var(--c-brass-500);
+      box-shadow: 0 6px 18px rgb(255 181 71 / 0.25);
+    }
+    .nav-links a.nav-cta:hover { color: #161006; background: var(--c-brass-300); }
+    .wordmark { color: var(--c-white); }
+    .wordmark em { color: var(--c-brass-500); }
+    .wordmark-footer em { color: var(--c-brass-500); }
+    .brand-rail { background: #0a0e19; }
+    .brand-rail::before {
+      background: linear-gradient(90deg, #0a0e19 0%, #c98418 48%, #ffb547 78%, #4f8df7 96%, #9db9ff 100%);
+    }
+
+    /* ------- Hero ------- */
+    .hero-atmosphere::before {
+      background-image:
+        linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+    }
+    .hero-atmosphere::after {
+      background: linear-gradient(115deg, transparent 0 56%, rgb(255 181 71 / 0.05) 56.1% 56.25%, transparent 56.35% 100%);
+    }
+    .hero-orbit { border-color: rgb(255 255 255 / 0.09); }
+    .hero-orbit-b { border-color: rgb(255 181 71 / 0.16); }
+    .hero-signal { box-shadow: 0 0 18px rgb(255 181 71 / 0.3); }
+    .hero-node {
+      background: var(--c-brass-500);
+      border-color: #0e1320;
+      box-shadow: 0 0 0 5px rgb(255 181 71 / 0.10), 0 0 24px rgb(255 181 71 / 0.4);
+    }
+    .hero-node-b {
+      background: #4f8df7;
+      box-shadow: 0 0 0 5px rgb(79 141 247 / 0.10), 0 0 20px rgb(79 141 247 / 0.35);
+    }
+    .hero-aurora {
+      background:
+        radial-gradient(36% 30% at 26% 28%, rgb(255 181 71 / 0.13), transparent 62%),
+        radial-gradient(28% 26% at 74% 16%, rgb(79 141 247 / 0.12), transparent 60%),
+        radial-gradient(34% 32% at 82% 72%, rgb(255 181 71 / 0.09), transparent 62%);
+    }
+    .hero-video-layer::after {
+      background: linear-gradient(90deg,
+        rgb(10 14 25 / 0.94) 0%,
+        rgb(10 14 25 / 0.72) 38%,
+        rgb(10 14 25 / 0.18) 72%,
+        rgb(10 14 25 / 0.05) 100%);
+    }
+    @supports ((background-clip: text) or (-webkit-background-clip: text)) {
+      .gradient-text {
+        background: linear-gradient(105deg, #ffb547 0%, #ffb547 28%, #ffcf85 42%, #fff3da 49%, #ffb547 58%, #e29a2b 100%);
+        background-position: 100% 50%;
+        background-size: 240% 100%;
+        background-clip: text;
+        -webkit-background-clip: text;
+      }
+    }
+    .signal-line {
+      background: linear-gradient(90deg, #0a0e19 0 16%, #c98418 16% 74%, #4f8df7 74% 77%, transparent 77%);
+    }
+    .signal-line::before {
+      background: var(--c-brass-500);
+      border-color: #0e1320;
+      box-shadow: 0 0 0 4px rgb(255 181 71 / 0.12), 0 0 18px rgb(255 181 71 / 0.4);
+    }
+    .kicker::before {
+      background: linear-gradient(90deg, var(--c-brass-600), var(--c-brass-500));
+      box-shadow: 0 0 12px rgb(255 181 71 / 0.3);
+    }
+    .eyebrow::before {
+      background: var(--c-brass-500);
+      border-color: #0e1320;
+      box-shadow: 0 0 0 4px rgb(255 181 71 / 0.10), 0 0 16px rgb(255 181 71 / 0.35);
+    }
+    .scroll-cue::after { background: linear-gradient(180deg, var(--c-brass-500), transparent); }
+    .hero-prompt input { caret-color: var(--c-brass-300); }
+    .prompt-send:hover { background: var(--c-brass-500); color: #161006; }
+    .goal-chip:hover { border-color: var(--c-brass-300); }
+
+    /* ------- Buttons & Tags ------- */
+    .button-primary {
+      color: #161006;
+      background: var(--c-brass-500);
+      box-shadow: 0 8px 22px rgb(255 181 71 / 0.22), inset 0 1px 0 rgb(255 255 255 / 0.25);
+    }
+    .button-primary:hover {
+      color: #161006;
+      background: var(--c-brass-300);
+      box-shadow: 0 12px 30px rgb(255 181 71 / 0.3), 0 0 0 1px rgb(255 181 71 / 0.25);
+    }
+    .button-secondary {
+      color: var(--text-primary);
+      background: transparent;
+      border-color: rgb(255 255 255 / 0.25);
+    }
+    .button-secondary:hover {
+      color: var(--c-white);
+      background: rgb(255 255 255 / 0.06);
+      border-color: var(--c-brass-300);
+      box-shadow: 0 10px 26px rgb(0 0 0 / 0.3);
+    }
+    .tag { color: var(--text-secondary); background: #151c2e; }
+    .tag-electric { color: #9db9ff; background: #1b2440; border-color: rgb(79 141 247 / 0.35); }
+    .tag-brass { color: var(--c-brass-300); background: #241c0b; border-color: rgb(255 181 71 / 0.3); }
+    .tag-success { color: #5fd38d; background: #10291c; border-color: rgb(95 211 141 / 0.3); }
+
+    /* ------- Band / Kapitel ------- */
+    .client-band { background: #0b101d; }
+    .client-band .band-names li { color: #d7dded; opacity: 0.75; }
+    .chapter:nth-of-type(even) {
+      background: linear-gradient(180deg, rgb(255 181 71 / 0.025), transparent 190px), var(--surface-page);
+    }
+    .chapter::before {
+      background-image: linear-gradient(90deg, transparent 0 49.9%, rgb(255 255 255 / 0.04) 50%, transparent 50.1%);
+    }
+    .chapter-head::before { -webkit-text-stroke: 1px rgb(255 255 255 / 0.07); }
+    .chapter-head::after {
+      background: linear-gradient(90deg, #c98418 0 14%, #ffb547 14% 46%, #4f8df7 46% 48%, rgb(255 255 255 / 0.08) 48% 100%);
+    }
+
+    /* ------- Leistungs-Cards ------- */
+    .offer-card { background: linear-gradient(180deg, #161e31, #141a2b); }
+    .offer-card::before { background: linear-gradient(90deg, var(--c-brass-500), var(--c-brass-300), transparent); }
+    .offer-card::after { background: linear-gradient(225deg, rgb(255 255 255 / 0.06) 0 48%, transparent 49%); }
+    .offer-card.is-selected {
+      border-color: var(--c-brass-500);
+      box-shadow: 0 0 0 1px var(--c-brass-500), 0 14px 44px rgb(255 181 71 / 0.14);
+    }
+    .is-selected .offer-check .box {
+      border-color: var(--c-brass-500);
+      background: var(--c-brass-500);
+      box-shadow: 0 0 0 4px rgb(255 181 71 / 0.15);
+    }
+    .is-selected .offer-check svg path { stroke: #161006; }
+    .offer-check .box { background: #0f1524; border-color: rgb(255 255 255 / 0.25); }
+    .offer-includes li::before { background: var(--c-brass-500); box-shadow: 0 0 8px rgb(255 181 71 / 0.4); }
+    .offer-card.is-request.is-selected {
+      border-color: var(--c-brass-500);
+      box-shadow: 0 0 0 1px var(--c-brass-500), 0 14px 42px rgb(255 181 71 / 0.16);
+    }
+    .is-request.is-selected .offer-check .box { border-color: var(--c-brass-500); background: var(--c-brass-500); }
+    .offer-price .price-request { color: var(--c-brass-300); }
+    .offer-badge { color: var(--c-brass-300); background: #241c0b; border-color: rgb(255 181 71 / 0.3); }
+    .offer-hint strong { color: #5fd38d; }
+
+    .stepper { background: #0f1524; }
+    .stepper button { background: #1b2440; color: #cdd8f5; }
+    .stepper button:hover { background: #233054; color: #fff; }
+    .stepper button:disabled { color: #4a5470; background: #131a2c; }
+
+    /* ------- Presets ------- */
+    .preset-card { background: linear-gradient(180deg, #1a2338, #151c2e 55%); border-color: rgb(255 255 255 / 0.12); }
+    .preset-card::before { background: linear-gradient(90deg, #c98418, #ffb547, #4f8df7); }
+    .preset-card:hover { border-color: var(--c-brass-500); }
+    .preset-badge { background: #241c0b; border-color: rgb(255 181 71 / 0.3); color: var(--c-brass-300); }
+    .preset-card.is-featured .preset-badge { background: var(--c-brass-500); color: #161006; }
+    .preset-price span { color: var(--text-muted); }
+
+    /* ------- Summary ------- */
+    .summary-panel {
+      background: radial-gradient(circle at 90% 0%, rgb(255 181 71 / 0.15), transparent 34%),
+        linear-gradient(125deg, #0d1322 0%, #131b30 42%, #1a2440 100%);
+    }
+    .summary-panel::before { background: linear-gradient(90deg, var(--c-brass-300), #4f8df7, transparent); }
+    .summary-panel .meta { color: var(--c-brass-300); }
+    .summary-panel .button-primary { background: var(--c-brass-500); color: #161006; }
+    .summary-panel .button-primary:hover { background: var(--c-brass-300); color: #161006; }
+    .summary-reassure li::before { color: var(--c-brass-300); }
+    .summary-list .item-amount.is-request { color: var(--c-brass-300); }
+
+    /* ------- Bento ------- */
+    .bento-tile { background: linear-gradient(180deg, #151c2e, #12182a 70%); }
+    .bento-tile.is-dark {
+      background:
+        radial-gradient(circle at 85% 8%, rgb(255 181 71 / 0.18), transparent 42%),
+        radial-gradient(circle at 12% 95%, rgb(79 141 247 / 0.12), transparent 34%),
+        linear-gradient(125deg, #0a0e19 0%, #101830 42%, #16223e 100%);
+      box-shadow: 0 0 0 1px rgb(255 181 71 / 0.14), 0 24px 60px rgb(0 0 0 / 0.4);
+    }
+    .bento-tile.is-dark::before { background: linear-gradient(90deg, transparent, var(--c-brass-500), #4f8df7, transparent); }
+    .bento-tile.is-dark .meta { color: var(--c-brass-300); }
+    .bento-tile.is-brass { background: linear-gradient(90deg, rgb(255 181 71 / 0.08), transparent 60%), #191408; border-color: rgb(255 181 71 / 0.25); }
+    .bento-tile.is-brass .bento-num { color: var(--c-brass-300); }
+    .bento-names li { color: #d7dded; opacity: 0.8; }
+
+    /* ------- Programme ------- */
+    .program-card { background: #151c2e; box-shadow: 0 -10px 30px rgb(0 0 0 / 0.25), 0 24px 60px rgb(0 0 0 / 0.45); }
+    .program-card::before { background: linear-gradient(90deg, var(--c-brass-500), var(--c-brass-300), transparent 70%); }
+    .program-card.is-alt { background: linear-gradient(180deg, #1a2338, #151c2e 60%); }
+    .program-card.is-dark {
+      background: radial-gradient(circle at 88% 10%, rgb(255 181 71 / 0.16), transparent 40%),
+        linear-gradient(125deg, #0a0e19 0%, #101830 42%, #17233f 100%);
+    }
+    .program-card.is-dark .meta { color: var(--c-brass-300); }
+    .program-card.is-dark .offer-includes li::before { background: var(--c-brass-300); }
+    .program-hero .program-hero-copy .meta { color: var(--c-brass-300); }
+
+    /* ------- Note / FAQ / Formular ------- */
+    .note {
+      color: var(--text-secondary);
+      background: linear-gradient(90deg, rgb(255 181 71 / 0.06), transparent), #131a2e;
+      border-color: rgb(255 181 71 / 0.2);
+      border-left-color: var(--c-brass-500);
+    }
+    .faq-item { background: #151c2e; }
+    .faq-item summary::after { color: var(--c-brass-500); border-color: var(--border-medium); }
+    .faq-item[open] summary::after { background: #241c0b; }
+    .field input, .field textarea {
+      background: #0f1524;
+      border-color: rgb(255 255 255 / 0.16);
+      color: var(--text-primary);
+    }
+    .field input::placeholder, .field textarea::placeholder { color: #67718a; }
+    .field input:focus, .field textarea:focus {
+      border-color: var(--c-brass-500);
+      box-shadow: 0 0 0 3px rgb(255 181 71 / 0.18);
+    }
+    .form-recap { background: #131a2c; }
+    .form-reassure li::before { color: #5fd38d; }
+    .form-success {
+      background: linear-gradient(90deg, rgb(95 211 141 / 0.07), transparent), #10291c;
+      border-color: rgb(95 211 141 / 0.3);
+      border-left-color: #5fd38d;
+    }
+    .form-success h3 { color: #5fd38d; }
+    .form-status.is-error { color: #ff9d9d; background: #2d1218; border-color: rgb(255 120 120 / 0.3); }
+
+    /* ------- Footer ------- */
+    .site-footer {
+      background:
+        radial-gradient(circle at 84% 12%, rgb(255 181 71 / 0.14), transparent 28%),
+        radial-gradient(circle at 18% 100%, rgb(79 141 247 / 0.10), transparent 24%),
+        #0a0e19;
+    }
+    .site-footer .meta { color: var(--c-brass-300); }
+  </style>
+</head>
+<body id="top" data-catalog-order="podcast,reichweite,content,anfrage">
+  <a class="skip-link" href="#konfigurator">Zum Konfigurator springen</a>
+
+  <div class="brand-rail" aria-hidden="true"></div>
+
+  <nav class="site-nav" aria-label="Hauptnavigation">
+    <div class="wrap-wide nav-inner">
+      <a class="logo-link" href="#top" aria-label="VersicherungsTech Magazin – zum Anfang">
+        <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-hidden="true">
+          <g>
+            <rect x="6" y="38" width="9" height="24" rx="4.5" fill="#ffb547"/>
+            <rect x="21" y="26" width="9" height="48" rx="4.5" fill="#ffb547"/>
+            <rect x="36" y="12" width="9" height="76" rx="4.5" fill="#ffb547"/>
+            <rect x="51" y="24" width="9" height="52" rx="4.5" fill="#4f8df7"/>
+            <rect x="66" y="34" width="9" height="32" rx="4.5" fill="#4f8df7"/>
+            <rect x="81" y="42" width="9" height="16" rx="4.5" fill="#4f8df7"/>
+          </g>
+        </svg>
+        <span class="wordmark">Insurance<em>Monday</em></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#konfigurator">Konfigurator</a></li>
+        <li><a href="#podcast">Podcast</a></li>
+        <li><a href="#magazin">Magazin</a></li>
+        <li><a href="#content">Content</a></li>
+        <li><a href="#programme">Jahresprogramme</a></li>
+        <li><a class="nav-cta" href="#anfrage">Anfrage senden</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- =====================================================
+       HERO
+  ====================================================== -->
+  <header class="hero" aria-labelledby="hero-title">
+    <div class="hero-video-layer" aria-hidden="true">
+      <video id="hero-video" muted loop playsinline preload="none"></video>
+    </div>
+    <div class="hero-aurora" aria-hidden="true"></div>
+    <div class="hero-atmosphere" aria-hidden="true">
+      <span class="hero-orbit hero-orbit-a"></span>
+      <span class="hero-orbit hero-orbit-b"></span>
+      <span class="hero-signal"></span>
+      <span class="hero-node hero-node-a"></span>
+      <span class="hero-node hero-node-b"></span>
+    </div>
+
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Insurance Monday Angebotsplattform</p>
+
+          <h1 id="hero-title" class="kinetic">
+            <span class="rise" style="--d: 60ms;">Ihr</span>
+            <span class="rise" style="--d: 150ms;">Thema.</span><br>
+            <span class="rise" style="--d: 300ms;"><span class="gradient-text">Im Ohr der Branche.</span></span>
+          </h1>
+
+          <p class="lead">
+            Rund 35.000 Downloads pro Monat, gehört von den Entscheidern der Versicherungsbranche: Stellen Sie Ihr Paket aus Podcast, Audio-Werbung, Magazin und LinkedIn in unter 2 Minuten selbst zusammen – transparent kalkuliert.
+          </p>
+
+          <div class="signal-line" aria-hidden="true"></div>
+
+          <div class="button-row">
+            <a class="button button-primary" href="#konfigurator">
+              Jetzt Paket zusammenstellen – unverbindlich
+            </a>
+            <a class="button button-secondary" href="#programme">
+              Jahresprogramme ansehen
+            </a>
+          </div>
+
+          <ul class="form-reassure">
+            <li>Antwort binnen 24 Stunden</li>
+            <li>Keine Zahlungspflicht</li>
+            <li>Kein Pitch, kein Druck</li>
+          </ul>
+
+          <p class="hero-claim">Der Podcast der Versicherungsbranche.</p>
+        </div>
+
+        <aside class="hero-panel" aria-labelledby="goal-title">
+          <p class="meta">Schnellstart</p>
+          <h2 id="goal-title">Was möchten Sie erreichen?</h2>
+
+          <form class="hero-prompt-form" id="goal-form">
+            <label class="sr-only" for="goal-input">
+              Ihr Ziel in der Versicherungsbranche
+            </label>
+            <div class="hero-prompt">
+              <input
+                id="goal-input"
+                type="text"
+                placeholder="Ihr Ziel in der Versicherungsbranche …"
+                autocomplete="off"
+                maxlength="200"
+              >
+              <button type="submit" class="prompt-send" aria-label="Ziel absenden">→</button>
+            </div>
+          </form>
+
+          <div class="goal-chips" role="group" aria-label="Ziel wählen">
+            <button type="button" class="goal-chip" data-goal="starter">
+              Sichtbarkeit aufbauen
+            </button>
+            <button type="button" class="goal-chip" data-goal="authority">
+              Thought Leader werden
+            </button>
+            <button type="button" class="goal-chip" data-goal="market">
+              Maximale Präsenz
+            </button>
+            <button type="button" class="goal-chip" data-goal="custom">
+              Individuell kombinieren
+            </button>
+          </div>
+
+          <p class="goal-hint">
+            Ein Klick wählt ein passendes Startpaket – jederzeit frei
+            anpassbar. Angebot in unter 2 Minuten, Antwort in 24&nbsp;h.
+          </p>
+        </aside>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">Scrollen</div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- =====================================================
+         LESERSCHAFT · SOCIAL PROOF
+    ====================================================== -->
+    <aside class="client-band" aria-label="Leserschaft">
+      <div class="wrap">
+        <p class="band-label">Gehört von Entscheidern bei</p>
+        <ul class="band-names">
+          <li>ERGO</li>
+          <li>HUK-COBURG</li>
+          <li>Provinzial</li>
+          <li>BarmeniaGothaer</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- =====================================================
+         01 · KONFIGURATOR
+    ====================================================== -->
+    <section class="chapter" id="konfigurator" aria-labelledby="konfigurator-title">
+      <div class="wrap">
+        <header class="chapter-head reveal" data-index="01">
+          <div>
+            <p class="kicker">01 · Leistungs-Konfigurator</p>
+            <h2 id="konfigurator-title">Modular zusammenstellen</h2>
+          </div>
+          <p class="lead">
+            Wählen Sie einzelne Leistungen aus und legen Sie Laufzeit oder
+            Stückzahl fest. Alle Preise netto zuzüglich Umsatzsteuer.
+          </p>
+        </header>
+
+        <div class="config-layout">
+          <div class="config-groups">
+
+            <!-- Beliebte Pakete -->
+            <div class="preset-block" id="pakete">
+              <div class="preset-head">
+                <h3>Beliebte Kombinationen</h3>
+                <p class="meta">1 Klick · danach frei anpassbar</p>
+              </div>
+              <div class="preset-grid" id="preset-grid">
+                <article class="preset-card" data-preset="starter">
+                  <span class="preset-badge">Schneller Einstieg</span>
+                  <h4>Sichtbarkeits-Start</h4>
+                  <p class="offer-desc">Der kompakte Einstieg: gesehen werden, wo die Branche liest.</p>
+                  <ul class="offer-includes">
+                    <li>Fachartikel · 1 Artikel</li>
+                    <li>Newsletter-Sponsoring · 3 Monat(e)</li>
+                    <li>Sponsored LinkedIn Post · 5 Post(s)</li>
+                  </ul>
+                  <p class="preset-price">9.975 €<span>gesamt netto</span></p>
+                  <button type="button" class="button button-secondary">Paket übernehmen</button>
+                </article>
+                <article class="preset-card is-featured" data-preset="authority">
+                  <span class="preset-badge">Meistgewählt</span>
+                  <h4>Thought-Leader-Paket</h4>
+                  <p class="offer-desc" style="color: rgb(255 255 255 / 0.78);">Ihr Kopf und Ihr Thema werden in der Branche verankert.</p>
+                  <ul class="offer-includes">
+                    <li>Einzelne Podcast-Episode · 1 Episode(n)</li>
+                    <li>Executive Interview · 1 Interview(s)</li>
+                    <li>Fachartikel · 2 Artikel</li>
+                    <li>LinkedIn as a Service · 6 Monat(e)</li>
+                  </ul>
+                  <p class="preset-price">21.500 €<span>gesamt netto</span></p>
+                  <button type="button" class="button button-primary">Paket übernehmen</button>
+                </article>
+                <article class="preset-card" data-preset="market">
+                  <span class="preset-badge">Maximale Präsenz</span>
+                  <h4>Marktführer-Paket</h4>
+                  <p class="offer-desc">Volle Sichtbarkeit über alle Kanäle – ein Quartal lang.</p>
+                  <ul class="offer-includes">
+                    <li>Quartalssponsoring Insurance Monday · 1 Quartal(e)</li>
+                    <li>Newsletter-Sponsoring · 3 Monat(e)</li>
+                    <li>Werbebanner Website + VTM App · 3 Monat(e)</li>
+                    <li>Case Study inkl. Lead-Liste · 1 Case Studies</li>
+                  </ul>
+                  <p class="preset-price">44.700 €<span>gesamt netto</span></p>
+                  <button type="button" class="button button-secondary">Paket übernehmen</button>
+                </article>
+              </div>
+            </div>
+
+            <!-- Podcast & Audio -->
+            <div class="config-group" id="podcast">
+              <div class="config-group-head">
+                <h3>Podcast &amp; Audio</h3>
+                <p class="meta">Insurance Monday · ca. 35.000 Downloads / Monat</p>
+              </div>
+              <div class="config-grid" data-group="podcast">
+                <article class="offer-card" data-id="quartalssponsoring">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Sponsoring · pro Quartal</p>
+                      </div>
+                      <h4>Quartalssponsoring Insurance Monday</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Quartalssponsoring Insurance Monday auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Das Flaggschiff: Ihr Unternehmen ein Quartal lang als offizieller Sponsor des reichweitenstärksten Podcasts der Branche.</p>
+                  <ul class="offer-includes">
+                    <li>3 komplette Podcast-Episoden zu Ihrem Thema</li>
+                    <li>Bewerbung auf LinkedIn & allen gängigen Podcast-Plattformen</li>
+                    <li>Produktion Ihres Audio-Werbespots + Ausspielung in 30 weiteren Episoden (mitten in der Folge)</li>
+                    <li>Offizielle Nennung als Sponsor auf allen Materialien</li>
+                  </ul>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong>30.000 €</strong><span>pro Quartal</span>
+                    </div>
+                    <div class="stepper" aria-label="Menge wählen">
+                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                      <output>1 Quartal(e)</output>
+                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="offer-card" data-id="podcast-episode">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Einzelformat</p>
+                        <span class="offer-badge">Bestseller</span>
+                      </div>
+                      <h4>Einzelne Podcast-Episode</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Einzelne Podcast-Episode auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Ihr Experte im Gespräch bei Insurance Monday – eine ganze Folge zu Ihrem Thema, erzählt an echten Fällen aus der Praxis.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong>3.500 €</strong><span>pro Episode</span>
+                    </div>
+                    <div class="stepper" aria-label="Menge wählen">
+                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                      <output>1 Episode(n)</output>
+                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="offer-card" data-id="podcast-ads">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Podcast-Werbung</p>
+                      </div>
+                      <h4>Podcast-Werbespot (Pre-Roll)</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Podcast-Werbespot (Pre-Roll) auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Ihr Werbespot am Anfang von drei Episoden – dort, wo die Aufmerksamkeit am höchsten ist.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong>2.500 €</strong><span>pro Paket (3 Episoden)</span>
+                    </div>
+                    <div class="stepper" aria-label="Menge wählen">
+                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                      <output>1 Paket(e)</output>
+                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Magazin: Reichweite & Sichtbarkeit -->
+            <div class="config-group" id="magazin">
+              <div class="config-group-head">
+                <h3>Magazin · Reichweite &amp; Sichtbarkeit</h3>
+                <p class="meta">Website · App · Newsletter mit 6.000+ Empfängern</p>
+              </div>
+              <div class="config-grid" data-group="reichweite">
+                <article class="offer-card" data-id="banner-web">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Werbebanner</p>
+                        <span class="offer-badge">Bestseller</span>
+                      </div>
+                      <h4>Website-Werbebanner</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Website-Werbebanner auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Ihr Banner auf allen Seiten von versicherungstech-magazin.de – dauerhaft präsent im redaktionellen Umfeld.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong>1.200 €</strong><span>pro Monat</span>
+                    </div>
+                    <div class="stepper" aria-label="Menge wählen">
+                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                      <output>1 Monat(e)</output>
+                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="offer-card" data-id="banner-app">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Werbebanner + App</p>
+                      </div>
+                      <h4>Werbebanner Website + VTM App</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Werbebanner Website + VTM App auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Maximale Präsenz: Ihr Banner auf allen Webseiten und zusätzlich in der VTM App – direkt auf dem Startbildschirm der Entscheider.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong>2.000 €</strong><span>pro Monat</span>
+                    </div>
+                    <div class="stepper" aria-label="Menge wählen">
+                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                      <output>1 Monat(e)</output>
+                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="offer-card" data-id="newsletter">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Newsletter</p>
+                        <span class="offer-badge">Beliebt</span>
+                      </div>
+                      <h4>Newsletter-Sponsoring</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Newsletter-Sponsoring auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Exklusive Präsenz im VTM Briefing – 6.000+ Empfänger, rund 50 % Öffnungsrate, direkt im Posteingang der Branche.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong>1.900 €</strong><span>pro Monat</span>
+                    </div>
+                    <div class="stepper" aria-label="Menge wählen">
+                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                      <output>1 Monat(e)</output>
+                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Magazin: Content & Thought Leadership -->
+            <div class="config-group" id="content">
+              <div class="config-group-head">
+                <h3>Magazin · Content &amp; Thought Leadership</h3>
+                <p class="meta">Redaktionell produziert · werblich gekennzeichnet</p>
+              </div>
+              <div class="config-grid" data-group="content">
+                <article class="offer-card" data-id="fachartikel">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Gesponserter Fachbeitrag</p>
+                      </div>
+                      <h4>Fachartikel</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Fachartikel auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Von unserer Redaktion geschriebener Fachbeitrag zu Ihrem Thema – auf der Website, in der App und angeteasert im Newsletter.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong>900 €</strong><span>pro Artikel</span>
+                    </div>
+                    <div class="stepper" aria-label="Menge wählen">
+                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                      <output>1 Artikel</output>
+                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="offer-card" data-id="interview">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Interview</p>
+                      </div>
+                      <h4>Executive Interview</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Executive Interview auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Ihre Führungskraft im redaktionellen Interview – Positionierung über Person und Haltung statt Werbebotschaft.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong>1.200 €</strong><span>pro Interview</span>
+                    </div>
+                    <div class="stepper" aria-label="Menge wählen">
+                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                      <output>1 Interview(s)</output>
+                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="offer-card" data-id="casestudy">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Praxisbericht + Kontakte</p>
+                      </div>
+                      <h4>Case Study inkl. Lead-Liste</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Case Study inkl. Lead-Liste auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Ihr Kundenprojekt als überzeugende Erfolgsgeschichte – inklusive Kontaktliste aller Interessenten, die den Bericht angefordert haben.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong>3.000 €</strong><span>pro Case Study</span>
+                    </div>
+                    <div class="stepper" aria-label="Menge wählen">
+                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                      <output>1 Case Studies</output>
+                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="offer-card" data-id="linkedin-service">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">LinkedIn as a Service</p>
+                      </div>
+                      <h4>LinkedIn as a Service</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="LinkedIn as a Service auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Wir liefern 4 fertige LinkedIn-Beiträge pro Monat für die Profile Ihrer Vertriebs- und Führungskräfte – damit sie zu relevanten Versicherungsthemen als Experten sichtbar werden.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong>2.500 €</strong><span>pro Monat</span>
+                    </div>
+                    <div class="stepper" aria-label="Menge wählen">
+                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                      <output>1 Monat(e)</output>
+                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="offer-card" data-id="sponsored-post">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">VTM LinkedIn-Kanal</p>
+                      </div>
+                      <h4>Sponsored LinkedIn Post</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Sponsored LinkedIn Post auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Ihr Beitrag über den VTM-Kanal – dort, wo die Branche täglich mitliest. Mengenrabatt: ab 5 Posts −10 %, ab 10 Posts −20 %.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong>750 €</strong><span>pro Post</span>
+                    </div>
+                    <div class="stepper" aria-label="Menge wählen">
+                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                      <output>1 Post(s)</output>
+                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Programm-Bausteine -->
+            <div class="config-group" id="bausteine">
+              <div class="config-group-head">
+                <h3>Programm-Bausteine</h3>
+                <p class="meta">Individuell kalkuliert · Preis auf Anfrage</p>
+              </div>
+              <div class="config-grid" data-group="anfrage">
+                <article class="offer-card is-request" data-id="marktcheck">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Marktbefragung</p>
+                      </div>
+                      <h4>Marktcheck im Entscheider-Panel</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Marktcheck im Entscheider-Panel auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Wir befragen unser Netzwerk aus Führungskräften der Versicherungsbranche zu Ihrem Thema. Das Ergebnis: eine zitierfähige Zahl für Presse und Vertrieb.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong class="price-request">Auf Anfrage</strong><span>individuell kalkuliert</span>
+                    </div>
+                    <span class="tag tag-brass">Im Gespräch klären</span>
+                  </div>
+                </article>
+                <article class="offer-card is-request" data-id="webinar">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Webinar + Kontakte</p>
+                      </div>
+                      <h4>Fach-Webinar mit Teilnehmerliste</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Fach-Webinar mit Teilnehmerliste auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">45 Minuten unter VTM-Flagge: Wir moderieren, Ihr Experte zeigt die Lösung an einem konkreten Fall. Die komplette Anmeldeliste geht an Ihren Vertrieb – jede Anmeldung ist echtes Interesse.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong class="price-request">Auf Anfrage</strong><span>individuell kalkuliert</span>
+                    </div>
+                    <span class="tag tag-brass">Im Gespräch klären</span>
+                  </div>
+                </article>
+                <article class="offer-card is-request" data-id="commentaries">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Dauerpräsenz</p>
+                      </div>
+                      <h4>Experten-Statements</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Experten-Statements auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Kurze Zitate und Einschätzungen Ihres Experten in der laufenden VTM-Berichterstattung – wirken redaktionell statt werblich und halten Ihr Gesicht in der Branche präsent.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong class="price-request">Auf Anfrage</strong><span>individuell kalkuliert</span>
+                    </div>
+                    <span class="tag tag-brass">Im Gespräch klären</span>
+                  </div>
+                </article>
+                <article class="offer-card is-request" data-id="exklusiv">
+                  <div class="offer-top">
+                    <div>
+                      <div class="offer-format-row">
+                        <p class="offer-format">Exklusivität</p>
+                      </div>
+                      <h4>Kategorie-Exklusivität</h4>
+                    </div>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Kategorie-Exklusivität auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </button>
+                  </div>
+                  <p class="offer-desc">Ihr Thema gehört Ihnen allein: In Ihrer Kategorie tritt kein weiterer Werbepartner im VTM auf – die volle Aufmerksamkeit liegt bei Ihnen.</p>
+                  <div class="offer-bottom">
+                    <div class="offer-price">
+                      <strong class="price-request">Auf Anfrage</strong><span>individuell kalkuliert</span>
+                    </div>
+                    <span class="tag tag-brass">Im Gespräch klären</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Zusammenfassung -->
+          <aside class="summary-panel" id="zusammenfassung" aria-labelledby="summary-title">
+            <div class="summary-inner">
+              <p class="meta">Ihre Auswahl</p>
+              <h3 id="summary-title">Zusammenfassung</h3>
+
+              <p class="summary-empty" id="summary-empty">
+                Noch keine Leistungen ausgewählt. Wählen Sie im
+                Konfigurator einfach die Bausteine an, die Sie
+                interessieren.
+              </p>
+
+              <ul class="summary-list" id="summary-list"></ul>
+
+              <div class="summary-total" id="summary-total" aria-live="polite" hidden>
+                <div class="total-row">
+                  <span class="total-label">Gesamt netto</span>
+                  <span class="total-value" id="total-value">0&nbsp;€</span>
+                </div>
+                <p class="summary-savings" id="summary-savings" hidden></p>
+                <p class="total-note">
+                  zzgl. gesetzlicher USt. · unverbindliche Konfiguration
+                </p>
+                <p class="total-note" id="request-note" hidden></p>
+              </div>
+
+              <div class="summary-actions">
+                <a class="button button-primary" href="#anfrage">
+                  Jetzt unverbindlich anfragen
+                </a>
+                <button class="button button-secondary" type="button" id="copy-config">
+                  Konfiguration kopieren
+                </button>
+                <button class="button button-secondary" type="button" id="reset-config">
+                  Auswahl zurücksetzen
+                </button>
+              </div>
+
+              <ul class="summary-reassure">
+                <li>Antwort binnen 24 Stunden</li>
+                <li>Keine Zahlungspflicht, keine Vorkasse</li>
+                <li>Erste Inhalte i.&nbsp;d.&nbsp;R. binnen 10 Werktagen live</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         02 · WARUM VTM
+    ====================================================== -->
+    <section class="chapter" id="warum" aria-labelledby="warum-title">
+      <div class="wrap">
+        <header class="chapter-head reveal" data-index="02">
+          <div>
+            <p class="kicker">02 · Warum Insurance Monday</p>
+            <h2 id="warum-title">Fachrelevanz statt Streuverlust</h2>
+          </div>
+          <p class="lead">
+            Insurance Monday ist der reichweitenstärkste Podcast der Versicherungsbranche – im Partnernetzwerk mit dem VersicherungsTech Magazin. Zur Hörerschaft zählen Entscheiderinnen und Entscheider führender Versicherer.
+          </p>
+        </header>
+
+        <div class="bento-grid">
+          <article class="bento-tile is-dark has-photo bento-a reveal">
+            <div class="tile-media" aria-hidden="true">
+              <img
+                src="assets/podcast-mic.webp"
+                onerror="this.onerror=null;this.src='https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260721_192906_3bef134c-6d43-48a9-abc0-eb93b3b14d4b_min.webp';"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <p class="meta">Insurance Monday · Podcast</p>
+            <p class="bento-num">35.000</p>
+            <p>
+              Downloads pro Monat – der reichweitenstärkste Podcast der
+              Versicherungsbranche. Ihr Thema erreicht Entscheider dort,
+              wo sie zuhören: unterwegs, konzentriert, ohne Werbebanner
+              drumherum.
+            </p>
+          </article>
+
+          <article class="bento-tile bento-b reveal d1">
+            <p class="meta">VTM Briefing · Newsletter</p>
+            <p class="bento-num">6.000+</p>
+            <p>Empfänger · rund 50&nbsp;% Öffnungsrate – direkt im Posteingang.</p>
+          </article>
+
+          <article class="bento-tile bento-c reveal d2">
+            <p class="meta">LinkedIn · Team-Netzwerk</p>
+            <p class="bento-num">20.000+</p>
+            <p>Follower über VTM-Kanal und persönliche Accounts des Teams.</p>
+          </article>
+
+          <article class="bento-tile bento-d reveal">
+            <p class="meta">Hörerschaft</p>
+            <ul class="bento-names">
+              <li>ERGO</li>
+              <li>HUK-COBURG</li>
+              <li>Provinzial</li>
+              <li>BarmeniaGothaer</li>
+            </ul>
+            <p>
+              Zur Hörer- und Leserschaft im Partnernetzwerk zählen Vorstandsmitglieder führender Versicherer. Fachrelevanz statt Streuverlust.
+            </p>
+          </article>
+
+          <article class="bento-tile is-brass bento-e reveal d1">
+            <p class="meta">Edelman / LinkedIn B2B-Studie</p>
+            <p class="bento-num">73&nbsp;%</p>
+            <p>
+              der B2B-Entscheider halten Fachbeiträge für
+              vertrauenswürdiger als Marketingmaterial – genau solche
+              Beiträge produzieren wir mit Ihnen.
+            </p>
+          </article>
+        </div>
+
+        <div class="note">
+          <strong>Redaktionelle Leitplanken:</strong> Bezahlte Inhalte werden
+          eindeutig gekennzeichnet. Redaktionelle Berichterstattung bleibt
+          unabhängig und ist nicht Bestandteil buchbarer Leistungen.
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         03 · JAHRESPROGRAMME
+    ====================================================== -->
+    <section class="chapter" id="programme" aria-labelledby="programme-title">
+      <div class="wrap">
+        <header class="chapter-head reveal" data-index="03">
+          <div>
+            <p class="kicker">03 · Jahresprogramme</p>
+            <h2 id="programme-title">Lieber ein geführtes Programm?</h2>
+          </div>
+          <p class="lead">
+            Einzelleistungen schaffen Sichtbarkeit – eine Marktposition
+            entsteht über zwölf Monate. Unsere Jahresprogramme bündeln die
+            Bausteine zu einem geführten Plan mit Quartals-Reviews.
+          </p>
+        </header>
+
+        <div class="program-hero reveal">
+          <img
+            src="assets/network-band.webp"
+            onerror="this.onerror=null;this.src='https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260721_192908_bc06911d-317d-4267-81fb-d7286276d76e_min.webp';"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          >
+          <div class="program-hero-copy">
+            <p class="meta">Präsenz, die ankommt</p>
+            <p>Sichtbarkeit, Fachautorität und die richtigen Kontakte – vernetzt über zwölf Monate.</p>
+          </div>
+        </div>
+
+        <div class="stack-wrap">
+          <article class="program-card stack-card">
+            <div class="program-main">
+              <p class="meta">01 · Für Start-ups</p>
+              <h4>VTM Startup Presence</h4>
+              <p>
+                Als auffindbarer, verständlicher Anbieter wahrgenommen
+                werden – das kompakte Jahrespaket mit monatlicher
+                Sichtbarkeit, bewusst schlank für Start-up-Budgets.
+              </p>
+              <p class="program-price">
+                ab 12.000&nbsp;€
+                <span>pro Jahr · netto · monatlich zahlbar</span>
+              </p>
+            </div>
+            <div class="program-side">
+              <ul class="offer-includes">
+                <li>1× Podcast-Episode bei Insurance Monday</li>
+                <li>2× Fachartikel</li>
+                <li>1× Gründerinterview oder Startup-Porträt</li>
+                <li>12× LinkedIn-Post über den VTM-Kanal (1× pro Monat)</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="program-card is-alt stack-card">
+            <div class="program-main">
+              <p class="meta">02 · Kontinuierliche Präsenz</p>
+              <h4>VTM Category Presence</h4>
+              <p>
+                Zwölf Monate durchgehend in Ihrer Technologiekategorie
+                präsent – Ihre Marke begleitet als Sponsor alle Inhalte
+                Ihrer Kategorie, von Banner bis Newsletter.
+              </p>
+              <p class="program-price">
+                ab 25.000&nbsp;€
+                <span>pro Jahr · netto</span>
+              </p>
+            </div>
+            <div class="program-side">
+              <ul class="offer-includes">
+                <li>Positionierungs-Workshop zum Start</li>
+                <li>2× Podcast-Folge bei Insurance Monday</li>
+                <li>12 Monate Werbebanner &amp; Newsletter-Präsenz in Ihrer Kategorie</li>
+                <li>2× Executive Interview</li>
+                <li>1× Deep-Dive-Webinar, moderiert vom VTM</li>
+                <li>„sponsored by“-Logo auf allen Inhalten Ihrer Kategorie, 12 Monate</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="program-card is-dark stack-card">
+            <div class="program-main">
+              <p class="meta">03 · Thought Leadership</p>
+              <h4>VTM Authority Program</h4>
+              <p>
+                Die Branchenautorität: maximale Präsenz über alle
+                VTM-Kanäle, große Fachformate, Personal &amp; Corporate
+                Branding – und Ihr Auftritt beim Hamburger Insurance
+                Innovation Day.
+              </p>
+              <p class="program-price">
+                ab 70.000&nbsp;€
+                <span>pro Jahr · netto</span>
+              </p>
+            </div>
+            <div class="program-side">
+              <ul class="offer-includes">
+                <li>Quartalsweiser Workshop zur Markenpositionierung</li>
+                <li>4× Podcast-Folge bei Insurance Monday</li>
+                <li>12 Monate Banner auf der VTM-Startseite und in der App</li>
+                <li>4× große Fachinhalte (z.&nbsp;B. Studie, Whitepaper, Case Study)</li>
+                <li>2× Deep-Dive-Webinar, moderiert vom VTM</li>
+                <li>Sponsorslot, Tickets &amp; Ausstellerpaket beim Hamburger Insurance Innovation Day</li>
+                <li>12 Monate LinkedIn as a Service für einen Mitarbeiter – optional auch für den Unternehmens-Account (Personal &amp; Corporate Branding)</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="note">
+          Jahresprogramme werden individuell zugeschnitten und gemeinsam
+          kalkuliert. <a href="#anfrage">Sprechen Sie uns an</a> – wir
+          entwickeln den passenden Zwölf-Monats-Plan für Ihr Ziel.
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         04 · FAQ
+    ====================================================== -->
+    <section class="chapter" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <header class="chapter-head reveal" data-index="04">
+          <div>
+            <p class="kicker">04 · Häufige Fragen</p>
+            <h2 id="faq-title">Was Kunden vorab wissen wollen</h2>
+          </div>
+          <p class="lead">
+            Die wichtigsten Antworten vor Ihrer Anfrage – offen und ohne
+            Kleingedrucktes.
+          </p>
+        </header>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Wie schnell sind die ersten Inhalte live?</summary>
+            <div class="faq-body">
+              <p>
+                Erste Inhalte gehen in der Regel innerhalb von
+                10&nbsp;Werktagen nach Beauftragung live. Kein
+                komplizierter Agenturprozess, kein langer Vorlauf: Nach
+                Ihrer Anfrage folgt ein kurzes Feedbackgespräch, dann
+                startet die Redaktion.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Wie viel Aufwand entsteht auf unserer Seite?</summary>
+            <div class="faq-body">
+              <p>
+                Bewusst wenig. Bei Content-Formaten reicht typischerweise
+                ein Gespräch von 30–45 Minuten pro Beitrag mit der
+                Redaktion – Produktion, Distribution und Reporting
+                übernimmt das VTM. Jeden Beitrag geben Sie vor
+                Veröffentlichung frei.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Garantieren Sie Leads oder Abschlüsse?</summary>
+            <div class="faq-body">
+              <p>
+                Nein – das kann seriös niemand. Was wir liefern:
+                kontinuierliche Sichtbarkeit im Fachumfeld, messbare
+                Reichweite und je nach Format konkrete Kontakte (z.&nbsp;B.
+                die Lead-Liste einer Case Study oder eines Webinars). Die
+                Wirkung weisen wir transparent mit Reports nach.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Ist die Reichweite nicht zu klein?</summary>
+            <div class="faq-body">
+              <p>
+                Wenn Sie eine Massenkampagne suchen, sind wir nicht der
+                richtige Partner. Unser Wert liegt in der engen
+                Spezialisierung: ca. 35.000 Podcast-Downloads pro Monat,
+                6.000+ Newsletter-Empfänger mit rund 50&nbsp;%
+                Öffnungsrate – und eine Leserschaft, zu der
+                Vorstandsmitglieder führender Versicherer zählen.
+                Fachrelevanz statt Streuverlust.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Können wir klein starten und später erweitern?</summary>
+            <div class="faq-body">
+              <p>
+                Ja – genau dafür ist der Konfigurator gedacht. Viele
+                Kunden starten mit einem Fachartikel oder einer
+                Podcast-Episode und bauen danach aus. Wer von Anfang an
+                eine dauerhafte Marktposition aufbauen will, fährt mit
+                einem <a href="#programme">Jahresprogramm</a> am besten.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Sind die Preise verhandelbar?</summary>
+            <div class="faq-body">
+              <p>
+                Unsere Preise sind bewusst transparent und fair
+                kalkuliert. Statt zu rabattieren, passen wir lieber den
+                Leistungsumfang an Ihr Budget an – Mengenvorteile (etwa
+                bei Sponsored Posts) sind bereits im Konfigurator
+                hinterlegt.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         05 · ANFRAGE
+    ====================================================== -->
+    <section class="chapter" id="anfrage" aria-labelledby="anfrage-title">
+      <div class="wrap">
+        <header class="chapter-head reveal" data-index="05">
+          <div>
+            <p class="kicker">05 · Anfrage</p>
+            <h2 id="anfrage-title">Konfiguration absenden</h2>
+          </div>
+          <p class="lead">
+            Ihre Auswahl wird automatisch übernommen. Kein Pitch, kein
+            Druck – wir melden uns innerhalb von 24 Stunden mit einem
+            konkreten Vorschlag.
+          </p>
+        </header>
+
+        <div class="request-layout">
+          <div>
+            <div class="request-visual reveal">
+              <img
+                src="assets/hero-master.webp"
+                onerror="this.onerror=null;this.src='https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_131539_62297137-da02-4f65-b804-21b8027001e8_min.webp';"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <h3>Was danach passiert</h3>
+            <ol class="hero-steps" style="color: var(--text-secondary);">
+              <li style="border-color: var(--border-soft);">
+                Kurzes Feedbackgespräch zu Auswahl und Zielen
+              </li>
+              <li style="border-color: var(--border-soft);">
+                Konkretes Angebot mit Themen- und Terminplan
+              </li>
+              <li style="border-color: var(--border-soft);">
+                Erste Inhalte in der Regel binnen 10 Werktagen live
+              </li>
+            </ol>
+
+            <div class="note">
+              <strong>Direkter Kontakt:</strong><br>
+              Maximilian Hempel · Herausgeber &amp; Geschäftsführer<br>
+              <a href="mailto:maximilian.hempel@versicherungstech-magazin.de">
+                maximilian.hempel@versicherungstech-magazin.de
+              </a>
+            </div>
+          </div>
+
+          <div id="form-wrapper">
+            <div class="form-recap" id="form-recap" aria-live="polite">
+              <div class="recap-head">
+                <p class="recap-title">Ihre Konfiguration</p>
+                <a class="recap-edit" href="#konfigurator">Bearbeiten</a>
+              </div>
+              <p class="recap-empty" id="recap-empty">
+                Noch keine Leistungen ausgewählt – Ihre Anfrage können Sie
+                trotzdem senden, z.&nbsp;B. für eine individuelle Beratung.
+              </p>
+              <ul id="recap-list"></ul>
+              <div class="recap-total" id="recap-total" hidden>
+                <span>Gesamt netto</span>
+                <span id="recap-total-value">0&nbsp;€</span>
+              </div>
+            </div>
+
+            <form class="form-grid" id="request-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="f-name">Name*</label>
+                  <input id="f-name" name="name" type="text" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="f-company">Unternehmen*</label>
+                  <input id="f-company" name="company" type="text" autocomplete="organization" required>
+                </div>
+              </div>
+              <div class="field">
+                <label for="f-email">E-Mail*</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="f-message">Nachricht (optional)</label>
+                <textarea
+                  id="f-message"
+                  name="message"
+                  placeholder="Ziele, Zeitrahmen, Fragen …"
+                ></textarea>
+              </div>
+
+              <!-- Honeypot gegen Spam-Bots -->
+              <div class="field field-hp" aria-hidden="true">
+                <label for="f-website">Website</label>
+                <input id="f-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-status is-error" id="form-error" hidden></div>
+
+              <div class="button-row" style="margin-block: 0.5rem 0;">
+                <button class="button button-primary" type="submit" id="submit-btn">
+                  Jetzt Angebot anfordern – Antwort in 24 h
+                </button>
+              </div>
+              <ul class="form-reassure">
+                <li>Unverbindlich</li>
+                <li>Keine Zahlungspflicht</li>
+                <li>Persönliche Antwort vom Herausgeber</li>
+              </ul>
+            </form>
+          </div>
+
+          <div class="form-success" id="form-success" hidden>
+            <h3>Vielen Dank für Ihre Anfrage!</h3>
+            <p>
+              Ihre Konfiguration ist bei uns eingegangen. Sie erhalten
+              innerhalb von 24 Stunden eine persönliche Antwort von
+              Maximilian Hempel – in der Regel deutlich schneller.
+            </p>
+            <p>
+              Dringend? Schreiben Sie direkt an
+              <a href="mailto:info@versicherungstech-magazin.de">
+                info@versicherungstech-magazin.de</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-hidden="true">
+          <g>
+            <rect x="6" y="38" width="9" height="24" rx="4.5" fill="#ffb547"/>
+            <rect x="21" y="26" width="9" height="48" rx="4.5" fill="#ffb547"/>
+            <rect x="36" y="12" width="9" height="76" rx="4.5" fill="#ffb547"/>
+            <rect x="51" y="24" width="9" height="52" rx="4.5" fill="#4f8df7"/>
+            <rect x="66" y="34" width="9" height="32" rx="4.5" fill="#4f8df7"/>
+            <rect x="81" y="42" width="9" height="16" rx="4.5" fill="#4f8df7"/>
+          </g>
+        </svg>
+            <span class="wordmark wordmark-footer">Insurance<em>Monday</em></span>
+          </div>
+          <p style="margin-top: 1.25rem; max-width: 42ch;">
+            Der Podcast der Versicherungsbranche – in Partnerschaft mit dem VersicherungsTech Magazin.
+          </p>
+        </div>
+
+        <div>
+          <p class="meta">Navigation</p>
+          <ul class="footer-list">
+            <li><a href="#konfigurator">Konfigurator</a></li>
+            <li><a href="#programme">Jahresprogramme</a></li>
+            <li><a href="#anfrage">Anfrage</a></li>
+            <li><a href="https://www.insurancemonday.de" rel="noopener">insurancemonday.de</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="meta">Kontakt</p>
+          <ul class="footer-list">
+            <li><strong>Maximilian Hempel</strong></li>
+            <li>
+              <a href="mailto:maximilian.hempel@versicherungstech-magazin.de">
+                E-Mail schreiben
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/maximilianhempel" rel="noopener">LinkedIn</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© VersicherungsTech Media UG · Moitzfeld 17 · 51429 Bergisch Gladbach</p>
+        <p>Alle Preise netto zzgl. USt.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Summary Bar -->
+  <div class="mobile-bar" id="mobile-bar" aria-hidden="true" style="display: none;">
+    <div class="bar-info">
+      <span class="bar-label" id="bar-label">0 Leistungen</span>
+      <span class="bar-total" id="bar-total">0&nbsp;€</span>
+    </div>
+    <a class="button button-primary" href="#zusammenfassung">Zur Übersicht</a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    "use strict";
+
+    /* =========================================================
+       Formular-Backend
+       ---------------------------------------------------------
+       Formspree-Formular, Ziel-Postfach:
+       info@versicherungstech-magazin.de
+       (Ziel-Adresse wird im Formspree-Dashboard verwaltet.)
+       Alternativ funktioniert jeder Endpoint, der ein JSON-POST
+       mit { name, company, email, ... } akzeptiert.
+       Fällt der Versand aus, bietet das Formular automatisch den
+       E-Mail-Fallback an.
+    ========================================================= */
+
+    const FORM_ENDPOINT = window.VTM_FORM_ENDPOINT || "https://formspree.io/f/mzdnvzqq";
+    const CONTACT_EMAIL = "info@versicherungstech-magazin.de";
+
+    /* =========================================================
+       Leistungskatalog
+       Alle Preise netto in Euro.
+    ========================================================= */
+
+    /* CATALOG:BEGIN (generiert aus catalog.json – nicht von Hand ändern) */
+    const CATALOG = [
+      {
+        "id": "quartalssponsoring",
+        "group": "podcast",
+        "format": "Sponsoring · pro Quartal",
+        "name": "Quartalssponsoring Insurance Monday",
+        "desc": "Das Flaggschiff: Ihr Unternehmen ein Quartal lang als offizieller Sponsor des reichweitenstärksten Podcasts der Branche.",
+        "includes": [
+          "3 komplette Podcast-Episoden zu Ihrem Thema",
+          "Bewerbung auf LinkedIn & allen gängigen Podcast-Plattformen",
+          "Produktion Ihres Audio-Werbespots + Ausspielung in 30 weiteren Episoden (mitten in der Folge)",
+          "Offizielle Nennung als Sponsor auf allen Materialien"
+        ],
+        "unit": 30000,
+        "unitSuffix": "pro Quartal",
+        "mode": "qty",
+        "qtyLabel": "Quartal(e)",
+        "max": 4
+      },
+      {
+        "id": "podcast-episode",
+        "group": "podcast",
+        "format": "Einzelformat",
+        "badge": "Bestseller",
+        "name": "Einzelne Podcast-Episode",
+        "desc": "Ihr Experte im Gespräch bei Insurance Monday – eine ganze Folge zu Ihrem Thema, erzählt an echten Fällen aus der Praxis.",
+        "unit": 3500,
+        "unitSuffix": "pro Episode",
+        "mode": "qty",
+        "qtyLabel": "Episode(n)",
+        "max": 12
+      },
+      {
+        "id": "podcast-ads",
+        "group": "podcast",
+        "format": "Podcast-Werbung",
+        "name": "Podcast-Werbespot (Pre-Roll)",
+        "desc": "Ihr Werbespot am Anfang von drei Episoden – dort, wo die Aufmerksamkeit am höchsten ist.",
+        "unit": 2500,
+        "unitSuffix": "pro Paket (3 Episoden)",
+        "mode": "qty",
+        "qtyLabel": "Paket(e)",
+        "max": 10
+      },
+      {
+        "id": "banner-web",
+        "group": "reichweite",
+        "format": "Werbebanner",
+        "badge": "Bestseller",
+        "name": "Website-Werbebanner",
+        "desc": "Ihr Banner auf allen Seiten von versicherungstech-magazin.de – dauerhaft präsent im redaktionellen Umfeld.",
+        "unit": 1200,
+        "unitSuffix": "pro Monat",
+        "mode": "months",
+        "qtyLabel": "Monat(e)",
+        "max": 12,
+        "excludes": "banner-app"
+      },
+      {
+        "id": "banner-app",
+        "group": "reichweite",
+        "format": "Werbebanner + App",
+        "name": "Werbebanner Website + VTM App",
+        "desc": "Maximale Präsenz: Ihr Banner auf allen Webseiten und zusätzlich in der VTM App – direkt auf dem Startbildschirm der Entscheider.",
+        "unit": 2000,
+        "unitSuffix": "pro Monat",
+        "mode": "months",
+        "qtyLabel": "Monat(e)",
+        "max": 12,
+        "excludes": "banner-web"
+      },
+      {
+        "id": "newsletter",
+        "group": "reichweite",
+        "format": "Newsletter",
+        "badge": "Beliebt",
+        "name": "Newsletter-Sponsoring",
+        "desc": "Exklusive Präsenz im VTM Briefing – 6.000+ Empfänger, rund 50 % Öffnungsrate, direkt im Posteingang der Branche.",
+        "unit": 1900,
+        "unitSuffix": "pro Monat",
+        "mode": "months",
+        "qtyLabel": "Monat(e)",
+        "max": 12
+      },
+      {
+        "id": "fachartikel",
+        "group": "content",
+        "format": "Gesponserter Fachbeitrag",
+        "name": "Fachartikel",
+        "desc": "Von unserer Redaktion geschriebener Fachbeitrag zu Ihrem Thema – auf der Website, in der App und angeteasert im Newsletter.",
+        "unit": 900,
+        "unitSuffix": "pro Artikel",
+        "mode": "qty",
+        "qtyLabel": "Artikel",
+        "max": 12
+      },
+      {
+        "id": "interview",
+        "group": "content",
+        "format": "Interview",
+        "name": "Executive Interview",
+        "desc": "Ihre Führungskraft im redaktionellen Interview – Positionierung über Person und Haltung statt Werbebotschaft.",
+        "unit": 1200,
+        "unitSuffix": "pro Interview",
+        "mode": "qty",
+        "qtyLabel": "Interview(s)",
+        "max": 12
+      },
+      {
+        "id": "casestudy",
+        "group": "content",
+        "format": "Praxisbericht + Kontakte",
+        "name": "Case Study inkl. Lead-Liste",
+        "desc": "Ihr Kundenprojekt als überzeugende Erfolgsgeschichte – inklusive Kontaktliste aller Interessenten, die den Bericht angefordert haben.",
+        "unit": 3000,
+        "unitSuffix": "pro Case Study",
+        "mode": "qty",
+        "qtyLabel": "Case Studies",
+        "max": 6
+      },
+      {
+        "id": "linkedin-service",
+        "group": "content",
+        "format": "LinkedIn as a Service",
+        "name": "LinkedIn as a Service",
+        "desc": "Wir liefern 4 fertige LinkedIn-Beiträge pro Monat für die Profile Ihrer Vertriebs- und Führungskräfte – damit sie zu relevanten Versicherungsthemen als Experten sichtbar werden.",
+        "unit": 2500,
+        "unitSuffix": "pro Monat",
+        "mode": "months",
+        "qtyLabel": "Monat(e)",
+        "max": 12
+      },
+      {
+        "id": "sponsored-post",
+        "group": "content",
+        "format": "VTM LinkedIn-Kanal",
+        "name": "Sponsored LinkedIn Post",
+        "desc": "Ihr Beitrag über den VTM-Kanal – dort, wo die Branche täglich mitliest. Mengenrabatt: ab 5 Posts −10 %, ab 10 Posts −20 %.",
+        "unit": 750,
+        "unitSuffix": "pro Post",
+        "mode": "qty",
+        "qtyLabel": "Post(s)",
+        "max": 30,
+        "tiers": [
+          {
+            "min": 10,
+            "discount": 0.2
+          },
+          {
+            "min": 5,
+            "discount": 0.1
+          }
+        ]
+      },
+      {
+        "id": "marktcheck",
+        "group": "anfrage",
+        "format": "Marktbefragung",
+        "name": "Marktcheck im Entscheider-Panel",
+        "desc": "Wir befragen unser Netzwerk aus Führungskräften der Versicherungsbranche zu Ihrem Thema. Das Ergebnis: eine zitierfähige Zahl für Presse und Vertrieb.",
+        "request": true
+      },
+      {
+        "id": "webinar",
+        "group": "anfrage",
+        "format": "Webinar + Kontakte",
+        "name": "Fach-Webinar mit Teilnehmerliste",
+        "desc": "45 Minuten unter VTM-Flagge: Wir moderieren, Ihr Experte zeigt die Lösung an einem konkreten Fall. Die komplette Anmeldeliste geht an Ihren Vertrieb – jede Anmeldung ist echtes Interesse.",
+        "request": true
+      },
+      {
+        "id": "commentaries",
+        "group": "anfrage",
+        "format": "Dauerpräsenz",
+        "name": "Experten-Statements",
+        "desc": "Kurze Zitate und Einschätzungen Ihres Experten in der laufenden VTM-Berichterstattung – wirken redaktionell statt werblich und halten Ihr Gesicht in der Branche präsent.",
+        "request": true
+      },
+      {
+        "id": "exklusiv",
+        "group": "anfrage",
+        "format": "Exklusivität",
+        "name": "Kategorie-Exklusivität",
+        "desc": "Ihr Thema gehört Ihnen allein: In Ihrer Kategorie tritt kein weiterer Werbepartner im VTM auf – die volle Aufmerksamkeit liegt bei Ihnen.",
+        "request": true
+      }
+    ];
+    /* CATALOG:END */
+
+    /* =========================================================
+       State & Helpers
+    ========================================================= */
+
+    const STORAGE_KEY = "vtm-konfigurator-v1";
+    const state = {}; // id -> qty (Number) | true (request items)
+
+    const fmt = new Intl.NumberFormat("de-DE", {
+      style: "currency",
+      currency: "EUR",
+      maximumFractionDigits: 0
+    });
+
+    function itemById(id) {
+      return CATALOG.find((i) => i.id === id);
+    }
+
+    function itemDiscount(item, qty) {
+      if (!item.tiers) return 0;
+      for (const t of item.tiers) {
+        if (qty >= t.min) return t.discount;
+      }
+      return 0;
+    }
+
+    function itemTotal(item, qty) {
+      const gross = item.unit * qty;
+      return Math.round(gross * (1 - itemDiscount(item, qty)));
+    }
+
+    function itemDetail(item, qty) {
+      const unitWord = item.qtyLabel || "×";
+      let detail = qty + " " + unitWord;
+      const disc = itemDiscount(item, qty);
+      if (disc > 0) detail += " · −" + Math.round(disc * 100) + " % Rabatt";
+      return detail;
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) { /* Private Mode etc. – Auswahl bleibt für die Sitzung erhalten */ }
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        for (const [id, val] of Object.entries(parsed)) {
+          if (itemById(id)) state[id] = val;
+        }
+      } catch (e) { /* ignorieren */ }
+    }
+
+    /* =========================================================
+       Card-Hydration
+       Die Karten stehen vollständig als statisches HTML in der
+       Seite (Inhalte & Preise ohne JavaScript sichtbar). Hier
+       werden nur noch die Interaktionen angeschlossen.
+    ========================================================= */
+
+    function hydrateCards() {
+      for (const item of CATALOG) {
+        const card = document.querySelector('.offer-card[data-id="' + item.id + '"]');
+        if (!card) continue;
+
+        /* Auswahl togglen: Klick auf Card oder Checkbox */
+        card.addEventListener("click", (ev) => {
+          if (ev.target.closest(".stepper")) return;
+          if (ev.target.closest("a")) return;
+          toggleItem(item.id);
+        });
+
+        if (!item.request) {
+          card.querySelectorAll(".stepper button").forEach((btn) => {
+            btn.addEventListener("click", (ev) => {
+              ev.stopPropagation();
+              stepItem(item.id, Number(btn.dataset.step));
+            });
+          });
+        }
+      }
+    }
+
+    /* =========================================================
+       Beliebte Kombinationen (Presets)
+    ========================================================= */
+
+    /* PRESETS:BEGIN (generiert aus catalog.json – nicht von Hand ändern) */
+    const PRESETS = [
+      {
+        "id": "starter",
+        "badge": "Schneller Einstieg",
+        "name": "Sichtbarkeits-Start",
+        "tagline": "Der kompakte Einstieg: gesehen werden, wo die Branche liest.",
+        "items": {
+          "fachartikel": 1,
+          "newsletter": 3,
+          "sponsored-post": 5
+        }
+      },
+      {
+        "id": "authority",
+        "badge": "Meistgewählt",
+        "featured": true,
+        "name": "Thought-Leader-Paket",
+        "tagline": "Ihr Kopf und Ihr Thema werden in der Branche verankert.",
+        "items": {
+          "podcast-episode": 1,
+          "interview": 1,
+          "fachartikel": 2,
+          "linkedin-service": 6
+        }
+      },
+      {
+        "id": "market",
+        "badge": "Maximale Präsenz",
+        "name": "Marktführer-Paket",
+        "tagline": "Volle Sichtbarkeit über alle Kanäle – ein Quartal lang.",
+        "items": {
+          "quartalssponsoring": 1,
+          "newsletter": 3,
+          "banner-app": 3,
+          "casestudy": 1
+        }
+      }
+    ];
+    /* PRESETS:END */
+
+    function presetTotal(preset) {
+      let total = 0;
+      for (const [id, qty] of Object.entries(preset.items)) {
+        const item = itemById(id);
+        if (item && !item.request) total += itemTotal(item, qty);
+      }
+      return total;
+    }
+
+    function hydratePresets() {
+      for (const preset of PRESETS) {
+        const card = document.querySelector('.preset-card[data-preset="' + preset.id + '"]');
+        if (!card) continue;
+
+        /* Preis aus dem Katalog nachrechnen, damit statisches HTML
+           und Einzelpreise nie auseinanderlaufen */
+        const price = card.querySelector(".preset-price");
+        if (price) {
+          price.innerHTML = fmt.format(presetTotal(preset)) + "<span>gesamt netto</span>";
+        }
+
+        card.querySelector("button").addEventListener("click", () => {
+          applyPreset(preset);
+        });
+      }
+    }
+
+    function applyPreset(preset, opts) {
+      opts = opts || {};
+      for (const key of Object.keys(state)) delete state[key];
+      for (const [id, qty] of Object.entries(preset.items)) {
+        if (itemById(id)) state[id] = qty;
+      }
+      update();
+      showToast("„" + preset.name + "“ übernommen – passen Sie es beliebig an.");
+
+      if (opts.scrollTarget) {
+        const target = document.querySelector(opts.scrollTarget);
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+
+      const summary = document.getElementById("zusammenfassung");
+      if (summary && window.matchMedia("(min-width: 1081px)").matches) {
+        summary.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    }
+
+    /* Ziel-Chips im Hero: Preset übernehmen + zum Konfigurator scrollen */
+    document.querySelectorAll(".goal-chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        const goal = chip.dataset.goal;
+        if (goal === "custom") {
+          const target = document.getElementById("konfigurator");
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+        const preset = PRESETS.find((p) => p.id === goal);
+        if (preset) applyPreset(preset, { scrollTarget: "#pakete" });
+      });
+    });
+
+    /* Freitext-Ziel im Hero: wird in die Anfrage übernommen,
+       bei erkennbarem Ziel wird das passende Startpaket geladen */
+    const goalForm = document.getElementById("goal-form");
+    if (goalForm) {
+      goalForm.addEventListener("submit", (ev) => {
+        ev.preventDefault();
+        const input = document.getElementById("goal-input");
+        const text = input.value.trim();
+
+        if (text) {
+          const msg = document.getElementById("f-message");
+          if (msg) {
+            const line = "Mein Ziel: " + text;
+            if (!msg.value.includes(line)) {
+              msg.value = msg.value ? msg.value + "\n" + line : line;
+            }
+          }
+        }
+
+        const t = text.toLowerCase();
+        let preset = null;
+        if (/sichtbar|bekannt|reichweit|einstieg|erste|klein|start/.test(t)) {
+          preset = PRESETS.find((p) => p.id === "starter");
+        } else if (/thought|leader|expert|autori|positionier|thema|wissen|vertrauen/.test(t)) {
+          preset = PRESETS.find((p) => p.id === "authority");
+        } else if (/maximal|marktf|überall|ueberall|sponsor|gross|groß|premium|voll/.test(t)) {
+          preset = PRESETS.find((p) => p.id === "market");
+        }
+
+        if (preset) {
+          applyPreset(preset, { scrollTarget: "#pakete" });
+          if (text) showToast("Passendes Startpaket geladen – Ihr Ziel geht mit in die Anfrage.");
+        } else {
+          if (text) showToast("Ihr Ziel wird in die Anfrage übernommen.");
+          const target = document.getElementById("konfigurator");
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    }
+
+    /* =========================================================
+       Interaktion
+    ========================================================= */
+
+    function toggleItem(id) {
+      const item = itemById(id);
+      if (state[id]) {
+        delete state[id];
+      } else {
+        state[id] = item.request ? true : 1;
+        /* Gegenseitig ausschließende Banner-Varianten */
+        if (item.excludes && state[item.excludes]) {
+          delete state[item.excludes];
+        }
+      }
+      update();
+    }
+
+    function stepItem(id, delta) {
+      const item = itemById(id);
+      if (!state[id]) return;
+      const next = Math.min(item.max || 99, Math.max(1, state[id] + delta));
+      state[id] = next;
+      update();
+    }
+
+    function removeItem(id) {
+      delete state[id];
+      update();
+    }
+
+    function resetAll() {
+      for (const key of Object.keys(state)) delete state[key];
+      update();
+      showToast("Auswahl zurückgesetzt.");
+    }
+
+    /* =========================================================
+       Rendering: Cards synchronisieren + Summary
+    ========================================================= */
+
+    function update() {
+      /* Cards */
+      for (const item of CATALOG) {
+        const card = document.querySelector('.offer-card[data-id="' + item.id + '"]');
+        if (!card) continue;
+        const selected = Boolean(state[item.id]);
+        card.classList.toggle("is-selected", selected);
+        card.querySelector(".offer-check").setAttribute("aria-checked", String(selected));
+
+        if (!item.request) {
+          const out = card.querySelector(".stepper output");
+          const qty = state[item.id] || 1;
+          out.textContent = qty + " " + (item.qtyLabel || "");
+          card.querySelector('[data-step="-1"]').disabled = qty <= 1;
+          card.querySelector('[data-step="1"]').disabled = qty >= (item.max || 99);
+        }
+      }
+
+      /* Summary */
+      const list = document.getElementById("summary-list");
+      const empty = document.getElementById("summary-empty");
+      const totalBox = document.getElementById("summary-total");
+      const totalValue = document.getElementById("total-value");
+      const savingsEl = document.getElementById("summary-savings");
+      const requestNote = document.getElementById("request-note");
+
+      list.innerHTML = "";
+      let total = 0;
+      let savings = 0;
+      let priced = 0;
+      let requests = 0;
+
+      for (const item of CATALOG) {
+        const val = state[item.id];
+        if (!val) continue;
+
+        const li = document.createElement("li");
+
+        if (item.request) {
+          requests++;
+          li.innerHTML =
+            '<span class="item-name">' + item.name + "</span>" +
+            '<span class="item-amount is-request">auf Anfrage</span>' +
+            '<span class="item-detail">' + item.format + "</span>";
+        } else {
+          priced++;
+          const qty = val;
+          const sum = itemTotal(item, qty);
+          total += sum;
+          savings += item.unit * qty - sum;
+          li.innerHTML =
+            '<span class="item-name">' + item.name + "</span>" +
+            '<span class="item-amount">' + fmt.format(sum) + "</span>" +
+            '<span class="item-detail">' + itemDetail(item, qty) + "</span>";
+        }
+
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "item-remove";
+        remove.textContent = "Entfernen";
+        remove.setAttribute("aria-label", item.name + " entfernen");
+        remove.addEventListener("click", () => removeItem(item.id));
+        li.appendChild(remove);
+
+        list.appendChild(li);
+      }
+
+      const any = priced + requests > 0;
+      empty.hidden = any;
+      totalBox.hidden = !any;
+      totalValue.textContent = fmt.format(total);
+
+      savingsEl.hidden = savings <= 0;
+      if (savings > 0) {
+        savingsEl.textContent = "Sie sparen " + fmt.format(savings) + " durch Mengenrabatt.";
+      }
+
+      requestNote.hidden = requests === 0;
+      if (requests > 0) {
+        requestNote.textContent =
+          requests + (requests === 1
+            ? " Baustein wird individuell kalkuliert."
+            : " Bausteine werden individuell kalkuliert.");
+      }
+
+      /* Recap am Formular */
+      renderRecap();
+
+      /* Mobile Bar */
+      const bar = document.getElementById("mobile-bar");
+      const count = priced + requests;
+      document.getElementById("bar-label").textContent =
+        count + (count === 1 ? " Leistung" : " Leistungen") +
+        (requests > 0 ? " · " + requests + "× auf Anfrage" : "");
+      document.getElementById("bar-total").textContent = fmt.format(total);
+      bar.setAttribute("aria-hidden", String(!any));
+      bar.style.display = any ? "" : "none";
+
+      saveState();
+    }
+
+    /* =========================================================
+       Recap am Formular
+    ========================================================= */
+
+    function renderRecap() {
+      const list = document.getElementById("recap-list");
+      const empty = document.getElementById("recap-empty");
+      const totalBox = document.getElementById("recap-total");
+      const totalValue = document.getElementById("recap-total-value");
+      if (!list) return;
+
+      list.innerHTML = "";
+      let total = 0;
+      let count = 0;
+
+      for (const item of CATALOG) {
+        const val = state[item.id];
+        if (!val) continue;
+        count++;
+
+        const li = document.createElement("li");
+        if (item.request) {
+          li.innerHTML =
+            "<span>" + item.name + "</span>" +
+            '<span class="recap-price">auf Anfrage</span>';
+        } else {
+          const sum = itemTotal(item, val);
+          total += sum;
+          li.innerHTML =
+            "<span>" + item.name + " · " + val + " " + (item.qtyLabel || "×") + "</span>" +
+            '<span class="recap-price">' + fmt.format(sum) + "</span>";
+        }
+        list.appendChild(li);
+      }
+
+      empty.hidden = count > 0;
+      totalBox.hidden = count === 0;
+      totalValue.textContent = fmt.format(total);
+    }
+
+    /* =========================================================
+       Konfiguration als Text
+    ========================================================= */
+
+    function configAsText() {
+      const lines = [];
+      let total = 0;
+      let requests = 0;
+
+      for (const item of CATALOG) {
+        const val = state[item.id];
+        if (!val) continue;
+        if (item.request) {
+          requests++;
+          lines.push("- " + item.name + " (Preis auf Anfrage)");
+        } else {
+          const sum = itemTotal(item, val);
+          total += sum;
+          lines.push("- " + item.name + " · " + itemDetail(item, val) + " · " + fmt.format(sum));
+        }
+      }
+
+      if (lines.length === 0) {
+        return "Noch keine Leistungen ausgewählt.";
+      }
+
+      lines.push("");
+      lines.push("Zwischensumme (netto, zzgl. USt.): " + fmt.format(total));
+      if (requests > 0) {
+        lines.push("Zzgl. " + requests + " Baustein(e) auf Anfrage.");
+      }
+      return lines.join("\n");
+    }
+
+    /* =========================================================
+       Toast
+    ========================================================= */
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("is-visible");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 2600);
+    }
+
+    /* =========================================================
+       Aktionen
+    ========================================================= */
+
+    document.getElementById("copy-config").addEventListener("click", async () => {
+      const text = "Meine VTM-Konfiguration\n\n" + configAsText();
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast("Konfiguration in die Zwischenablage kopiert.");
+      } catch (e) {
+        showToast("Kopieren nicht möglich – bitte manuell markieren.");
+      }
+    });
+
+    document.getElementById("reset-config").addEventListener("click", resetAll);
+
+    function buildMailto(name, company, email, message) {
+      const subject = "Anfrage VTM Leistungspaket – " + company;
+      const body =
+        "Guten Tag Herr Hempel,\n\n" +
+        "über die VTM Angebotsplattform habe ich folgende Leistungen zusammengestellt:\n\n" +
+        configAsText() +
+        "\n\n" +
+        (message ? "Anmerkungen:\n" + message + "\n\n" : "") +
+        "Kontakt:\n" +
+        name + "\n" +
+        company + "\n" +
+        email + "\n";
+
+      return (
+        "mailto:" + CONTACT_EMAIL +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body)
+      );
+    }
+
+    function showFormError(mailtoUrl) {
+      const errBox = document.getElementById("form-error");
+      errBox.hidden = false;
+      errBox.innerHTML =
+        "Die Anfrage konnte gerade nicht übertragen werden. " +
+        "Bitte versuchen Sie es erneut oder senden Sie Ihre Konfiguration " +
+        '<a href="' + mailtoUrl + '">direkt per E-Mail</a>.';
+    }
+
+    function showFormSuccess() {
+      document.getElementById("form-wrapper").hidden = true;
+      const success = document.getElementById("form-success");
+      success.hidden = false;
+      success.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    document.getElementById("request-form").addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      const form = ev.target;
+      if (!form.reportValidity()) return;
+
+      /* Honeypot: von Bots ausgefüllt → still verwerfen */
+      if (form.elements._gotcha.value) {
+        showFormSuccess();
+        return;
+      }
+
+      const name = form.elements.name.value.trim();
+      const company = form.elements.company.value.trim();
+      const email = form.elements.email.value.trim();
+      const message = form.elements.message.value.trim();
+      const mailtoUrl = buildMailto(name, company, email, message);
+
+      document.getElementById("form-error").hidden = true;
+
+      /* Ohne konfigurierten Endpoint: Fallback auf E-Mail-Programm */
+      if (!FORM_ENDPOINT) {
+        window.location.href = mailtoUrl;
+        showToast("Ihr E-Mail-Programm öffnet sich mit der Anfrage.");
+        return;
+      }
+
+      const btn = document.getElementById("submit-btn");
+      const btnLabel = btn.textContent;
+      btn.classList.add("is-loading");
+      btn.textContent = "Wird gesendet …";
+
+      try {
+        const res = await fetch(FORM_ENDPOINT, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify({
+            name: name,
+            company: company,
+            email: email,
+            _replyto: email,
+            message: message,
+            konfiguration: configAsText(),
+            quelle: "Insurance Monday",
+            _subject: "[IM Angebotsplattform] Anfrage von " + company
+          })
+        });
+
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        showFormSuccess();
+      } catch (e) {
+        showFormError(mailtoUrl);
+      } finally {
+        btn.classList.remove("is-loading");
+        btn.textContent = btnLabel;
+      }
+    });
+
+    /* =========================================================
+       Init
+    ========================================================= */
+
+    /* Hero-Video-Loop: nur Desktop, nur ohne Reduced-Motion,
+       Quelle wird erst hier injiziert (kein Download auf Mobile) */
+    /* Lokale Assets zuerst (WebM klein & modern, MP4 als Codec-
+       Fallback), CDN nur wenn beides fehlt */
+    const HERO_SOURCES_LOCAL = [
+      { src: "assets/hero-loop.webm", type: "video/webm" },
+      { src: "assets/hero-loop.mp4", type: "video/mp4" }
+    ];
+    const HERO_SOURCES_CDN = [
+      { src: "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_132502_796a4c52-59f4-4497-a5e5-13729bc7544b.mp4", type: "video/mp4" }
+    ];
+    const HERO_POSTER_LOCAL = "assets/hero-master.webp";
+    const HERO_POSTER_CDN = "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_131539_62297137-da02-4f65-b804-21b8027001e8_min.webp";
+
+    (function initHeroVideo() {
+      const video = document.getElementById("hero-video");
+      const hero = document.querySelector(".hero");
+      if (!video || !hero) return;
+
+      const allowed =
+        window.matchMedia("(min-width: 861px)").matches &&
+        !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!allowed) return;
+
+      const show = () => hero.classList.add("has-video");
+
+      function tryPlay(sources, posterUrl, onFail) {
+        video.innerHTML = "";
+        video.poster = posterUrl;
+        for (let i = 0; i < sources.length; i++) {
+          const source = document.createElement("source");
+          source.src = sources[i].src;
+          source.type = sources[i].type;
+          /* Der Browser kaskadiert selbst durch die Quellen;
+             erst der Fehler der letzten Quelle gilt als Fehlschlag */
+          if (onFail && i === sources.length - 1) {
+            source.addEventListener("error", onFail, { once: true });
+          }
+          video.appendChild(source);
+        }
+        video.load();
+        const start = video.play();
+        if (start && start.then) start.then(show).catch(() => {});
+        else show();
+      }
+
+      tryPlay(HERO_SOURCES_LOCAL, HERO_POSTER_LOCAL, () => {
+        hero.classList.remove("has-video");
+        tryPlay(HERO_SOURCES_CDN, HERO_POSTER_CDN, null);
+      });
+    })();
+
+    /* Maus-Parallax im Hero: nur feine Zeiger, nur ohne Reduced-Motion */
+    (function initHeroParallax() {
+      const hero = document.querySelector(".hero");
+      if (!hero) return;
+      if (!window.matchMedia("(pointer: fine)").matches) return;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+      const layers = [
+        { el: document.querySelector(".hero-video-layer video"), fx: -14, fy: -9, scale: " scale(1.05)" },
+        { el: document.querySelector(".hero-atmosphere"), fx: -10, fy: -6, scale: "" },
+        { el: document.querySelector(".hero-panel"), fx: 6, fy: 4, scale: "" }
+      ].filter((l) => l.el);
+      if (!layers.length) return;
+
+      let raf = null;
+      hero.addEventListener("mousemove", (ev) => {
+        if (raf) return;
+        raf = requestAnimationFrame(() => {
+          raf = null;
+          const r = hero.getBoundingClientRect();
+          const x = (ev.clientX - r.left) / r.width - 0.5;
+          const y = (ev.clientY - r.top) / r.height - 0.5;
+          for (const l of layers) {
+            l.el.style.transform =
+              "translate3d(" + (x * l.fx).toFixed(1) + "px, " +
+              (y * l.fy).toFixed(1) + "px, 0)" + l.scale;
+          }
+        });
+      });
+
+      hero.addEventListener("mouseleave", () => {
+        for (const l of layers) l.el.style.transform = "";
+      });
+    })();
+
+    /* Scroll Reveal: nur ohne Reduced-Motion-Präferenz aktivieren */
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
+        "IntersectionObserver" in window) {
+      document.body.classList.add("motion-on");
+      const io = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            io.unobserve(entry.target);
+          }
+        }
+      }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+    }
+
+    hydrateCards();
+    hydratePresets();
+    loadState();
+    update();
+  </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+# Insurance Monday Angebotsplattform
+
+Partner-Version des VTM-Leistungskonfigurators für **Insurance Monday**
+– identische Leistungen und Preise, eigenes dunkles Podcast-Design,
+Podcast-Leistungen zuerst.
+
+## Zusammenspiel mit dem VTM-Repo
+
+**Leistungen und Preise werden nicht hier gepflegt.** Single Source of
+Truth ist `catalog.json` im Repo `VTM-Angebotsplattform`. Nach einer
+Preis- oder Leistungsänderung dort ausführen:
+
+```bash
+# im VTM-Repo-Root, IM-Repo liegt daneben:
+node scripts/sync-catalog.mjs ../im-angebotsplattform
+```
+
+Das Skript aktualisiert in beiden Seiten den JS-Katalog und die
+statisch vorgerenderten Karten. Die Reihenfolge der Gruppen bestimmt
+das `data-catalog-order`-Attribut am `<body>` jeder Seite
+(hier: `podcast,reichweite,content,anfrage`).
+
+## Unterschiede zur VTM-Seite
+
+- **Design**: Dark Theme (Nachtblau-Anthrazit, Amber/Blau-Akzente,
+  Waveform-Motiv) als Override-Layer am Ende des `<style>`-Blocks –
+  Basis-System und Funktionalität sind identisch mit der VTM-Seite.
+- **Reihenfolge**: Podcast & Audio zuerst, dann Magazin-Leistungen.
+- **Formular**: gleiche Formspree-ID wie VTM (Postfach info@), aber
+  mit `quelle: "Insurance Monday"` im Payload und Betreff-Prefix
+  `[IM Angebotsplattform]`.
+- **Branding**: Waveform-Wort-/Bildmarke als **Platzhalter**, bis die
+  finalen Insurance-Monday-Logodateien in `assets/` liegen.
+
+## Deployment
+
+GitHub Pages (Branch `main`, Root), Custom Domain
+`angebote.insurancemonday.de` (siehe `CNAME`), DNS: CNAME-Record
+`angebote` → `maxhemp.github.io`, danach „Enforce HTTPS" aktivieren.
+
+## Medien
+
+Hero-Video-Loop und Motive laden lokal aus `assets/` mit CDN-Fallback.
+Der Workflow `.github/workflows/fetch-assets.yml` lädt die generierten
+Dateien einmalig vom Higgsfield-CDN (manuell über den
+„Run workflow"-Button starten).
