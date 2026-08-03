@@ -18,7 +18,7 @@ jobs:
       - name: Skip if assets already present
         id: check
         run: |
-          if [ -f assets/podcast-mic.webp ]; then
+          if [ -f assets/hero-loop.mp4 ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
@@ -28,8 +28,16 @@ jobs:
         if: steps.check.outputs.skip == 'false'
         run: |
           mkdir -p assets
+          curl -fL --retry 3 -o assets/hero-loop.mp4 "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_140358_1b2bbb5e-83cd-4f9d-9e5e-e417b9de3cd7.mp4"
+          curl -fL --retry 3 -o assets/hero-master.webp "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_140014_918081bc-e8d6-4ecb-93de-da2e92bd0018_min.webp"
           curl -fL --retry 3 -o assets/podcast-mic.webp "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260721_192906_3bef134c-6d43-48a9-abc0-eb93b3b14d4b_min.webp"
           curl -fL --retry 3 -o assets/network-band.webp "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260721_192908_bc06911d-317d-4267-81fb-d7286276d76e_min.webp"
+
+      - name: Transcode WebM (performantes Video-Format)
+        if: steps.check.outputs.skip == 'false'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ffmpeg -y -loglevel error -i assets/hero-loop.mp4 -an -c:v libvpx-vp9 -b:v 0 -crf 41 -row-mt 1 assets/hero-loop.webm
           ls -la assets/
 
       - name: Commit assets
@@ -38,5 +46,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add assets
-          git diff --staged --quiet || git commit -m "Add media assets [skip ci]"
+          git diff --staged --quiet || git commit -m "Add media assets (skyline, hero loop, stills) [skip ci]"
           git push

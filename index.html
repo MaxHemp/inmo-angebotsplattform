@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#18387f">
+  <meta name="theme-color" content="#2a4fa4">
   <meta
     name="description"
     content="Insurance Monday Angebotsplattform – Stellen Sie Ihr Leistungspaket aus Podcast, Audio-Werbung, Reichweite und Thought Leadership modular zusammen."
@@ -2618,16 +2618,30 @@
     }
 
     /* =========================================================
-       INSURANCE MONDAY THEME – Light Blue
-       Markenfarben: #18387f (Tiefblau), #4b6fbe (Mittelblau), Weiß.
-       Override-Layer über dem hellen Basissystem.
+       INSURANCE MONDAY THEME – Cover Blue
+       Die Logik des Podcast-Covers als Website: Blau als Fläche
+       (#4b6fbe / #18387f), weiße Typografie, weiße Content-Karten.
     ========================================================= */
 
     :root {
+      --surface-page: #2a4fa4;
+      --text-primary: #ffffff;
+      --text-secondary: rgb(255 255 255 / 0.85);
+      --text-muted: rgb(255 255 255 / 0.62);
+
+      --border-soft: rgb(255 255 255 / 0.14);
+      --border-medium: rgb(255 255 255 / 0.26);
+      --border-electric: rgb(255 255 255 / 0.35);
+      --border-brass: rgb(255 255 255 / 0.30);
+
+      --action: #ffffff;
+      --action-hover: #dbe6f9;
+      --action-soft: rgb(255 255 255 / 0.12);
+      --focus: #ffffff;
+
       --c-cobalt-950: #122a63;
       --c-cobalt-900: #16306f;
       --c-cobalt-800: #1c3a85;
-      --c-cobalt-700: #24448f;
 
       --c-blue-800: #18387f;
       --c-blue-700: #2a4fa4;
@@ -2639,93 +2653,226 @@
       --c-brass-700: #2a4fa4;
       --c-brass-600: #3a5cb0;
       --c-brass-500: #4b6fbe;
-      --c-brass-300: #a9c0f2;
+      --c-brass-300: #cfe0ff;
       --c-brass-100: #e6eefb;
 
-      --border-electric: rgb(75 111 190 / 0.30);
-      --border-brass: rgb(75 111 190 / 0.26);
+      --shadow-soft: 0 1px 2px rgb(10 22 54 / 0.25), 0 12px 32px rgb(10 22 54 / 0.28);
+      --glow-electric: 0 0 0 1px rgb(255 255 255 / 0.18), 0 14px 44px rgb(10 22 54 / 0.35);
+      --glow-brass: 0 0 0 1px rgb(255 255 255 / 0.16), 0 14px 42px rgb(10 22 54 / 0.3);
 
-      --glow-electric: 0 0 0 1px rgb(75 111 190 / 0.10), 0 14px 44px rgb(24 56 127 / 0.14);
-      --glow-electric-strong: 0 0 0 1px rgb(75 111 190 / 0.14), 0 20px 60px rgb(24 56 127 / 0.18);
-      --glow-brass: 0 0 0 1px rgb(75 111 190 / 0.12), 0 14px 42px rgb(75 111 190 / 0.14);
-
-      --gradient-brand: linear-gradient(135deg, #122a63 0%, #18387f 58%, #4b6fbe 100%);
-      --gradient-brand-deep: linear-gradient(125deg, #10245a 0%, #18387f 46%, #2a4fa4 76%, #4b6fbe 100%);
-      --gradient-signature: linear-gradient(135deg, #a9c0f2, #4b6fbe 46%, #18387f);
-      --gradient-electric-beam: linear-gradient(90deg, transparent 0%, rgb(75 111 190 / 0.08) 18%, rgb(75 111 190 / 0.82) 47%, rgb(255 255 255 / 0.92) 52%, rgb(75 111 190 / 0.44) 59%, transparent 100%);
+      --gradient-brand: linear-gradient(135deg, #122a63 0%, #2a4fa4 58%, #4b6fbe 100%);
+      --gradient-brand-deep: linear-gradient(125deg, #10245a 0%, #16306f 46%, #1c3a85 100%);
+      --gradient-signature: linear-gradient(135deg, #ffffff, #cfe0ff 46%, #8fb0f5);
+      --gradient-electric-beam: linear-gradient(90deg, transparent 0%, rgb(255 255 255 / 0.10) 18%, rgb(255 255 255 / 0.85) 47%, rgb(255 255 255 / 0.95) 52%, rgb(207 224 255 / 0.5) 59%, transparent 100%);
       --gradient-hero-atmosphere:
-        radial-gradient(circle at 78% 18%, rgb(75 111 190 / 0.16), transparent 31%),
-        radial-gradient(circle at 92% 68%, rgb(24 56 127 / 0.10), transparent 28%),
-        radial-gradient(circle at 16% 86%, rgb(108 142 211 / 0.08), transparent 25%),
-        linear-gradient(180deg, #eef4fd 0%, #fafcff 52%, #ffffff 100%);
+        radial-gradient(circle at 78% 18%, rgb(255 255 255 / 0.12), transparent 31%),
+        radial-gradient(circle at 92% 68%, rgb(24 56 127 / 0.35), transparent 40%),
+        linear-gradient(180deg, #4b6fbe 0%, #3a5cb0 60%, #2f54a8 100%);
     }
 
-    /* Warmtöne, die als Literale im Basissystem stehen → Blau */
-    .hero-orbit-b { border-color: rgb(75 111 190 / 0.14); }
-    .hero-node-b {
-      box-shadow: 0 0 0 5px rgb(75 111 190 / 0.09), 0 0 20px rgb(75 111 190 / 0.30);
+    body {
+      color: var(--text-primary);
+      background: linear-gradient(180deg, #3a5cb0 0%, #2a4fa4 28%, #1d418f 72%, #18387f 100%);
     }
-    .tag-brass { color: #2a4fa4; background: var(--c-brass-100); border-color: rgb(75 111 190 / 0.28); }
-    .offer-badge { color: #2a4fa4; background: var(--c-brass-100); border-color: rgb(75 111 190 / 0.28); }
-    .preset-badge { color: #2a4fa4; background: var(--c-brass-100); border-color: rgb(75 111 190 / 0.28); }
+
+    ::selection { color: #18387f; background: #ffffff; }
+
+    /* ------- Weiße Content-Karten: dunkle Text-Tokens im Scope ------- */
+    .offer-card,
+    .preset-card:not(.is-featured),
+    .faq-item,
+    .bento-tile:not(.is-dark),
+    .program-card:not(.is-dark),
+    .form-recap,
+    .note,
+    .form-success,
+    .form-status.is-error {
+      --text-primary: #122a63;
+      --text-secondary: #3d4a6b;
+      --text-muted: #6b7794;
+      --border-soft: rgb(18 42 99 / 0.10);
+      --border-medium: rgb(18 42 99 / 0.20);
+      --action: #2a4fa4;
+      --action-hover: #18387f;
+      --focus: #4b6fbe;
+    }
+
+    .offer-card { background: #ffffff; border-color: rgb(255 255 255 / 0.35); }
+    .offer-card::before { background: linear-gradient(90deg, #18387f, #4b6fbe, transparent); opacity: 0.9; }
+    .offer-card::after { background: linear-gradient(225deg, rgb(75 111 190 / 0.12) 0 48%, transparent 49%); }
+    .offer-card:hover { border-color: #ffffff; }
+    .offer-card.is-selected {
+      border-color: #ffffff;
+      box-shadow: 0 0 0 2px #ffffff, 0 14px 44px rgb(10 22 54 / 0.4);
+    }
+    .offer-check .box { border-color: rgb(18 42 99 / 0.3); background: #ffffff; }
+    .is-selected .offer-check .box { border-color: #18387f; background: #18387f; box-shadow: 0 0 0 4px rgb(24 56 127 / 0.15); }
+    .is-request.is-selected .offer-check .box { border-color: #4b6fbe; background: #4b6fbe; }
+    .offer-card.is-request { border-color: rgb(255 255 255 / 0.30); }
+    .offer-card.is-request::before { background: linear-gradient(90deg, #4b6fbe, #8fb0f5, transparent); }
+    .offer-includes li::before { background: #4b6fbe; box-shadow: none; }
+    .offer-price .price-request { color: #2a4fa4; }
+    .offer-badge, .tag-brass, .preset-badge { color: #2a4fa4; background: #e6eefb; border-color: rgb(75 111 190 / 0.3); }
+    .offer-hint strong { color: #17663a; }
+    .stepper { background: #ffffff; border-color: rgb(18 42 99 / 0.2); }
+    .stepper button { background: #eef4fd; color: #2a4fa4; }
+    .stepper button:hover { background: #dbe6f9; color: #18387f; }
+    .stepper output { border-color: rgb(18 42 99 / 0.12); color: #122a63; }
+    .tag { background: #ffffff; color: #3d4a6b; border-color: rgb(18 42 99 / 0.2); }
+
+    .preset-card:not(.is-featured) { background: #ffffff; border-color: rgb(255 255 255 / 0.4); }
+    .preset-card::before { background: linear-gradient(90deg, #18387f, #4b6fbe, #8fb0f5); }
+    .preset-card:hover { border-color: #ffffff; }
     .preset-card.is-featured .preset-badge { background: #ffffff; border-color: transparent; color: #18387f; }
-    .bento-tile.is-brass {
-      background: linear-gradient(90deg, rgb(75 111 190 / 0.07), transparent 60%), #f6f9ff;
-      border-color: rgb(75 111 190 / 0.24);
+    .preset-card.is-featured { border-color: rgb(255 255 255 / 0.35); }
+
+    .faq-item { background: #ffffff; }
+    .faq-item summary::after { color: #2a4fa4; background: #eef4fd; border-color: rgb(18 42 99 / 0.15); }
+    .faq-item[open] { border-color: #ffffff; }
+
+    .bento-tile:not(.is-dark) { background: #ffffff; border-color: rgb(255 255 255 / 0.4); }
+    .bento-tile.is-brass { background: linear-gradient(90deg, rgb(75 111 190 / 0.08), transparent 60%), #ffffff; }
+    .bento-tile.is-brass .bento-num { color: #2a4fa4; }
+    .bento-names li { color: #122a63; opacity: 0.85; }
+    .bento-tile.is-dark { border-color: rgb(255 255 255 / 0.25); box-shadow: 0 0 0 1px rgb(255 255 255 / 0.12), 0 24px 60px rgb(10 22 54 / 0.4); }
+    .bento-tile.is-dark::before { background: linear-gradient(90deg, transparent, #ffffff, #8fb0f5, transparent); }
+    .bento-tile.is-dark .meta { color: #cfe0ff; }
+
+    .program-card:not(.is-dark) { background: #ffffff; border-color: rgb(255 255 255 / 0.4); }
+    .program-card.is-alt { background: linear-gradient(180deg, #eef4fd, #ffffff 60%); }
+    .program-card::before { background: linear-gradient(90deg, #18387f, #4b6fbe, transparent 70%); }
+    .program-card.is-dark { border-color: rgb(255 255 255 / 0.3); }
+    .program-card.is-dark .meta { color: #cfe0ff; }
+    .program-card.is-dark .offer-includes li::before { background: #cfe0ff; }
+
+    .note { background: #ffffff; border-color: rgb(75 111 190 / 0.3); border-left-color: #4b6fbe; }
+    .form-recap { background: #ffffff; }
+    .field input, .field textarea { background: #ffffff; border-color: rgb(255 255 255 / 0.4); color: #122a63; }
+    .field input:focus, .field textarea:focus { border-color: #ffffff; box-shadow: 0 0 0 3px rgb(255 255 255 / 0.3); }
+    .field label { color: rgb(255 255 255 / 0.85); }
+    .form-success { background: #eafaf1; border-color: rgb(23 102 58 / 0.3); border-left-color: #17663a; }
+    .form-success h3 { color: #17663a; }
+    .form-reassure { color: rgb(255 255 255 / 0.85); }
+    .form-reassure li::before { color: #9ff0bd; }
+
+    /* ------- Navigation ------- */
+    .site-nav {
+      background: rgb(24 56 127 / 0.85);
+      border-bottom: 1px solid rgb(255 255 255 / 0.15);
+      box-shadow: 0 8px 30px rgb(10 22 54 / 0.35);
     }
-    .hero-claim::before { box-shadow: 0 0 14px rgb(75 111 190 / 0.30); }
-    .brand-rail::before {
-      background: linear-gradient(90deg, #122a63 0%, #18387f 48%, #2a4fa4 78%, #4b6fbe 96%, #a9c0f2 100%);
+    .nav-links a { color: rgb(255 255 255 / 0.75); }
+    .nav-links a:hover { color: #ffffff; }
+    .nav-links a::after { background: linear-gradient(90deg, #ffffff, #cfe0ff); box-shadow: 0 0 12px rgb(255 255 255 / 0.4); }
+    .nav-links a.nav-cta { color: #18387f; background: #ffffff; box-shadow: 0 6px 18px rgb(10 22 54 / 0.3); }
+    .nav-links a.nav-cta:hover { color: #18387f; background: #dbe6f9; }
+    .wordmark { color: #ffffff; }
+    .wordmark em { color: #cfe0ff; }
+    .brand-rail { background: #122a63; }
+    .brand-rail::before { background: linear-gradient(90deg, #122a63 0%, #2a4fa4 48%, #4b6fbe 78%, #ffffff 96%, #cfe0ff 100%); }
+
+    /* ------- Hero (Cover-Look) ------- */
+    .hero { border-bottom-color: rgb(255 255 255 / 0.15); }
+    .hero h1 {
+      color: #ffffff;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      font-size: clamp(2.5rem, 1.3rem + 4.4vw, 5.1rem);
+      line-height: 1.02;
     }
-    .chapter-head::after {
-      background: linear-gradient(90deg, #122a63 0 14%, #18387f 14% 46%, #4b6fbe 46% 48%, rgb(18 42 99 / 0.08) 48% 100%);
+    @supports ((background-clip: text) or (-webkit-background-clip: text)) {
+      .gradient-text {
+        background: linear-gradient(105deg, #cfe0ff 0%, #cfe0ff 28%, #ffffff 49%, #cfe0ff 58%, #8fb0f5 100%);
+        background-position: 100% 50%;
+        background-size: 240% 100%;
+        background-clip: text;
+        -webkit-background-clip: text;
+      }
     }
-    .signal-line {
-      background: linear-gradient(90deg, #122a63 0 16%, #18387f 16% 74%, #4b6fbe 74% 77%, transparent 77%);
+    .eyebrow { color: #cfe0ff; }
+    .eyebrow::before { background: #ffffff; border-color: #4b6fbe; box-shadow: 0 0 0 4px rgb(255 255 255 / 0.15), 0 0 16px rgb(255 255 255 / 0.4); }
+    .kicker { color: #cfe0ff; }
+    .kicker::before { background: linear-gradient(90deg, #ffffff, #cfe0ff); box-shadow: 0 0 12px rgb(255 255 255 / 0.35); }
+    .signal-line { background: linear-gradient(90deg, #122a63 0 16%, #ffffff 16% 74%, #cfe0ff 74% 77%, transparent 77%); }
+    .signal-line::before { background: #ffffff; border-color: #4b6fbe; box-shadow: 0 0 0 4px rgb(255 255 255 / 0.15), 0 0 18px rgb(255 255 255 / 0.45); }
+    .hero-claim { color: #ffffff; border-top-color: rgb(255 255 255 / 0.25); }
+    .hero-claim::before { box-shadow: 0 0 14px rgb(255 255 255 / 0.35); }
+    .hero-atmosphere::before {
+      background-image:
+        linear-gradient(rgb(255 255 255 / 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgb(255 255 255 / 0.06) 1px, transparent 1px);
+    }
+    .hero-atmosphere::after { background: linear-gradient(115deg, transparent 0 56%, rgb(255 255 255 / 0.06) 56.1% 56.25%, transparent 56.35% 100%); }
+    .hero-orbit { border-color: rgb(255 255 255 / 0.14); }
+    .hero-orbit-b { border-color: rgb(207 224 255 / 0.2); }
+    .hero-node { background: #ffffff; border-color: #4b6fbe; box-shadow: 0 0 0 5px rgb(255 255 255 / 0.12), 0 0 24px rgb(255 255 255 / 0.5); }
+    .hero-node-b { background: #cfe0ff; box-shadow: 0 0 0 5px rgb(207 224 255 / 0.12), 0 0 20px rgb(207 224 255 / 0.4); }
+    .hero-aurora {
+      background:
+        radial-gradient(36% 30% at 26% 28%, rgb(255 255 255 / 0.10), transparent 62%),
+        radial-gradient(28% 26% at 74% 16%, rgb(207 224 255 / 0.12), transparent 60%),
+        radial-gradient(34% 32% at 82% 72%, rgb(24 56 127 / 0.3), transparent 62%);
+    }
+    .hero-video-layer::after {
+      background: linear-gradient(90deg,
+        rgb(58 92 176 / 0.94) 0%,
+        rgb(58 92 176 / 0.66) 38%,
+        rgb(58 92 176 / 0.12) 72%,
+        rgb(58 92 176 / 0.02) 100%);
+    }
+    .scroll-cue { color: rgb(255 255 255 / 0.65); }
+    .scroll-cue::after { background: linear-gradient(180deg, #ffffff, transparent); }
+    .hero-prompt input { caret-color: #cfe0ff; }
+
+    /* Skyline-Motiv als Hero-Hintergrund (Cover-Look) */
+    .hero {
+      background:
+        linear-gradient(90deg, rgb(67 99 182 / 0.96) 0%, rgb(67 99 182 / 0.82) 42%, rgb(67 99 182 / 0.30) 72%, rgb(67 99 182 / 0.12) 100%),
+        url("assets/hero-master.webp") right center / cover no-repeat,
+        url("https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_140014_918081bc-e8d6-4ecb-93de-da2e92bd0018_min.webp") right center / cover no-repeat,
+        var(--gradient-hero-atmosphere);
     }
 
-    /* Auf dunklen Panels: helle Blau-Akzente statt Messing */
-    .summary-panel .button-primary { color: #18387f; }
-    .summary-panel .button-primary:hover { color: #18387f; }
-
-    /* ------- Hero-Waveform (CSS-Video-Ersatz) ------- */
-    .hero-wave {
-      position: absolute;
-      right: clamp(1rem, 6vw, 6rem);
-      bottom: 14%;
-      z-index: 0;
-      display: flex;
-      align-items: center;
-      gap: clamp(6px, 0.8vw, 12px);
-      height: clamp(120px, 22vh, 210px);
-      opacity: 0.5;
-      pointer-events: none;
-    }
-
+    /* ------- Waveform: Weiß auf Blau ------- */
     .hero-wave span {
-      width: clamp(6px, 0.7vw, 10px);
-      height: 100%;
-      border-radius: 999px;
-      background: linear-gradient(180deg, #a9c0f2, #4b6fbe 55%, #18387f);
-      box-shadow: 0 0 18px rgb(75 111 190 / 0.25);
-      transform: scaleY(calc(var(--h, 0.5) * 0.55));
-      animation: im-eq 2.4s var(--d, 0s) ease-in-out infinite alternate;
+      background: linear-gradient(180deg, #ffffff, #cfe0ff 55%, #8fb0f5);
+      box-shadow: 0 0 18px rgb(255 255 255 / 0.3);
     }
 
-    @keyframes im-eq {
-      from { transform: scaleY(calc(var(--h, 0.5) * 0.45)); opacity: 0.65; }
-      to { transform: scaleY(var(--h, 0.5)); opacity: 1; }
-    }
+    /* ------- Buttons ------- */
+    .button-primary { color: #18387f; background: #ffffff; box-shadow: 0 8px 22px rgb(10 22 54 / 0.3), inset 0 1px 0 rgb(255 255 255 / 0.4); }
+    .button-primary:hover { color: #18387f; background: #dbe6f9; box-shadow: 0 12px 30px rgb(10 22 54 / 0.4), 0 0 0 1px rgb(255 255 255 / 0.3); }
+    .button-secondary { color: #ffffff; background: transparent; border-color: rgb(255 255 255 / 0.45); }
+    .button-secondary:hover { color: #ffffff; background: rgb(255 255 255 / 0.1); border-color: #ffffff; }
+    .summary-panel .button-primary { background: #ffffff; color: #18387f; }
+    .summary-panel .button-primary:hover { background: #dbe6f9; color: #18387f; }
+    .summary-panel .meta { color: #cfe0ff; }
+    .summary-reassure li::before { color: #cfe0ff; }
+    .summary-list .item-amount.is-request { color: #cfe0ff; }
+    .summary-panel::before { background: linear-gradient(90deg, #ffffff, #8fb0f5, transparent); }
 
-    .hero.has-video .hero-wave { display: none; }
-
-    @media (max-width: 860px) {
-      .hero-wave { right: 0.5rem; bottom: 8%; opacity: 0.3; height: 90px; }
+    /* ------- Band / Kapitel / Footer ------- */
+    .client-band { background: rgb(18 42 99 / 0.35); border-bottom-color: rgb(255 255 255 / 0.12); }
+    .client-band .band-label { color: rgb(255 255 255 / 0.6); }
+    .client-band .band-names li { color: #ffffff; opacity: 0.85; }
+    .chapter { border-bottom-color: rgb(255 255 255 / 0.12); }
+    .chapter:nth-of-type(even) { background: rgb(16 36 90 / 0.25); }
+    .chapter::before { background-image: linear-gradient(90deg, transparent 0 49.9%, rgb(255 255 255 / 0.05) 50%, transparent 50.1%); }
+    .chapter-head::before { -webkit-text-stroke: 1px rgb(255 255 255 / 0.14); }
+    .chapter-head::after { background: linear-gradient(90deg, #122a63 0 14%, #ffffff 14% 46%, #cfe0ff 46% 48%, rgb(255 255 255 / 0.15) 48% 100%); }
+    .mobile-bar { background: rgb(18 42 99 / 0.92); }
+    .toast { background: rgb(18 42 99 / 0.92); }
+    .site-footer {
+      background:
+        radial-gradient(circle at 84% 12%, rgb(75 111 190 / 0.4), transparent 28%),
+        radial-gradient(circle at 18% 100%, rgb(207 224 255 / 0.08), transparent 24%),
+        #122a63;
     }
-
-    @media (prefers-reduced-motion: reduce) {
-      .hero-wave span { animation: none; }
-    }
+    .site-footer .meta { color: #cfe0ff; }
+    .program-hero .program-hero-copy .meta { color: #cfe0ff; }
+    .hero-panel .meta { color: #cfe0ff; }
+    .hero-steps li::before { color: #cfe0ff; }
+    .prompt-caret { background: #cfe0ff; }
   </style>
 </head>
 <body id="top" data-catalog-order="podcast,reichweite,content,anfrage">
@@ -2738,12 +2885,12 @@
       <a class="logo-link" href="#top" aria-label="VersicherungsTech Magazin – zum Anfang">
         <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-hidden="true">
           <g>
-            <rect x="6" y="38" width="9" height="24" rx="4.5" fill="#18387f"/>
-            <rect x="21" y="26" width="9" height="48" rx="4.5" fill="#18387f"/>
-            <rect x="36" y="12" width="9" height="76" rx="4.5" fill="#18387f"/>
-            <rect x="51" y="24" width="9" height="52" rx="4.5" fill="#4b6fbe"/>
-            <rect x="66" y="34" width="9" height="32" rx="4.5" fill="#4b6fbe"/>
-            <rect x="81" y="42" width="9" height="16" rx="4.5" fill="#4b6fbe"/>
+            <rect x="6" y="38" width="9" height="24" rx="4.5" fill="#ffffff"/>
+            <rect x="21" y="26" width="9" height="48" rx="4.5" fill="#ffffff"/>
+            <rect x="36" y="12" width="9" height="76" rx="4.5" fill="#ffffff"/>
+            <rect x="51" y="24" width="9" height="52" rx="4.5" fill="#cfe0ff"/>
+            <rect x="66" y="34" width="9" height="32" rx="4.5" fill="#cfe0ff"/>
+            <rect x="81" y="42" width="9" height="16" rx="4.5" fill="#cfe0ff"/>
           </g>
         </svg>
         <span class="wordmark">Insurance<em>Monday</em></span>
@@ -4702,10 +4849,10 @@
       { src: "assets/hero-loop.mp4", type: "video/mp4" }
     ];
     const HERO_SOURCES_CDN = [
-      /* folgt: KI-Loop in IM-Blau, sobald generiert */
+      { src: "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_140358_1b2bbb5e-83cd-4f9d-9e5e-e417b9de3cd7.mp4", type: "video/mp4" }
     ];
     const HERO_POSTER_LOCAL = "assets/hero-master.webp";
-    const HERO_POSTER_CDN = "";
+    const HERO_POSTER_CDN = "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_140014_918081bc-e8d6-4ecb-93de-da2e92bd0018_min.webp";
 
     (function initHeroVideo() {
       const video = document.getElementById("hero-video");
