@@ -27,7 +27,7 @@
   <meta name="twitter:title" content="Insurance Monday Angebotsplattform – Ihr Thema. Im Ohr der Branche.">
   <meta name="twitter:description" content="Leistungen des VersicherungsTech Magazins modular zusammenstellen – mit sofortiger Preisübersicht.">
   <meta name="twitter:image" content="https://angebote.insurancemonday.de/assets/og-image.jpg">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%2318387f'/%3E%3Cg%20fill='%23ffffff'%3E%3Crect%20x='14'%20y='40'%20width='9'%20height='20'%20rx='4.5'/%3E%3Crect%20x='29'%20y='28'%20width='9'%20height='44'%20rx='4.5'/%3E%3Crect%20x='44'%20y='16'%20width='9'%20height='68'%20rx='4.5'/%3E%3Crect%20x='59'%20y='30'%20width='9'%20height='40'%20rx='4.5'%20fill='%23a9c0f2'/%3E%3Crect%20x='74'%20y='42'%20width='9'%20height='16'%20rx='4.5'%20fill='%23a9c0f2'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='20'%20fill='%234b6fbe'/%3E%3Ctext%20x='50'%20y='68'%20text-anchor='middle'%20font-family='Arial,Helvetica,sans-serif'%20font-size='48'%20font-weight='800'%20fill='%23ffffff'%3EIM%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2873,12 +2873,186 @@
     .hero-panel .meta { color: #cfe0ff; }
     .hero-steps li::before { color: #cfe0ff; }
     .prompt-caret { background: #cfe0ff; }
+
+    /* =========================================================
+       STUDIO LAYER – Scrollytelling, Koop, Kontakt, Fixes
+    ========================================================= */
+
+    /* Kontrast-Fixes: Textfarbe in weißen Karten explizit setzen
+       (Summary/FAQ/Buttons erbten Weiß vom Body) */
+    .offer-card,
+    .preset-card:not(.is-featured),
+    .faq-item,
+    .bento-tile:not(.is-dark),
+    .program-card:not(.is-dark),
+    .form-recap,
+    .note,
+    .form-success {
+      color: var(--text-secondary);
+    }
+    .faq-item summary { color: #122a63; }
+    .preset-card:not(.is-featured) .button-secondary {
+      color: #2a4fa4;
+      background: #ffffff;
+      border-color: rgb(42 79 164 / 0.4);
+    }
+    .preset-card:not(.is-featured) .button-secondary:hover {
+      color: #18387f;
+      background: #eef4fd;
+      border-color: #2a4fa4;
+    }
+
+    /* Kapitel-Wasserzeichen-Nummern aus (AI-Tell) */
+    .chapter-head::before { content: none; }
+
+    /* Scroll-Progress-Signal am oberen Rand */
+    .scroll-progress {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 200;
+      height: 3px;
+      background: linear-gradient(90deg, #ffffff, #cfe0ff);
+      box-shadow: 0 0 12px rgb(255 255 255 / 0.5);
+      transform: scaleX(0);
+      transform-origin: left;
+      pointer-events: none;
+    }
+
+    /* three.js-Canvas im Hero */
+    .hero-3d {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      opacity: 0;
+      transition: opacity 1200ms ease;
+      pointer-events: none;
+    }
+    .hero.has-3d .hero-3d { opacity: 0.55; }
+
+    /* Wort-Reveal-Hilfsklassen (GSAP) */
+    .word-wrap { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+    .word-wrap > span { display: inline-block; }
+
+    /* ------- Kooperations-Sektion ------- */
+    .koop-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(300px, 0.9fr);
+      gap: clamp(2rem, 5vw, 5rem);
+      align-items: center;
+    }
+    .koop-copy h2 { margin-bottom: var(--space-5); }
+    .koop-link a { color: #cfe0ff; font-size: 0.95rem; }
+    .koop-link a:hover { color: #ffffff; }
+    .koop-panel {
+      position: relative;
+      display: grid;
+      gap: 0.9rem;
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+      background: rgb(18 42 99 / 0.45);
+      border: 1px solid rgb(255 255 255 / 0.2);
+      border-radius: var(--radius-l);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.15), 0 24px 60px rgb(10 22 54 / 0.35);
+    }
+    .koop-node {
+      display: grid;
+      gap: 0.2rem;
+      padding: 1rem 1.2rem;
+      background: rgb(255 255 255 / 0.08);
+      border: 1px solid rgb(255 255 255 / 0.18);
+      border-radius: var(--radius-m);
+    }
+    .koop-node strong { color: #ffffff; font-family: var(--font-display); letter-spacing: -0.01em; }
+    .koop-node span { color: rgb(255 255 255 / 0.7); font-size: 0.88rem; }
+    .koop-beam {
+      justify-self: center;
+      width: 2px;
+      height: 34px;
+      background: linear-gradient(180deg, #ffffff, #8fb0f5);
+      box-shadow: 0 0 14px rgb(255 255 255 / 0.5);
+      transform-origin: top;
+    }
+    .koop-note {
+      margin: 0.4rem 0 0;
+      color: #cfe0ff;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    /* ------- Kontakt-Panel (Anfrage) ------- */
+    .contact-panel {
+      position: relative;
+      display: grid;
+      gap: 1.1rem;
+      margin-bottom: var(--space-6);
+      padding: clamp(1.5rem, 3vw, 2rem);
+      background: var(--gradient-brand-deep);
+      border: 1px solid rgb(255 255 255 / 0.22);
+      border-radius: var(--radius-l);
+      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 24px 60px rgb(10 22 54 / 0.4);
+      overflow: hidden;
+    }
+    .contact-wave { display: flex; align-items: flex-end; gap: 7px; height: 44px; }
+    .contact-wave span {
+      width: 8px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #ffffff, #8fb0f5);
+      animation: im-eq 2.2s ease-in-out infinite alternate;
+    }
+    .contact-wave span:nth-child(1) { height: 35%; --h: 1; animation-delay: 0s; }
+    .contact-wave span:nth-child(2) { height: 60%; animation-delay: .15s; }
+    .contact-wave span:nth-child(3) { height: 100%; animation-delay: .3s; }
+    .contact-wave span:nth-child(4) { height: 72%; animation-delay: .45s; }
+    .contact-wave span:nth-child(5) { height: 88%; animation-delay: .6s; }
+    .contact-wave span:nth-child(6) { height: 52%; animation-delay: .75s; }
+    .contact-wave span:nth-child(7) { height: 30%; animation-delay: .9s; }
+    .contact-claim {
+      margin: 0;
+      color: #ffffff;
+      font-family: var(--font-display);
+      font-size: clamp(1.15rem, 2vw, 1.4rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .contact-person {
+      display: grid;
+      gap: 0.15rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgb(255 255 255 / 0.2);
+    }
+    .contact-person strong { color: #ffffff; font-size: 1.05rem; }
+    .contact-person span { color: rgb(255 255 255 / 0.68); font-size: 0.88rem; }
+    .contact-person a { color: #cfe0ff; font-size: 0.95rem; }
+    .contact-person a:hover { color: #ffffff; }
+
+    /* ------- Mobile-Feinschliff ------- */
+    @media (max-width: 860px) {
+      .koop-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: clamp(2.1rem, 9.5vw, 2.9rem); letter-spacing: -0.015em; }
+      .hero .lead { font-size: 1rem; }
+      .hero-panel { margin-top: 0.5rem; }
+      .contact-wave { height: 36px; }
+      .chapter { padding-block: clamp(3rem, 9vw, 4.5rem); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .contact-wave span { animation: none; }
+      .scroll-progress { display: none; }
+      .hero-3d { display: none; }
+    }
   </style>
 </head>
 <body id="top" data-catalog-order="podcast,reichweite,content,anfrage">
   <a class="skip-link" href="#konfigurator">Zum Konfigurator springen</a>
 
   <div class="brand-rail" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
   <nav class="site-nav" aria-label="Hauptnavigation">
     <div class="wrap-wide nav-inner">
@@ -2893,7 +3067,7 @@
             <rect x="81" y="42" width="9" height="16" rx="4.5" fill="#cfe0ff"/>
           </g>
         </svg>
-        <span class="wordmark">Insurance<em>Monday</em></span>
+        <span class="wordmark" data-brand>Insurance&nbsp;Monday<em>Podcast</em></span>
       </a>
 
       <ul class="nav-links">
@@ -2911,6 +3085,7 @@
        HERO
   ====================================================== -->
   <header class="hero" aria-labelledby="hero-title">
+    <div class="hero-3d" id="hero-3d" aria-hidden="true"></div>
     <div class="hero-video-layer" aria-hidden="true">
       <video id="hero-video" muted loop playsinline preload="none"></video>
     </div>
@@ -2955,25 +3130,19 @@
           </h1>
 
           <p class="lead">
-            Rund 35.000 Downloads pro Monat, gehört von den Entscheidern der Versicherungsbranche: Stellen Sie Ihr Paket aus Podcast, Audio-Werbung, Magazin und LinkedIn in unter 2 Minuten selbst zusammen – transparent kalkuliert.
+            Rund 35.000 Downloads pro Monat, gehört von den Entscheidern der Branche. Stellen Sie Ihr Paket aus Podcast, Magazin und LinkedIn in zwei Minuten zusammen.
           </p>
 
           <div class="signal-line" aria-hidden="true"></div>
 
           <div class="button-row">
             <a class="button button-primary" href="#konfigurator">
-              Jetzt Paket zusammenstellen – unverbindlich
+              Paket zusammenstellen
             </a>
             <a class="button button-secondary" href="#programme">
               Jahresprogramme ansehen
             </a>
           </div>
-
-          <ul class="form-reassure">
-            <li>Antwort binnen 24 Stunden</li>
-            <li>Keine Zahlungspflicht</li>
-            <li>Kein Pitch, kein Druck</li>
-          </ul>
 
           <p class="hero-claim">Der #1 Podcast der Versicherungsbranche.</p>
         </div>
@@ -3014,14 +3183,11 @@
           </div>
 
           <p class="goal-hint">
-            Ein Klick wählt ein passendes Startpaket – jederzeit frei
-            anpassbar. Angebot in unter 2 Minuten, Antwort in 24&nbsp;h.
+            Ein Klick wählt ein passendes Startpaket, jederzeit frei anpassbar. Antwort in 24&nbsp;h.
           </p>
         </aside>
       </div>
     </div>
-
-    <div class="scroll-cue" aria-hidden="true">Scrollen</div>
   </header>
 
   <main id="main-content">
@@ -3041,6 +3207,44 @@
       </div>
     </aside>
 
+
+    <!-- =====================================================
+         KOOPERATION · PODCAST TRIFFT FACHMAGAZIN
+    ====================================================== -->
+    <section class="chapter koop" id="kooperation" aria-labelledby="koop-title">
+      <div class="wrap">
+        <div class="koop-grid">
+          <div class="koop-copy reveal">
+            <h2 id="koop-title">Podcast trifft Fachmagazin.</h2>
+            <p class="lead">
+              Insurance Monday und das VersicherungsTech Magazin arbeiten
+              als ein Netzwerk. Der Podcast bringt Reichweite und
+              Vertrauen im Ohr der Entscheider, das Magazin liefert
+              redaktionelle Tiefe, Newsletter und App. Für Sie heißt das:
+              alle Formate aus einer Hand, ein Ansprechpartner, ein
+              gemeinsames Reporting.
+            </p>
+            <p class="koop-link">
+              <a href="https://www.versicherungstech-magazin.de" rel="noopener">
+                Mehr über unseren Kooperationspartner, das VersicherungsTech Magazin
+              </a>
+            </p>
+          </div>
+          <div class="koop-panel reveal d1" aria-label="Das Netzwerk">
+            <div class="koop-node">
+              <strong>Insurance Monday</strong>
+              <span>Podcast mit rund 35.000 Downloads pro Monat</span>
+            </div>
+            <div class="koop-beam" aria-hidden="true"></div>
+            <div class="koop-node">
+              <strong>VersicherungsTech Magazin</strong>
+              <span>Fachmedium mit Newsletter, Website und App</span>
+            </div>
+            <p class="koop-note">Ein Ansprechpartner. Alle Kanäle. Ein Reporting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
     <!-- =====================================================
          01 · KONFIGURATOR
     ====================================================== -->
@@ -3048,7 +3252,7 @@
       <div class="wrap">
         <header class="chapter-head reveal" data-index="01">
           <div>
-            <p class="kicker">01 · Leistungs-Konfigurator</p>
+            <p class="kicker">Leistungs-Konfigurator</p>
             <h2 id="konfigurator-title">Modular zusammenstellen</h2>
           </div>
           <p class="lead">
@@ -3112,7 +3316,7 @@
             <div class="config-group" id="podcast">
               <div class="config-group-head">
                 <h3>Podcast &amp; Audio</h3>
-                <p class="meta">Insurance Monday · ca. 35.000 Downloads / Monat</p>
+                <p class="meta">Insurance Monday · rund 35.000 Downloads pro Monat</p>
               </div>
               <div class="config-grid" data-group="podcast">
                 <article class="offer-card" data-id="quartalssponsoring">
@@ -3201,7 +3405,7 @@
             <div class="config-group" id="magazin">
               <div class="config-group-head">
                 <h3>Magazin · Reichweite &amp; Sichtbarkeit</h3>
-                <p class="meta">Website · App · Newsletter mit 6.000+ Empfängern</p>
+                <p class="meta">Website, App und Newsletter des Partnermagazins</p>
               </div>
               <div class="config-grid" data-group="reichweite">
                 <article class="offer-card" data-id="banner-web">
@@ -3285,7 +3489,7 @@
             <div class="config-group" id="content">
               <div class="config-group-head">
                 <h3>Magazin · Content &amp; Thought Leadership</h3>
-                <p class="meta">Redaktionell produziert · werblich gekennzeichnet</p>
+                <p class="meta">Redaktionell produziert, werblich gekennzeichnet</p>
               </div>
               <div class="config-grid" data-group="content">
                 <article class="offer-card" data-id="fachartikel">
@@ -3415,7 +3619,7 @@
             <div class="config-group" id="bausteine">
               <div class="config-group-head">
                 <h3>Programm-Bausteine</h3>
-                <p class="meta">Individuell kalkuliert · Preis auf Anfrage</p>
+                <p class="meta">Individuell kalkuliert, Preis auf Anfrage</p>
               </div>
               <div class="config-grid" data-group="anfrage">
                 <article class="offer-card is-request" data-id="marktcheck">
@@ -3531,7 +3735,7 @@
 
               <div class="summary-actions">
                 <a class="button button-primary" href="#anfrage">
-                  Jetzt unverbindlich anfragen
+                  Anfrage senden
                 </a>
                 <button class="button button-secondary" type="button" id="copy-config">
                   Konfiguration kopieren
@@ -3559,7 +3763,6 @@
       <div class="wrap">
         <header class="chapter-head reveal" data-index="02">
           <div>
-            <p class="kicker">02 · Warum Insurance Monday</p>
             <h2 id="warum-title">Fachrelevanz statt Streuverlust</h2>
           </div>
           <p class="lead">
@@ -3579,7 +3782,7 @@
               >
             </div>
             <p class="meta">Insurance Monday · Podcast</p>
-            <p class="bento-num">35.000</p>
+            <p class="bento-num" data-count="35000" data-format="de">35.000</p>
             <p>
               Downloads pro Monat – der reichweitenstärkste Podcast der
               Versicherungsbranche. Ihr Thema erreicht Entscheider dort,
@@ -3590,13 +3793,13 @@
 
           <article class="bento-tile bento-b reveal d1">
             <p class="meta">VTM Briefing · Newsletter</p>
-            <p class="bento-num">6.000+</p>
+            <p class="bento-num" data-count="6000" data-format="de" data-suffix="+">6.000+</p>
             <p>Empfänger · rund 50&nbsp;% Öffnungsrate – direkt im Posteingang.</p>
           </article>
 
           <article class="bento-tile bento-c reveal d2">
             <p class="meta">LinkedIn · Team-Netzwerk</p>
-            <p class="bento-num">20.000+</p>
+            <p class="bento-num" data-count="20000" data-format="de" data-suffix="+">20.000+</p>
             <p>Follower über VTM-Kanal und persönliche Accounts des Teams.</p>
           </article>
 
@@ -3615,7 +3818,7 @@
 
           <article class="bento-tile is-brass bento-e reveal d1">
             <p class="meta">Edelman / LinkedIn B2B-Studie</p>
-            <p class="bento-num">73&nbsp;%</p>
+            <p class="bento-num" data-count="73" data-suffix="&nbsp;%">73&nbsp;%</p>
             <p>
               der B2B-Entscheider halten Fachbeiträge für
               vertrauenswürdiger als Marketingmaterial – genau solche
@@ -3639,7 +3842,6 @@
       <div class="wrap">
         <header class="chapter-head reveal" data-index="03">
           <div>
-            <p class="kicker">03 · Jahresprogramme</p>
             <h2 id="programme-title">Lieber ein geführtes Programm?</h2>
           </div>
           <p class="lead">
@@ -3666,8 +3868,8 @@
         <div class="stack-wrap">
           <article class="program-card stack-card">
             <div class="program-main">
-              <p class="meta">01 · Für Start-ups</p>
-              <h4>VTM Startup Presence</h4>
+              <p class="meta">Für Start-ups</p>
+              <h4>Startup Presence</h4>
               <p>
                 Als auffindbarer, verständlicher Anbieter wahrgenommen
                 werden – das kompakte Jahrespaket mit monatlicher
@@ -3690,8 +3892,8 @@
 
           <article class="program-card is-alt stack-card">
             <div class="program-main">
-              <p class="meta">02 · Kontinuierliche Präsenz</p>
-              <h4>VTM Category Presence</h4>
+              <p class="meta">Kontinuierliche Präsenz</p>
+              <h4>Category Presence</h4>
               <p>
                 Zwölf Monate durchgehend in Ihrer Technologiekategorie
                 präsent – Ihre Marke begleitet als Sponsor alle Inhalte
@@ -3716,11 +3918,11 @@
 
           <article class="program-card is-dark stack-card">
             <div class="program-main">
-              <p class="meta">03 · Thought Leadership</p>
-              <h4>VTM Authority Program</h4>
+              <p class="meta">Thought Leadership</p>
+              <h4>Authority Program</h4>
               <p>
                 Die Branchenautorität: maximale Präsenz über alle
-                VTM-Kanäle, große Fachformate, Personal &amp; Corporate
+                Netzwerk-Kanäle, große Fachformate, Personal &amp; Corporate
                 Branding – und Ihr Auftritt beim Hamburger Insurance
                 Innovation Day.
               </p>
@@ -3758,7 +3960,6 @@
       <div class="wrap">
         <header class="chapter-head reveal" data-index="04">
           <div>
-            <p class="kicker">04 · Häufige Fragen</p>
             <h2 id="faq-title">Was Kunden vorab wissen wollen</h2>
           </div>
           <p class="lead">
@@ -3858,7 +4059,6 @@
       <div class="wrap">
         <header class="chapter-head reveal" data-index="05">
           <div>
-            <p class="kicker">05 · Anfrage</p>
             <h2 id="anfrage-title">Konfiguration absenden</h2>
           </div>
           <p class="lead">
@@ -3870,14 +4070,16 @@
 
         <div class="request-layout">
           <div>
-            <div class="request-visual reveal">
-              <img
-                src="assets/hero-master.webp"
-                onerror="this.onerror=null;this.onerror=null;"
-                alt=""
-                loading="lazy"
-                decoding="async"
-              >
+            <div class="contact-panel reveal" aria-label="Ihr Ansprechpartner">
+              <div class="contact-wave" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <p class="contact-claim">Der #1 Podcast der Versicherungsbranche.</p>
+              <div class="contact-person">
+                <strong>Dominik Badarne</strong>
+                <span>Host &amp; Produzent</span>
+                <a href="mailto:info@insurancemonday.de">info@insurancemonday.de</a>
+              </div>
             </div>
             <h3>Was danach passiert</h3>
             <ol class="hero-steps" style="color: var(--text-secondary);">
@@ -3891,14 +4093,6 @@
                 Erste Inhalte in der Regel binnen 10 Werktagen live
               </li>
             </ol>
-
-            <div class="note">
-              <strong>Direkter Kontakt:</strong><br>
-              Maximilian Hempel · Herausgeber &amp; Geschäftsführer<br>
-              <a href="mailto:maximilian.hempel@versicherungstech-magazin.de">
-                maximilian.hempel@versicherungstech-magazin.de
-              </a>
-            </div>
           </div>
 
           <div id="form-wrapper">
@@ -3951,14 +4145,12 @@
               <div class="form-status is-error" id="form-error" hidden></div>
 
               <div class="button-row" style="margin-block: 0.5rem 0;">
-                <button class="button button-primary" type="submit" id="submit-btn">
-                  Jetzt Angebot anfordern – Antwort in 24 h
-                </button>
+                <button class="button button-primary" type="submit" id="submit-btn">Anfrage senden</button>
               </div>
               <ul class="form-reassure">
                 <li>Unverbindlich</li>
                 <li>Keine Zahlungspflicht</li>
-                <li>Persönliche Antwort vom Herausgeber</li>
+                <li>Persönliche Antwort vom Host</li>
               </ul>
             </form>
           </div>
@@ -3968,12 +4160,12 @@
             <p>
               Ihre Konfiguration ist bei uns eingegangen. Sie erhalten
               innerhalb von 24 Stunden eine persönliche Antwort von
-              Maximilian Hempel – in der Regel deutlich schneller.
+              Dominik Badarne, in der Regel deutlich schneller.
             </p>
             <p>
               Dringend? Schreiben Sie direkt an
-              <a href="mailto:info@versicherungstech-magazin.de">
-                info@versicherungstech-magazin.de</a>.
+              <a href="mailto:info@insurancemonday.de">
+                info@insurancemonday.de</a>.
             </p>
           </div>
         </div>
@@ -3999,7 +4191,7 @@
             <rect x="81" y="42" width="9" height="16" rx="4.5" fill="#a9c0f2"/>
           </g>
         </svg>
-            <span class="wordmark wordmark-footer">Insurance<em>Monday</em></span>
+            <span class="wordmark wordmark-footer">Insurance&nbsp;Monday<em>Podcast</em></span>
           </div>
           <p style="margin-top: 1.25rem; max-width: 42ch;">
             Der #1 Podcast der Versicherungsbranche – in Partnerschaft mit dem VersicherungsTech Magazin.
@@ -4013,27 +4205,28 @@
             <li><a href="#programme">Jahresprogramme</a></li>
             <li><a href="#anfrage">Anfrage</a></li>
             <li><a href="https://www.insurancemonday.de" rel="noopener">insurancemonday.de</a></li>
+            <li><a href="https://www.versicherungstech-magazin.de" rel="noopener">Kooperationspartner: VTM</a></li>
           </ul>
         </div>
 
         <div>
           <p class="meta">Kontakt</p>
           <ul class="footer-list">
-            <li><strong>Maximilian Hempel</strong></li>
+            <li><strong>Dominik Badarne</strong> · Host &amp; Produzent</li>
             <li>
               <a href="mailto:maximilian.hempel@versicherungstech-magazin.de">
                 E-Mail schreiben
               </a>
             </li>
             <li>
-              <a href="https://linkedin.com/in/maximilianhempel" rel="noopener">LinkedIn</a>
+              <a href="https://www.insurancemonday.de" rel="noopener">insurancemonday.de</a>
             </li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© VersicherungsTech Media UG · Moitzfeld 17 · 51429 Bergisch Gladbach</p>
+        <p>© Insurance Monday GmbH</p>
         <p>Alle Preise netto zzgl. USt.</p>
       </div>
     </div>
@@ -4057,7 +4250,7 @@
        Formular-Backend
        ---------------------------------------------------------
        Formspree-Formular, Ziel-Postfach:
-       info@versicherungstech-magazin.de
+       info@insurancemonday.de
        (Ziel-Adresse wird im Formspree-Dashboard verwaltet.)
        Alternativ funktioniert jeder Endpoint, der ein JSON-POST
        mit { name, company, email, ... } akzeptiert.
@@ -4066,7 +4259,7 @@
     ========================================================= */
 
     const FORM_ENDPOINT = window.VTM_FORM_ENDPOINT || "https://formspree.io/f/mzdnvzqq";
-    const CONTACT_EMAIL = "info@versicherungstech-magazin.de";
+    const CONTACT_EMAIL = "info@insurancemonday.de";
 
     /* =========================================================
        Leistungskatalog
@@ -4743,7 +4936,7 @@
     function buildMailto(name, company, email, message) {
       const subject = "Anfrage VTM Leistungspaket – " + company;
       const body =
-        "Guten Tag Herr Hempel,\n\n" +
+        "Guten Tag Herr Badarne,\n\n" +
         "über die VTM Angebotsplattform habe ich folgende Leistungen zusammengestellt:\n\n" +
         configAsText() +
         "\n\n" +
@@ -4946,6 +5139,185 @@
     hydratePresets();
     loadState();
     update();
+  </script>
+
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script type="module">
+    /* =========================================================
+       Scrollytelling (GSAP) + dezentes 3D (three.js)
+       Gates: Reduced Motion aus, GSAP nur wenn geladen,
+       three.js nur Desktop >=1024px mit feinem Zeiger.
+       Ohne diese Skripte bleibt die Seite voll funktionsfähig
+       (IntersectionObserver-Reveals als Fallback).
+    ========================================================= */
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    window.addEventListener("load", () => {
+      if (reduce || !window.gsap || !window.ScrollTrigger) return;
+      gsap.registerPlugin(ScrollTrigger);
+
+      /* 1. Scroll-Progress: Orientierung beim Scrollen */
+      gsap.to("#scroll-progress", {
+        scaleX: 1, ease: "none",
+        scrollTrigger: { start: 0, end: "max", scrub: 0.3 }
+      });
+
+      /* 2. Hero-Parallax: Tiefe zwischen Copy, Waveform und Panel */
+      gsap.to(".hero-wave", {
+        yPercent: 26, opacity: 0.1, ease: "none",
+        scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true }
+      });
+      gsap.to(".hero-copy", {
+        yPercent: -8, opacity: 0.3, ease: "none",
+        scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true }
+      });
+      gsap.to(".hero-panel", {
+        yPercent: -4, ease: "none",
+        scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true }
+      });
+
+      /* 3. Sektions-Headlines: Wort-Reveal in Leserichtung */
+      document.querySelectorAll(".chapter-head h2, .koop-copy h2").forEach((h) => {
+        const words = h.textContent.trim().split(/\s+/);
+        h.innerHTML = words.map(w =>
+          '<span class="word-wrap"><span>' + w + '</span></span>').join(" ");
+        gsap.from(h.querySelectorAll(".word-wrap > span"), {
+          yPercent: 110, duration: 0.7, stagger: 0.06, ease: "power3.out",
+          scrollTrigger: { trigger: h, start: "top 85%" }
+        });
+      });
+
+      /* 4. Jahresprogramme: Karten dimmen, wenn die nächste sie überdeckt */
+      const stackCards = gsap.utils.toArray(".stack-wrap .stack-card");
+      stackCards.forEach((card, i) => {
+        if (i === stackCards.length - 1) return;
+        gsap.to(card, {
+          scale: 0.94, opacity: 0.55, ease: "none",
+          scrollTrigger: {
+            trigger: stackCards[i + 1],
+            start: "top bottom", end: "top top", scrub: true
+          }
+        });
+      });
+
+      /* 5. Bento-Kennzahlen zählen hoch (Storytelling der Reichweite) */
+      const fmtDE = new Intl.NumberFormat("de-DE");
+      document.querySelectorAll("[data-count]").forEach((el) => {
+        const target = Number(el.dataset.count);
+        const suffix = (el.dataset.suffix || "").replace("&nbsp;", "\u00a0");
+        const useFmt = el.dataset.format === "de";
+        const state = { v: 0 };
+        gsap.to(state, {
+          v: target, duration: 1.4, ease: "power2.out",
+          scrollTrigger: { trigger: el, start: "top 85%" },
+          onUpdate() {
+            const n = Math.round(state.v);
+            el.textContent = (useFmt ? fmtDE.format(n) : String(n)) + suffix;
+          }
+        });
+      });
+
+      /* 6. Koop-Panel: Verbindungsstrahl zeichnet sich */
+      gsap.from(".koop-beam", {
+        scaleY: 0, duration: 0.9, ease: "power2.out",
+        scrollTrigger: { trigger: ".koop-panel", start: "top 75%" }
+      });
+
+      ScrollTrigger.refresh();
+    });
+
+    /* --------- three.js: wogendes Signal-Punktegitter im Hero --------- */
+    (async () => {
+      if (reduce) return;
+      if (!window.matchMedia("(min-width: 1024px)").matches) return;
+      if (!window.matchMedia("(pointer: fine)").matches) return;
+      const host = document.getElementById("hero-3d");
+      const hero = document.querySelector(".hero");
+      if (!host || !hero) return;
+
+      let THREE;
+      try { THREE = await import("./assets/vendor/three.module.min.js"); }
+      catch (e) { return; }
+
+      const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
+      renderer.setSize(host.clientWidth, host.clientHeight);
+      host.appendChild(renderer.domElement);
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(52, host.clientWidth / host.clientHeight, 0.1, 100);
+      camera.position.set(0, 2.1, 7.5);
+      camera.lookAt(0, 0, 0);
+
+      const COLS = 110, ROWS = 34, SPACING = 0.22;
+      const positions = new Float32Array(COLS * ROWS * 3);
+      let p = 0;
+      for (let r = 0; r < ROWS; r++) {
+        for (let c = 0; c < COLS; c++) {
+          positions[p++] = (c - COLS / 2) * SPACING;
+          positions[p++] = 0;
+          positions[p++] = (r - ROWS / 2) * SPACING;
+        }
+      }
+      const geo = new THREE.BufferGeometry();
+      geo.setAttribute("position", new THREE.BufferAttribute(positions, 3));
+      const mat = new THREE.PointsMaterial({
+        color: 0xffffff, size: 0.035, transparent: true, opacity: 0.55,
+        depthWrite: false
+      });
+      const points = new THREE.Points(geo, mat);
+      points.position.y = -1.4;
+      scene.add(points);
+
+      let mouseX = 0, mouseY = 0;
+      hero.addEventListener("mousemove", (ev) => {
+        const rect = hero.getBoundingClientRect();
+        mouseX = (ev.clientX - rect.left) / rect.width - 0.5;
+        mouseY = (ev.clientY - rect.top) / rect.height - 0.5;
+      });
+
+      let visible = true, raf = null;
+      new IntersectionObserver((es) => {
+        visible = es[0].isIntersecting;
+        if (visible && raf === null) tick(0);
+      }).observe(hero);
+
+      const pos = geo.attributes.position;
+      function tick(t) {
+        raf = null;
+        if (!visible || document.hidden) return;
+        const time = t * 0.00045;
+        let i = 0;
+        for (let r = 0; r < ROWS; r++) {
+          for (let c = 0; c < COLS; c++) {
+            const x = (c - COLS / 2) * SPACING;
+            const z = (r - ROWS / 2) * SPACING;
+            pos.array[i + 1] =
+              Math.sin(x * 1.15 + time * 2.2) * 0.22 +
+              Math.cos(z * 1.4 + time * 1.6) * 0.16;
+            i += 3;
+          }
+        }
+        pos.needsUpdate = true;
+        points.rotation.z = mouseX * 0.04;
+        points.rotation.x = mouseY * 0.05;
+        renderer.render(scene, camera);
+        raf = requestAnimationFrame(tick);
+      }
+
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden && visible && raf === null) tick(performance.now());
+      });
+      window.addEventListener("resize", () => {
+        renderer.setSize(host.clientWidth, host.clientHeight);
+        camera.aspect = host.clientWidth / host.clientHeight;
+        camera.updateProjectionMatrix();
+      });
+
+      hero.classList.add("has-3d");
+      tick(0);
+    })();
   </script>
 </body>
 </html>

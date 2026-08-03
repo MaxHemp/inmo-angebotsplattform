@@ -44,3 +44,13 @@ Hero-Video-Loop und Motive laden lokal aus `assets/` mit CDN-Fallback.
 Der Workflow `.github/workflows/fetch-assets.yml` lädt die generierten
 Dateien einmalig vom Higgsfield-CDN (manuell über den
 „Run workflow"-Button starten).
+
+## Studio-Layer (Scrollytelling & 3D)
+
+`assets/vendor/` enthält gsap.min.js, ScrollTrigger.min.js sowie
+three.module.min.js + three.core.min.js (lokal gevendort, kein CDN).
+GSAP treibt Scroll-Progress, Hero-Parallax, Wort-Reveals der
+Headlines, Karten-Stack-Dimmen und Kennzahlen-Count-ups; three.js
+rendert ein subtiles Punktewellen-Feld im Hero (nur Desktop ≥1024px,
+pausiert außerhalb des Viewports). Alles respektiert
+prefers-reduced-motion und degradiert ohne JavaScript vollständig.
