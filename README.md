@@ -29,8 +29,15 @@ das `data-catalog-order`-Attribut am `<body>` jeder Seite
 - **Formular**: gleiche Formspree-ID wie VTM (Postfach info@), aber
   mit `quelle: "Insurance Monday"` im Payload und Betreff-Prefix
   `[IM Angebotsplattform]`.
-- **Branding**: Waveform-Wort-/Bildmarke als **Platzhalter**, bis die
-  finalen Insurance-Monday-Logodateien in `assets/` liegen.
+- **Branding**: echtes Podcast-Cover (`assets/im-cover.jpg`) als
+  Bildmarke in Navigation, Footer, Favicon, Koop-Sektion und
+  Kontakt-Panel sowie als OG-Vorschaubild (`assets/og-image.jpg`,
+  Cover auf Blau-Verlauf). Der VTM-Icon (`assets/vtm-logo-color.png`)
+  markiert den Kooperationspartner in Koop-Sektion und Footer-Link.
+  Alle Varianten sind als optimierte **Data-URIs** direkt in
+  `index.html` eingebettet (keine externen Bild-Requests); bei einem
+  Logo-Update die Originale in `assets/` ersetzen und die Base64-Werte
+  neu erzeugen (Nav/Koop 144 px, Favicon 64 px, VTM-Kachel auf Weiß).
 
 ## Deployment
 
