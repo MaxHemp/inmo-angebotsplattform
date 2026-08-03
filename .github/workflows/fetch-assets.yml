@@ -18,7 +18,7 @@ jobs:
       - name: Skip if assets already present
         id: check
         run: |
-          if [ -f assets/hero-loop.mp4 ]; then
+          if [ -f assets/podcast-mic.webp ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
@@ -28,8 +28,6 @@ jobs:
         if: steps.check.outputs.skip == 'false'
         run: |
           mkdir -p assets
-          curl -fL --retry 3 -o assets/hero-loop.mp4 "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_132502_796a4c52-59f4-4497-a5e5-13729bc7544b.mp4"
-          curl -fL --retry 3 -o assets/hero-master.webp "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_131539_62297137-da02-4f65-b804-21b8027001e8_min.webp"
           curl -fL --retry 3 -o assets/podcast-mic.webp "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260721_192906_3bef134c-6d43-48a9-abc0-eb93b3b14d4b_min.webp"
           curl -fL --retry 3 -o assets/network-band.webp "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260721_192908_bc06911d-317d-4267-81fb-d7286276d76e_min.webp"
           ls -la assets/
@@ -40,5 +38,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add assets
-          git diff --staged --quiet || git commit -m "Add generated media assets (hero loop + stills) [skip ci]"
+          git diff --staged --quiet || git commit -m "Add media assets [skip ci]"
           git push

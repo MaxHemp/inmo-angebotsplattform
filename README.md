@@ -1,7 +1,7 @@
 # Insurance Monday Angebotsplattform
 
 Partner-Version des VTM-Leistungskonfigurators für **Insurance Monday**
-– identische Leistungen und Preise, eigenes dunkles Podcast-Design,
+– identische Leistungen und Preise, helles Design in den IM-Markenfarben (#18387f, #4b6fbe, Weiß),
 Podcast-Leistungen zuerst.
 
 ## Zusammenspiel mit dem VTM-Repo
@@ -22,8 +22,8 @@ das `data-catalog-order`-Attribut am `<body>` jeder Seite
 
 ## Unterschiede zur VTM-Seite
 
-- **Design**: Dark Theme (Nachtblau-Anthrazit, Amber/Blau-Akzente,
-  Waveform-Motiv) als Override-Layer am Ende des `<style>`-Blocks –
+- **Design**: helles Theme in den Markenfarben #18387f/#4b6fbe/Weiß (CSS-Waveform im Hero,
+  Equalizer-Animation) als Override-Layer am Ende des `<style>`-Blocks –
   Basis-System und Funktionalität sind identisch mit der VTM-Seite.
 - **Reihenfolge**: Podcast & Audio zuerst, dann Magazin-Leistungen.
 - **Formular**: gleiche Formspree-ID wie VTM (Postfach info@), aber

@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0e1320">
+  <meta name="theme-color" content="#18387f">
   <meta
     name="description"
     content="Insurance Monday Angebotsplattform – Stellen Sie Ihr Leistungspaket aus Podcast, Audio-Werbung, Reichweite und Thought Leadership modular zusammen."
   >
-  <meta name="color-scheme" content="dark">
-  <title>Insurance Monday Leistungs-Konfigurator · Der Podcast der Versicherungsbranche</title>
+  <meta name="color-scheme" content="light">
+  <title>Insurance Monday Leistungs-Konfigurator · Der #1 Podcast der Versicherungsbranche</title>
 
   <link rel="canonical" href="https://angebote.insurancemonday.de/">
 
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Insurance Monday">
   <meta property="og:title" content="Insurance Monday Angebotsplattform – Ihr Thema. Im Ohr der Branche.">
-  <meta property="og:description" content="Der reichweitenstärkste Podcast der Versicherungsbranche: Sponsoring, Episoden, Audio-Ads und Fachcontent modular zusammenstellen – transparent kalkuliert, Antwort in 24 h.">
+  <meta property="og:description" content="Der #1 Podcast der Versicherungsbranche: Sponsoring, Episoden, Audio-Ads und Fachcontent modular zusammenstellen – transparent kalkuliert, Antwort in 24 h.">
   <meta property="og:url" content="https://angebote.insurancemonday.de/">
   <meta property="og:image" content="https://angebote.insurancemonday.de/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
   <meta name="twitter:title" content="Insurance Monday Angebotsplattform – Ihr Thema. Im Ohr der Branche.">
   <meta name="twitter:description" content="Leistungen des VersicherungsTech Magazins modular zusammenstellen – mit sofortiger Preisübersicht.">
   <meta name="twitter:image" content="https://angebote.insurancemonday.de/assets/og-image.jpg">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%230e1320'/%3E%3Cg%3E%3Crect%20x='14'%20y='40'%20width='9'%20height='20'%20rx='4.5'%20fill='%23ffb547'/%3E%3Crect%20x='29'%20y='28'%20width='9'%20height='44'%20rx='4.5'%20fill='%23ffb547'/%3E%3Crect%20x='44'%20y='16'%20width='9'%20height='68'%20rx='4.5'%20fill='%23ffb547'/%3E%3Crect%20x='59'%20y='30'%20width='9'%20height='40'%20rx='4.5'%20fill='%234f8df7'/%3E%3Crect%20x='74'%20y='42'%20width='9'%20height='16'%20rx='4.5'%20fill='%234f8df7'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%2318387f'/%3E%3Cg%20fill='%23ffffff'%3E%3Crect%20x='14'%20y='40'%20width='9'%20height='20'%20rx='4.5'/%3E%3Crect%20x='29'%20y='28'%20width='9'%20height='44'%20rx='4.5'/%3E%3Crect%20x='44'%20y='16'%20width='9'%20height='68'%20rx='4.5'/%3E%3Crect%20x='59'%20y='30'%20width='9'%20height='40'%20rx='4.5'%20fill='%23a9c0f2'/%3E%3Crect%20x='74'%20y='42'%20width='9'%20height='16'%20rx='4.5'%20fill='%23a9c0f2'/%3E%3C/g%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2618,316 +2618,114 @@
     }
 
     /* =========================================================
-       INSURANCE MONDAY DARK THEME
-       Override-Layer über dem VTM-Basissystem.
-       Nachtblau-Anthrazit + Amber/Blau (Waveform-Duotone).
-       Platzhalter-Branding bis finale IM-Assets vorliegen.
+       INSURANCE MONDAY THEME – Light Blue
+       Markenfarben: #18387f (Tiefblau), #4b6fbe (Mittelblau), Weiß.
+       Override-Layer über dem hellen Basissystem.
     ========================================================= */
 
     :root {
-      --surface-page: #0e1320;
-      --text-primary: #f2f5fa;
-      --text-secondary: #b9c2d4;
-      --text-muted: #8791a3;
+      --c-cobalt-950: #122a63;
+      --c-cobalt-900: #16306f;
+      --c-cobalt-800: #1c3a85;
+      --c-cobalt-700: #24448f;
 
-      --border-soft: rgb(255 255 255 / 0.08);
-      --border-medium: rgb(255 255 255 / 0.16);
-      --border-electric: rgb(255 181 71 / 0.35);
-      --border-brass: rgb(255 181 71 / 0.28);
+      --c-blue-800: #18387f;
+      --c-blue-700: #2a4fa4;
+      --c-blue-600: #4b6fbe;
+      --c-blue-500: #6c8ed3;
+      --c-blue-100: #dbe6f9;
+      --c-blue-050: #eef4fd;
 
-      --action: #ffb547;
-      --action-hover: #ffc76e;
-      --action-soft: rgb(255 181 71 / 0.12);
-      --focus: #ffb547;
+      --c-brass-700: #2a4fa4;
+      --c-brass-600: #3a5cb0;
+      --c-brass-500: #4b6fbe;
+      --c-brass-300: #a9c0f2;
+      --c-brass-100: #e6eefb;
 
-      --c-cobalt-950: #0a0e19;
-      --c-cobalt-900: #0f1524;
-      --c-cobalt-800: #151c2e;
+      --border-electric: rgb(75 111 190 / 0.30);
+      --border-brass: rgb(75 111 190 / 0.26);
 
-      --c-paper: #131a2c;
-      --c-paper-blue: #10172a;
-      --c-neutral-100: #1c2337;
-      --c-neutral-200: #242d45;
-      --c-neutral-300: #33405f;
-      --c-neutral-500: #8791a3;
-      --c-neutral-700: #b9c2d4;
+      --glow-electric: 0 0 0 1px rgb(75 111 190 / 0.10), 0 14px 44px rgb(24 56 127 / 0.14);
+      --glow-electric-strong: 0 0 0 1px rgb(75 111 190 / 0.14), 0 20px 60px rgb(24 56 127 / 0.18);
+      --glow-brass: 0 0 0 1px rgb(75 111 190 / 0.12), 0 14px 42px rgb(75 111 190 / 0.14);
 
-      --c-blue-050: #1b2440;
-      --c-blue-100: #233054;
-
-      --c-brass-700: #c98418;
-      --c-brass-600: #d99226;
-      --c-brass-500: #ffb547;
-      --c-brass-300: #ffcf85;
-      --c-brass-100: #33260e;
-
-      --c-success-bg: #10291c;
-
-      --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px rgb(0 0 0 / 0.35);
-      --glow-electric: 0 0 0 1px rgb(255 181 71 / 0.14), 0 14px 44px rgb(255 181 71 / 0.10);
-      --glow-brass: 0 0 0 1px rgb(255 181 71 / 0.16), 0 14px 42px rgb(255 181 71 / 0.12);
-
-      --gradient-signature: linear-gradient(135deg, #ffcf85, #ffb547 46%, #c98418);
-      --gradient-electric-beam: linear-gradient(90deg, transparent 0%, rgb(255 181 71 / 0.08) 18%, rgb(255 181 71 / 0.85) 47%, rgb(255 244 220 / 0.95) 52%, rgb(79 141 247 / 0.5) 59%, transparent 100%);
+      --gradient-brand: linear-gradient(135deg, #122a63 0%, #18387f 58%, #4b6fbe 100%);
+      --gradient-brand-deep: linear-gradient(125deg, #10245a 0%, #18387f 46%, #2a4fa4 76%, #4b6fbe 100%);
+      --gradient-signature: linear-gradient(135deg, #a9c0f2, #4b6fbe 46%, #18387f);
+      --gradient-electric-beam: linear-gradient(90deg, transparent 0%, rgb(75 111 190 / 0.08) 18%, rgb(75 111 190 / 0.82) 47%, rgb(255 255 255 / 0.92) 52%, rgb(75 111 190 / 0.44) 59%, transparent 100%);
       --gradient-hero-atmosphere:
-        radial-gradient(circle at 78% 22%, rgb(255 181 71 / 0.10), transparent 30%),
-        radial-gradient(circle at 88% 70%, rgb(79 141 247 / 0.12), transparent 30%),
-        radial-gradient(circle at 12% 88%, rgb(255 181 71 / 0.05), transparent 24%),
-        linear-gradient(180deg, #0c1120 0%, #0e1320 55%, #0d1220 100%);
+        radial-gradient(circle at 78% 18%, rgb(75 111 190 / 0.16), transparent 31%),
+        radial-gradient(circle at 92% 68%, rgb(24 56 127 / 0.10), transparent 28%),
+        radial-gradient(circle at 16% 86%, rgb(108 142 211 / 0.08), transparent 25%),
+        linear-gradient(180deg, #eef4fd 0%, #fafcff 52%, #ffffff 100%);
     }
 
-    body {
-      color: var(--text-primary);
-      background: linear-gradient(180deg, rgb(255 181 71 / 0.02), transparent 420px), var(--surface-page);
-    }
-
-    ::selection { color: #161006; background: var(--c-brass-500); }
-
-    /* ------- Navigation ------- */
-    .site-nav {
-      background: rgb(14 19 32 / 0.86);
-      border-bottom: 1px solid rgb(255 255 255 / 0.08);
-      box-shadow: 0 8px 30px rgb(0 0 0 / 0.35);
-    }
-    .nav-links a::after {
-      background: linear-gradient(90deg, var(--c-brass-500), var(--c-brass-300));
-      box-shadow: 0 0 12px rgb(255 181 71 / 0.3);
-    }
-    .nav-links a.nav-cta {
-      color: #161006;
-      background: var(--c-brass-500);
-      box-shadow: 0 6px 18px rgb(255 181 71 / 0.25);
-    }
-    .nav-links a.nav-cta:hover { color: #161006; background: var(--c-brass-300); }
-    .wordmark { color: var(--c-white); }
-    .wordmark em { color: var(--c-brass-500); }
-    .wordmark-footer em { color: var(--c-brass-500); }
-    .brand-rail { background: #0a0e19; }
-    .brand-rail::before {
-      background: linear-gradient(90deg, #0a0e19 0%, #c98418 48%, #ffb547 78%, #4f8df7 96%, #9db9ff 100%);
-    }
-
-    /* ------- Hero ------- */
-    .hero-atmosphere::before {
-      background-image:
-        linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px),
-        linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px);
-    }
-    .hero-atmosphere::after {
-      background: linear-gradient(115deg, transparent 0 56%, rgb(255 181 71 / 0.05) 56.1% 56.25%, transparent 56.35% 100%);
-    }
-    .hero-orbit { border-color: rgb(255 255 255 / 0.09); }
-    .hero-orbit-b { border-color: rgb(255 181 71 / 0.16); }
-    .hero-signal { box-shadow: 0 0 18px rgb(255 181 71 / 0.3); }
-    .hero-node {
-      background: var(--c-brass-500);
-      border-color: #0e1320;
-      box-shadow: 0 0 0 5px rgb(255 181 71 / 0.10), 0 0 24px rgb(255 181 71 / 0.4);
-    }
+    /* Warmtöne, die als Literale im Basissystem stehen → Blau */
+    .hero-orbit-b { border-color: rgb(75 111 190 / 0.14); }
     .hero-node-b {
-      background: #4f8df7;
-      box-shadow: 0 0 0 5px rgb(79 141 247 / 0.10), 0 0 20px rgb(79 141 247 / 0.35);
+      box-shadow: 0 0 0 5px rgb(75 111 190 / 0.09), 0 0 20px rgb(75 111 190 / 0.30);
     }
-    .hero-aurora {
-      background:
-        radial-gradient(36% 30% at 26% 28%, rgb(255 181 71 / 0.13), transparent 62%),
-        radial-gradient(28% 26% at 74% 16%, rgb(79 141 247 / 0.12), transparent 60%),
-        radial-gradient(34% 32% at 82% 72%, rgb(255 181 71 / 0.09), transparent 62%);
+    .tag-brass { color: #2a4fa4; background: var(--c-brass-100); border-color: rgb(75 111 190 / 0.28); }
+    .offer-badge { color: #2a4fa4; background: var(--c-brass-100); border-color: rgb(75 111 190 / 0.28); }
+    .preset-badge { color: #2a4fa4; background: var(--c-brass-100); border-color: rgb(75 111 190 / 0.28); }
+    .preset-card.is-featured .preset-badge { background: #ffffff; border-color: transparent; color: #18387f; }
+    .bento-tile.is-brass {
+      background: linear-gradient(90deg, rgb(75 111 190 / 0.07), transparent 60%), #f6f9ff;
+      border-color: rgb(75 111 190 / 0.24);
     }
-    .hero-video-layer::after {
-      background: linear-gradient(90deg,
-        rgb(10 14 25 / 0.94) 0%,
-        rgb(10 14 25 / 0.72) 38%,
-        rgb(10 14 25 / 0.18) 72%,
-        rgb(10 14 25 / 0.05) 100%);
+    .hero-claim::before { box-shadow: 0 0 14px rgb(75 111 190 / 0.30); }
+    .brand-rail::before {
+      background: linear-gradient(90deg, #122a63 0%, #18387f 48%, #2a4fa4 78%, #4b6fbe 96%, #a9c0f2 100%);
     }
-    @supports ((background-clip: text) or (-webkit-background-clip: text)) {
-      .gradient-text {
-        background: linear-gradient(105deg, #ffb547 0%, #ffb547 28%, #ffcf85 42%, #fff3da 49%, #ffb547 58%, #e29a2b 100%);
-        background-position: 100% 50%;
-        background-size: 240% 100%;
-        background-clip: text;
-        -webkit-background-clip: text;
-      }
+    .chapter-head::after {
+      background: linear-gradient(90deg, #122a63 0 14%, #18387f 14% 46%, #4b6fbe 46% 48%, rgb(18 42 99 / 0.08) 48% 100%);
     }
     .signal-line {
-      background: linear-gradient(90deg, #0a0e19 0 16%, #c98418 16% 74%, #4f8df7 74% 77%, transparent 77%);
-    }
-    .signal-line::before {
-      background: var(--c-brass-500);
-      border-color: #0e1320;
-      box-shadow: 0 0 0 4px rgb(255 181 71 / 0.12), 0 0 18px rgb(255 181 71 / 0.4);
-    }
-    .kicker::before {
-      background: linear-gradient(90deg, var(--c-brass-600), var(--c-brass-500));
-      box-shadow: 0 0 12px rgb(255 181 71 / 0.3);
-    }
-    .eyebrow::before {
-      background: var(--c-brass-500);
-      border-color: #0e1320;
-      box-shadow: 0 0 0 4px rgb(255 181 71 / 0.10), 0 0 16px rgb(255 181 71 / 0.35);
-    }
-    .scroll-cue::after { background: linear-gradient(180deg, var(--c-brass-500), transparent); }
-    .hero-prompt input { caret-color: var(--c-brass-300); }
-    .prompt-send:hover { background: var(--c-brass-500); color: #161006; }
-    .goal-chip:hover { border-color: var(--c-brass-300); }
-
-    /* ------- Buttons & Tags ------- */
-    .button-primary {
-      color: #161006;
-      background: var(--c-brass-500);
-      box-shadow: 0 8px 22px rgb(255 181 71 / 0.22), inset 0 1px 0 rgb(255 255 255 / 0.25);
-    }
-    .button-primary:hover {
-      color: #161006;
-      background: var(--c-brass-300);
-      box-shadow: 0 12px 30px rgb(255 181 71 / 0.3), 0 0 0 1px rgb(255 181 71 / 0.25);
-    }
-    .button-secondary {
-      color: var(--text-primary);
-      background: transparent;
-      border-color: rgb(255 255 255 / 0.25);
-    }
-    .button-secondary:hover {
-      color: var(--c-white);
-      background: rgb(255 255 255 / 0.06);
-      border-color: var(--c-brass-300);
-      box-shadow: 0 10px 26px rgb(0 0 0 / 0.3);
-    }
-    .tag { color: var(--text-secondary); background: #151c2e; }
-    .tag-electric { color: #9db9ff; background: #1b2440; border-color: rgb(79 141 247 / 0.35); }
-    .tag-brass { color: var(--c-brass-300); background: #241c0b; border-color: rgb(255 181 71 / 0.3); }
-    .tag-success { color: #5fd38d; background: #10291c; border-color: rgb(95 211 141 / 0.3); }
-
-    /* ------- Band / Kapitel ------- */
-    .client-band { background: #0b101d; }
-    .client-band .band-names li { color: #d7dded; opacity: 0.75; }
-    .chapter:nth-of-type(even) {
-      background: linear-gradient(180deg, rgb(255 181 71 / 0.025), transparent 190px), var(--surface-page);
-    }
-    .chapter::before {
-      background-image: linear-gradient(90deg, transparent 0 49.9%, rgb(255 255 255 / 0.04) 50%, transparent 50.1%);
-    }
-    .chapter-head::before { -webkit-text-stroke: 1px rgb(255 255 255 / 0.07); }
-    .chapter-head::after {
-      background: linear-gradient(90deg, #c98418 0 14%, #ffb547 14% 46%, #4f8df7 46% 48%, rgb(255 255 255 / 0.08) 48% 100%);
+      background: linear-gradient(90deg, #122a63 0 16%, #18387f 16% 74%, #4b6fbe 74% 77%, transparent 77%);
     }
 
-    /* ------- Leistungs-Cards ------- */
-    .offer-card { background: linear-gradient(180deg, #161e31, #141a2b); }
-    .offer-card::before { background: linear-gradient(90deg, var(--c-brass-500), var(--c-brass-300), transparent); }
-    .offer-card::after { background: linear-gradient(225deg, rgb(255 255 255 / 0.06) 0 48%, transparent 49%); }
-    .offer-card.is-selected {
-      border-color: var(--c-brass-500);
-      box-shadow: 0 0 0 1px var(--c-brass-500), 0 14px 44px rgb(255 181 71 / 0.14);
-    }
-    .is-selected .offer-check .box {
-      border-color: var(--c-brass-500);
-      background: var(--c-brass-500);
-      box-shadow: 0 0 0 4px rgb(255 181 71 / 0.15);
-    }
-    .is-selected .offer-check svg path { stroke: #161006; }
-    .offer-check .box { background: #0f1524; border-color: rgb(255 255 255 / 0.25); }
-    .offer-includes li::before { background: var(--c-brass-500); box-shadow: 0 0 8px rgb(255 181 71 / 0.4); }
-    .offer-card.is-request.is-selected {
-      border-color: var(--c-brass-500);
-      box-shadow: 0 0 0 1px var(--c-brass-500), 0 14px 42px rgb(255 181 71 / 0.16);
-    }
-    .is-request.is-selected .offer-check .box { border-color: var(--c-brass-500); background: var(--c-brass-500); }
-    .offer-price .price-request { color: var(--c-brass-300); }
-    .offer-badge { color: var(--c-brass-300); background: #241c0b; border-color: rgb(255 181 71 / 0.3); }
-    .offer-hint strong { color: #5fd38d; }
+    /* Auf dunklen Panels: helle Blau-Akzente statt Messing */
+    .summary-panel .button-primary { color: #18387f; }
+    .summary-panel .button-primary:hover { color: #18387f; }
 
-    .stepper { background: #0f1524; }
-    .stepper button { background: #1b2440; color: #cdd8f5; }
-    .stepper button:hover { background: #233054; color: #fff; }
-    .stepper button:disabled { color: #4a5470; background: #131a2c; }
+    /* ------- Hero-Waveform (CSS-Video-Ersatz) ------- */
+    .hero-wave {
+      position: absolute;
+      right: clamp(1rem, 6vw, 6rem);
+      bottom: 14%;
+      z-index: 0;
+      display: flex;
+      align-items: center;
+      gap: clamp(6px, 0.8vw, 12px);
+      height: clamp(120px, 22vh, 210px);
+      opacity: 0.5;
+      pointer-events: none;
+    }
 
-    /* ------- Presets ------- */
-    .preset-card { background: linear-gradient(180deg, #1a2338, #151c2e 55%); border-color: rgb(255 255 255 / 0.12); }
-    .preset-card::before { background: linear-gradient(90deg, #c98418, #ffb547, #4f8df7); }
-    .preset-card:hover { border-color: var(--c-brass-500); }
-    .preset-badge { background: #241c0b; border-color: rgb(255 181 71 / 0.3); color: var(--c-brass-300); }
-    .preset-card.is-featured .preset-badge { background: var(--c-brass-500); color: #161006; }
-    .preset-price span { color: var(--text-muted); }
+    .hero-wave span {
+      width: clamp(6px, 0.7vw, 10px);
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #a9c0f2, #4b6fbe 55%, #18387f);
+      box-shadow: 0 0 18px rgb(75 111 190 / 0.25);
+      transform: scaleY(calc(var(--h, 0.5) * 0.55));
+      animation: im-eq 2.4s var(--d, 0s) ease-in-out infinite alternate;
+    }
 
-    /* ------- Summary ------- */
-    .summary-panel {
-      background: radial-gradient(circle at 90% 0%, rgb(255 181 71 / 0.15), transparent 34%),
-        linear-gradient(125deg, #0d1322 0%, #131b30 42%, #1a2440 100%);
+    @keyframes im-eq {
+      from { transform: scaleY(calc(var(--h, 0.5) * 0.45)); opacity: 0.65; }
+      to { transform: scaleY(var(--h, 0.5)); opacity: 1; }
     }
-    .summary-panel::before { background: linear-gradient(90deg, var(--c-brass-300), #4f8df7, transparent); }
-    .summary-panel .meta { color: var(--c-brass-300); }
-    .summary-panel .button-primary { background: var(--c-brass-500); color: #161006; }
-    .summary-panel .button-primary:hover { background: var(--c-brass-300); color: #161006; }
-    .summary-reassure li::before { color: var(--c-brass-300); }
-    .summary-list .item-amount.is-request { color: var(--c-brass-300); }
 
-    /* ------- Bento ------- */
-    .bento-tile { background: linear-gradient(180deg, #151c2e, #12182a 70%); }
-    .bento-tile.is-dark {
-      background:
-        radial-gradient(circle at 85% 8%, rgb(255 181 71 / 0.18), transparent 42%),
-        radial-gradient(circle at 12% 95%, rgb(79 141 247 / 0.12), transparent 34%),
-        linear-gradient(125deg, #0a0e19 0%, #101830 42%, #16223e 100%);
-      box-shadow: 0 0 0 1px rgb(255 181 71 / 0.14), 0 24px 60px rgb(0 0 0 / 0.4);
-    }
-    .bento-tile.is-dark::before { background: linear-gradient(90deg, transparent, var(--c-brass-500), #4f8df7, transparent); }
-    .bento-tile.is-dark .meta { color: var(--c-brass-300); }
-    .bento-tile.is-brass { background: linear-gradient(90deg, rgb(255 181 71 / 0.08), transparent 60%), #191408; border-color: rgb(255 181 71 / 0.25); }
-    .bento-tile.is-brass .bento-num { color: var(--c-brass-300); }
-    .bento-names li { color: #d7dded; opacity: 0.8; }
+    .hero.has-video .hero-wave { display: none; }
 
-    /* ------- Programme ------- */
-    .program-card { background: #151c2e; box-shadow: 0 -10px 30px rgb(0 0 0 / 0.25), 0 24px 60px rgb(0 0 0 / 0.45); }
-    .program-card::before { background: linear-gradient(90deg, var(--c-brass-500), var(--c-brass-300), transparent 70%); }
-    .program-card.is-alt { background: linear-gradient(180deg, #1a2338, #151c2e 60%); }
-    .program-card.is-dark {
-      background: radial-gradient(circle at 88% 10%, rgb(255 181 71 / 0.16), transparent 40%),
-        linear-gradient(125deg, #0a0e19 0%, #101830 42%, #17233f 100%);
+    @media (max-width: 860px) {
+      .hero-wave { right: 0.5rem; bottom: 8%; opacity: 0.3; height: 90px; }
     }
-    .program-card.is-dark .meta { color: var(--c-brass-300); }
-    .program-card.is-dark .offer-includes li::before { background: var(--c-brass-300); }
-    .program-hero .program-hero-copy .meta { color: var(--c-brass-300); }
 
-    /* ------- Note / FAQ / Formular ------- */
-    .note {
-      color: var(--text-secondary);
-      background: linear-gradient(90deg, rgb(255 181 71 / 0.06), transparent), #131a2e;
-      border-color: rgb(255 181 71 / 0.2);
-      border-left-color: var(--c-brass-500);
+    @media (prefers-reduced-motion: reduce) {
+      .hero-wave span { animation: none; }
     }
-    .faq-item { background: #151c2e; }
-    .faq-item summary::after { color: var(--c-brass-500); border-color: var(--border-medium); }
-    .faq-item[open] summary::after { background: #241c0b; }
-    .field input, .field textarea {
-      background: #0f1524;
-      border-color: rgb(255 255 255 / 0.16);
-      color: var(--text-primary);
-    }
-    .field input::placeholder, .field textarea::placeholder { color: #67718a; }
-    .field input:focus, .field textarea:focus {
-      border-color: var(--c-brass-500);
-      box-shadow: 0 0 0 3px rgb(255 181 71 / 0.18);
-    }
-    .form-recap { background: #131a2c; }
-    .form-reassure li::before { color: #5fd38d; }
-    .form-success {
-      background: linear-gradient(90deg, rgb(95 211 141 / 0.07), transparent), #10291c;
-      border-color: rgb(95 211 141 / 0.3);
-      border-left-color: #5fd38d;
-    }
-    .form-success h3 { color: #5fd38d; }
-    .form-status.is-error { color: #ff9d9d; background: #2d1218; border-color: rgb(255 120 120 / 0.3); }
-
-    /* ------- Footer ------- */
-    .site-footer {
-      background:
-        radial-gradient(circle at 84% 12%, rgb(255 181 71 / 0.14), transparent 28%),
-        radial-gradient(circle at 18% 100%, rgb(79 141 247 / 0.10), transparent 24%),
-        #0a0e19;
-    }
-    .site-footer .meta { color: var(--c-brass-300); }
   </style>
 </head>
 <body id="top" data-catalog-order="podcast,reichweite,content,anfrage">
@@ -2940,12 +2738,12 @@
       <a class="logo-link" href="#top" aria-label="VersicherungsTech Magazin – zum Anfang">
         <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-hidden="true">
           <g>
-            <rect x="6" y="38" width="9" height="24" rx="4.5" fill="#ffb547"/>
-            <rect x="21" y="26" width="9" height="48" rx="4.5" fill="#ffb547"/>
-            <rect x="36" y="12" width="9" height="76" rx="4.5" fill="#ffb547"/>
-            <rect x="51" y="24" width="9" height="52" rx="4.5" fill="#4f8df7"/>
-            <rect x="66" y="34" width="9" height="32" rx="4.5" fill="#4f8df7"/>
-            <rect x="81" y="42" width="9" height="16" rx="4.5" fill="#4f8df7"/>
+            <rect x="6" y="38" width="9" height="24" rx="4.5" fill="#18387f"/>
+            <rect x="21" y="26" width="9" height="48" rx="4.5" fill="#18387f"/>
+            <rect x="36" y="12" width="9" height="76" rx="4.5" fill="#18387f"/>
+            <rect x="51" y="24" width="9" height="52" rx="4.5" fill="#4b6fbe"/>
+            <rect x="66" y="34" width="9" height="32" rx="4.5" fill="#4b6fbe"/>
+            <rect x="81" y="42" width="9" height="16" rx="4.5" fill="#4b6fbe"/>
           </g>
         </svg>
         <span class="wordmark">Insurance<em>Monday</em></span>
@@ -2970,6 +2768,26 @@
       <video id="hero-video" muted loop playsinline preload="none"></video>
     </div>
     <div class="hero-aurora" aria-hidden="true"></div>
+    <div class="hero-wave" aria-hidden="true">
+      <span style="--h: 0.3; --d: 0.00s;"></span>
+      <span style="--h: 0.52; --d: 0.14s;"></span>
+      <span style="--h: 0.44; --d: 0.28s;"></span>
+      <span style="--h: 0.7; --d: 0.42s;"></span>
+      <span style="--h: 0.58; --d: 0.56s;"></span>
+      <span style="--h: 0.92; --d: 0.70s;"></span>
+      <span style="--h: 0.66; --d: 0.84s;"></span>
+      <span style="--h: 1; --d: 0.98s;"></span>
+      <span style="--h: 0.78; --d: 1.12s;"></span>
+      <span style="--h: 0.6; --d: 1.26s;"></span>
+      <span style="--h: 0.88; --d: 1.40s;"></span>
+      <span style="--h: 0.5; --d: 1.54s;"></span>
+      <span style="--h: 0.72; --d: 1.68s;"></span>
+      <span style="--h: 0.4; --d: 1.82s;"></span>
+      <span style="--h: 0.62; --d: 1.96s;"></span>
+      <span style="--h: 0.34; --d: 2.10s;"></span>
+      <span style="--h: 0.54; --d: 2.24s;"></span>
+      <span style="--h: 0.28; --d: 2.38s;"></span>
+    </div>
     <div class="hero-atmosphere" aria-hidden="true">
       <span class="hero-orbit hero-orbit-a"></span>
       <span class="hero-orbit hero-orbit-b"></span>
@@ -3010,7 +2828,7 @@
             <li>Kein Pitch, kein Druck</li>
           </ul>
 
-          <p class="hero-claim">Der Podcast der Versicherungsbranche.</p>
+          <p class="hero-claim">Der #1 Podcast der Versicherungsbranche.</p>
         </div>
 
         <aside class="hero-panel" aria-labelledby="goal-title">
@@ -3598,7 +3416,7 @@
             <h2 id="warum-title">Fachrelevanz statt Streuverlust</h2>
           </div>
           <p class="lead">
-            Insurance Monday ist der reichweitenstärkste Podcast der Versicherungsbranche – im Partnernetzwerk mit dem VersicherungsTech Magazin. Zur Hörerschaft zählen Entscheiderinnen und Entscheider führender Versicherer.
+            Insurance Monday ist der #1 Podcast der Versicherungsbranche – im Partnernetzwerk mit dem VersicherungsTech Magazin. Zur Hörerschaft zählen Entscheiderinnen und Entscheider führender Versicherer.
           </p>
         </header>
 
@@ -3908,7 +3726,7 @@
             <div class="request-visual reveal">
               <img
                 src="assets/hero-master.webp"
-                onerror="this.onerror=null;this.src='https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_131539_62297137-da02-4f65-b804-21b8027001e8_min.webp';"
+                onerror="this.onerror=null;this.onerror=null;"
                 alt=""
                 loading="lazy"
                 decoding="async"
@@ -4026,18 +3844,18 @@
           <div class="footer-brand">
             <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-hidden="true">
           <g>
-            <rect x="6" y="38" width="9" height="24" rx="4.5" fill="#ffb547"/>
-            <rect x="21" y="26" width="9" height="48" rx="4.5" fill="#ffb547"/>
-            <rect x="36" y="12" width="9" height="76" rx="4.5" fill="#ffb547"/>
-            <rect x="51" y="24" width="9" height="52" rx="4.5" fill="#4f8df7"/>
-            <rect x="66" y="34" width="9" height="32" rx="4.5" fill="#4f8df7"/>
-            <rect x="81" y="42" width="9" height="16" rx="4.5" fill="#4f8df7"/>
+            <rect x="6" y="38" width="9" height="24" rx="4.5" fill="#ffffff"/>
+            <rect x="21" y="26" width="9" height="48" rx="4.5" fill="#ffffff"/>
+            <rect x="36" y="12" width="9" height="76" rx="4.5" fill="#ffffff"/>
+            <rect x="51" y="24" width="9" height="52" rx="4.5" fill="#a9c0f2"/>
+            <rect x="66" y="34" width="9" height="32" rx="4.5" fill="#a9c0f2"/>
+            <rect x="81" y="42" width="9" height="16" rx="4.5" fill="#a9c0f2"/>
           </g>
         </svg>
             <span class="wordmark wordmark-footer">Insurance<em>Monday</em></span>
           </div>
           <p style="margin-top: 1.25rem; max-width: 42ch;">
-            Der Podcast der Versicherungsbranche – in Partnerschaft mit dem VersicherungsTech Magazin.
+            Der #1 Podcast der Versicherungsbranche – in Partnerschaft mit dem VersicherungsTech Magazin.
           </p>
         </div>
 
@@ -4884,10 +4702,10 @@
       { src: "assets/hero-loop.mp4", type: "video/mp4" }
     ];
     const HERO_SOURCES_CDN = [
-      { src: "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_132502_796a4c52-59f4-4497-a5e5-13729bc7544b.mp4", type: "video/mp4" }
+      /* folgt: KI-Loop in IM-Blau, sobald generiert */
     ];
     const HERO_POSTER_LOCAL = "assets/hero-master.webp";
-    const HERO_POSTER_CDN = "https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260803_131539_62297137-da02-4f65-b804-21b8027001e8_min.webp";
+    const HERO_POSTER_CDN = "";
 
     (function initHeroVideo() {
       const video = document.getElementById("hero-video");
