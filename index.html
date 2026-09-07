@@ -3083,9 +3083,49 @@
     }
     .footer-partner { display: inline-flex; align-items: center; gap: 0.45rem; }
     .footer-partner-logo { width: 18px; height: 18px; border-radius: 5px; }
+
+    /* ------- Konfigurator 2.0: Magazin-Leistungen, Detailblöcke, Stepper ------- */
+    .leistungen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.5rem); }
+    .leistungen-grid .preset-card .button { margin-top: auto; }
+    .leistungen-grid .preset-price span { display: block; }
+    .detail-link { font-size: 0.9rem; color: #2a4fa4; }
+    .preset-card.is-featured .detail-link { color: #cfe0ff; }
+    .details-kopf { margin: clamp(2.5rem, 5vw, 4rem) 0 0.5rem; }
+    .details-kopf h3 { margin-bottom: 0.35rem; color: #ffffff; }
+    .details-kopf p { color: rgb(255 255 255 / 0.72); font-size: 0.95rem; margin: 0; }
+    .leistung-detail { border-top: 1px solid rgb(255 255 255 / 0.22); }
+    .leistung-detail:last-of-type { border-bottom: 1px solid rgb(255 255 255 / 0.22); }
+    .leistung-detail summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 0.25rem; cursor: pointer; list-style: none; color: #ffffff; font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; }
+    .leistung-detail summary::-webkit-details-marker { display: none; }
+    .leistung-detail summary .mono { color: #cfe0ff; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; margin-right: 1rem; }
+    .leistung-detail summary .pfeil { flex: none; width: 24px; height: 24px; color: #cfe0ff; transition: transform 200ms ease; }
+    .leistung-detail[open] summary .pfeil { transform: rotate(180deg); }
+    .leistung-details { padding: 0.5rem 0.25rem 2rem; }
+    .detail-priceline { margin: 0 0 1.5rem; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #cfe0ff; }
+    .detail-grid { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: clamp(1.5rem, 3vw, 3rem); align-items: start; }
+    .detail-blocks { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 2rem; }
+    .detail-block dt { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; color: #ffffff; margin-bottom: 0.3rem; }
+    .detail-block dd { margin: 0; font-size: 0.92rem; color: rgb(255 255 255 / 0.78); }
+    .detail-benefits { display: grid; gap: 1rem; padding: 1.25rem; background: #ffffff; border-radius: var(--radius-m); --text-primary: #122a63; }
+    .benefit-for { margin: 0 0 0.25rem; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #2a4fa4; }
+    .benefit p:last-child { margin: 0; font-size: 0.92rem; color: #3d4a6b; }
+    .offer-meta { display: block; margin-top: 0.2rem; font-family: var(--font-mono); font-size: 0.68rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #58658a; }
+    .offer-card .offer-format { color: #58658a; }
+    .bento-tile:not(.is-dark) .meta { color: #58658a; }
+    .stepper-group { display: grid; gap: 0.5rem; }
+    .stepper-group .stepper output { min-width: 9.5rem; }
+    .hero-formate { list-style: none; margin: 0.75rem 0 1rem; padding: 0; display: grid; gap: 0.5rem; }
+    .hero-formate li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 0.75rem; padding: 0.65rem 0.8rem; background: rgb(255 255 255 / 0.1); border: 1px solid rgb(255 255 255 / 0.22); border-radius: var(--radius-s); }
+    .hero-formate strong { display: block; font-size: 0.95rem; color: #ffffff; }
+    .hero-formate small { display: block; font-size: 0.78rem; color: rgb(255 255 255 / 0.7); }
+    .hero-format-preis { font-family: var(--font-mono); font-size: 0.9rem; font-weight: 600; color: #ffffff; white-space: nowrap; }
+    .hero-format-add { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgb(255 255 255 / 0.5); background: #ffffff; color: #18387f; font-size: 1.3rem; line-height: 1; cursor: pointer; }
+    .hero-format-add:hover { background: #cfe0ff; }
+    @media (max-width: 1100px) { .leistungen-grid { grid-template-columns: 1fr; } .detail-blocks { grid-template-columns: 1fr; } }
+    @media (max-width: 860px) { .detail-grid { grid-template-columns: 1fr; } .leistung-detail summary { font-size: 1.05rem; } }
   </style>
 </head>
-<body id="top" data-catalog-order="podcast,reichweite,content,anfrage">
+<body id="top" data-catalog-order="podcast,vtm">
   <a class="skip-link" href="#konfigurator">Zum Konfigurator springen</a>
 
   <div class="brand-rail" aria-hidden="true"></div>
@@ -3099,11 +3139,10 @@
       </a>
 
       <ul class="nav-links">
-        <li><a href="#konfigurator">Konfigurator</a></li>
         <li><a href="#podcast">Podcast</a></li>
-        <li><a href="#magazin">Magazin</a></li>
-        <li><a href="#content">Content</a></li>
-        <li><a href="#programme">Jahresprogramme</a></li>
+        <li><a href="#magazin-leistungen">Magazin</a></li>
+        <li><a href="#konfigurator">Konfigurator</a></li>
+        <li><a href="#kooperation">Kooperation</a></li>
         <li><a class="nav-cta" href="#anfrage">Anfrage senden</a></li>
       </ul>
     </div>
@@ -3158,7 +3197,7 @@
           </h1>
 
           <p class="lead">
-            Rund 35.000 Downloads pro Monat, gehört von den Entscheidern der Branche. Stellen Sie Ihr Paket aus Podcast, Magazin und LinkedIn in zwei Minuten zusammen.
+            Rund 35.000 Downloads pro Monat, gehört von den Entscheidern der Branche. Stellen Sie Ihr Paket aus Podcast-Formaten und den Magazin-Leistungen des VersicherungsTech Magazins in zwei Minuten zusammen.
           </p>
 
           <div class="signal-line" aria-hidden="true"></div>
@@ -3167,51 +3206,36 @@
             <a class="button button-primary" href="#konfigurator">
               Paket zusammenstellen
             </a>
-            <a class="button button-secondary" href="#programme">
-              Jahresprogramme ansehen
+            <a class="button button-secondary" href="#magazin-leistungen">
+              Magazin-Leistungen ansehen
             </a>
           </div>
 
           <p class="hero-claim">Der #1 Podcast der Versicherungsbranche.</p>
         </div>
 
-        <aside class="hero-panel" aria-labelledby="goal-title">
-          <p class="meta">Schnellstart</p>
-          <h2 id="goal-title">Was möchten Sie erreichen?</h2>
-
-          <form class="hero-prompt-form" id="goal-form">
-            <label class="sr-only" for="goal-input">
-              Ihr Ziel in der Versicherungsbranche
-            </label>
-            <div class="hero-prompt">
-              <input
-                id="goal-input"
-                type="text"
-                placeholder="Ihr Ziel in der Versicherungsbranche …"
-                autocomplete="off"
-                maxlength="200"
-              >
-              <button type="submit" class="prompt-send" aria-label="Ziel absenden">→</button>
-            </div>
-          </form>
-
-          <div class="goal-chips" role="group" aria-label="Ziel wählen">
-            <button type="button" class="goal-chip" data-goal="starter">
-              Sichtbarkeit aufbauen
-            </button>
-            <button type="button" class="goal-chip" data-goal="authority">
-              Thought Leader werden
-            </button>
-            <button type="button" class="goal-chip" data-goal="market">
-              Maximale Präsenz
-            </button>
-            <button type="button" class="goal-chip" data-goal="custom">
-              Individuell kombinieren
-            </button>
-          </div>
-
+        <aside class="hero-panel" aria-labelledby="formate-title">
+          <p class="meta">Podcast-Formate</p>
+          <h2 id="formate-title">Direkt konfigurierbar</h2>
+          <ul class="hero-formate">
+            <li>
+              <span><strong>Quartalssponsoring</strong><small>3 Episoden, 30 Spot-Ausspielungen</small></span>
+              <span class="hero-format-preis">30.000&nbsp;€</span>
+              <button type="button" class="hero-format-add" data-add="quartalssponsoring" aria-label="Quartalssponsoring in den Konfigurator">+</button>
+            </li>
+            <li>
+              <span><strong>Podcast-Episode</strong><small>Eine ganze Folge zu Ihrem Thema</small></span>
+              <span class="hero-format-preis">3.500&nbsp;€</span>
+              <button type="button" class="hero-format-add" data-add="podcast-episode" aria-label="Podcast-Episode in den Konfigurator">+</button>
+            </li>
+            <li>
+              <span><strong>Pre-Roll-Spot</strong><small>Paket mit 3 Episoden</small></span>
+              <span class="hero-format-preis">2.500&nbsp;€</span>
+              <button type="button" class="hero-format-add" data-add="podcast-ads" aria-label="Pre-Roll-Spot in den Konfigurator">+</button>
+            </li>
+          </ul>
           <p class="goal-hint">
-            Ein Klick wählt ein passendes Startpaket, jederzeit frei anpassbar. Antwort in 24&nbsp;h.
+            Alle Preise netto. Magazin-Leistungen des VersicherungsTech Magazins ergänzen Sie im Konfigurator.
           </p>
         </aside>
       </div>
@@ -3286,67 +3310,19 @@
             <h2 id="konfigurator-title">Modular zusammenstellen</h2>
           </div>
           <p class="lead">
-            Wählen Sie einzelne Leistungen aus und legen Sie Laufzeit oder
-            Stückzahl fest. Alle Preise netto zuzüglich Umsatzsteuer.
+            Wählen Sie Podcast-Formate und Magazin-Leistungen aus und legen
+            Sie Laufzeit oder Menge fest. Alle Preise netto zuzüglich Umsatzsteuer.
           </p>
         </header>
 
         <div class="config-layout">
           <div class="config-groups">
 
-            <!-- Beliebte Pakete -->
-            <div class="preset-block" id="pakete">
-              <div class="preset-head">
-                <h3>Beliebte Kombinationen</h3>
-                <p class="meta">1 Klick · danach frei anpassbar</p>
-              </div>
-              <div class="preset-grid" id="preset-grid">
-                <article class="preset-card" data-preset="starter">
-                  <span class="preset-badge">Schneller Einstieg</span>
-                  <h4>Sichtbarkeits-Start</h4>
-                  <p class="offer-desc">Der kompakte Einstieg: gesehen werden, wo die Branche liest.</p>
-                  <ul class="offer-includes">
-                    <li>Fachartikel · 1 Artikel</li>
-                    <li>Newsletter-Sponsoring · 3 Monat(e)</li>
-                    <li>Sponsored LinkedIn Post · 5 Post(s)</li>
-                  </ul>
-                  <p class="preset-price">9.975 €<span>gesamt netto</span></p>
-                  <button type="button" class="button button-secondary">Paket übernehmen</button>
-                </article>
-                <article class="preset-card is-featured" data-preset="authority">
-                  <span class="preset-badge">Meistgewählt</span>
-                  <h4>Thought-Leader-Paket</h4>
-                  <p class="offer-desc" style="color: rgb(255 255 255 / 0.78);">Ihr Kopf und Ihr Thema werden in der Branche verankert.</p>
-                  <ul class="offer-includes">
-                    <li>Einzelne Podcast-Episode · 1 Episode(n)</li>
-                    <li>Executive Interview · 1 Interview(s)</li>
-                    <li>Fachartikel · 2 Artikel</li>
-                    <li>LinkedIn as a Service · 6 Monat(e)</li>
-                  </ul>
-                  <p class="preset-price">21.500 €<span>gesamt netto</span></p>
-                  <button type="button" class="button button-primary">Paket übernehmen</button>
-                </article>
-                <article class="preset-card" data-preset="market">
-                  <span class="preset-badge">Maximale Präsenz</span>
-                  <h4>Marktführer-Paket</h4>
-                  <p class="offer-desc">Volle Sichtbarkeit über alle Kanäle – ein Quartal lang.</p>
-                  <ul class="offer-includes">
-                    <li>Quartalssponsoring Insurance Monday · 1 Quartal(e)</li>
-                    <li>Newsletter-Sponsoring · 3 Monat(e)</li>
-                    <li>Werbebanner Website + VTM App · 3 Monat(e)</li>
-                    <li>Case Study inkl. Lead-Liste · 1 Case Studies</li>
-                  </ul>
-                  <p class="preset-price">44.700 €<span>gesamt netto</span></p>
-                  <button type="button" class="button button-secondary">Paket übernehmen</button>
-                </article>
-              </div>
-            </div>
-
             <!-- Podcast & Audio -->
             <div class="config-group" id="podcast">
               <div class="config-group-head">
-                <h3>Podcast &amp; Audio</h3>
-                <p class="meta">Insurance Monday · rund 35.000 Downloads pro Monat</p>
+                <h3>Podcast · Insurance Monday</h3>
+                <p class="meta">Rund 35.000 Downloads pro Monat</p>
               </div>
               <div class="config-grid" data-group="podcast">
                 <article class="offer-card" data-id="quartalssponsoring">
@@ -3354,23 +3330,25 @@
                     <div>
                       <div class="offer-format-row">
                         <p class="offer-format">Sponsoring · pro Quartal</p>
+                        <span class="offer-badge">Empfehlung</span>
                       </div>
                       <h4>Quartalssponsoring Insurance Monday</h4>
                     </div>
                     <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Quartalssponsoring Insurance Monday auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
                     </button>
                   </div>
-                  <p class="offer-desc">Das Flaggschiff: Ihr Unternehmen ein Quartal lang als offizieller Sponsor des reichweitenstärksten Podcasts der Branche.</p>
+                  <p class="offer-desc">Ihr Unternehmen ein Quartal lang als offizieller Sponsor des Podcasts mit rund 35.000 Downloads pro Monat.</p>
                   <ul class="offer-includes">
                     <li>3 komplette Podcast-Episoden zu Ihrem Thema</li>
-                    <li>Bewerbung auf LinkedIn & allen gängigen Podcast-Plattformen</li>
-                    <li>Produktion Ihres Audio-Werbespots + Ausspielung in 30 weiteren Episoden (mitten in der Folge)</li>
-                    <li>Offizielle Nennung als Sponsor auf allen Materialien</li>
+                    <li>Bewerbung auf LinkedIn und allen gängigen Podcast-Plattformen</li>
+                    <li>Produktion Ihres Audio-Spots und Ausspielung in 30 weiteren Episoden</li>
+                    <li>Nennung als Sponsor auf allen Materialien</li>
                   </ul>
                   <div class="offer-bottom">
                     <div class="offer-price">
                       <strong>30.000 €</strong><span>pro Quartal</span>
+                      <small class="offer-meta">3 Episoden plus 30 Spot-Ausspielungen</small>
                     </div>
                     <div class="stepper" aria-label="Menge wählen">
                       <button type="button" data-step="-1" aria-label="Weniger">−</button>
@@ -3384,18 +3362,23 @@
                     <div>
                       <div class="offer-format-row">
                         <p class="offer-format">Einzelformat</p>
-                        <span class="offer-badge">Bestseller</span>
                       </div>
                       <h4>Einzelne Podcast-Episode</h4>
                     </div>
                     <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Einzelne Podcast-Episode auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
                     </button>
                   </div>
-                  <p class="offer-desc">Ihr Experte im Gespräch bei Insurance Monday – eine ganze Folge zu Ihrem Thema, erzählt an echten Fällen aus der Praxis.</p>
+                  <p class="offer-desc">Ihre Expertin oder Ihr Experte im Gespräch bei Insurance Monday: eine ganze Folge zu Ihrem Thema, erzählt an Fällen aus der Praxis.</p>
+                  <ul class="offer-includes">
+                    <li>Redaktionelle Vorbereitung und Aufzeichnung</li>
+                    <li>Veröffentlichung auf allen gängigen Podcast-Plattformen</li>
+                    <li>Bewerbung über die Insurance-Monday-Kanäle</li>
+                  </ul>
                   <div class="offer-bottom">
                     <div class="offer-price">
                       <strong>3.500 €</strong><span>pro Episode</span>
+                      <small class="offer-meta">Aufzeichnung remote oder im Studio</small>
                     </div>
                     <div class="stepper" aria-label="Menge wählen">
                       <button type="button" data-step="-1" aria-label="Weniger">−</button>
@@ -3413,13 +3396,19 @@
                       <h4>Podcast-Werbespot (Pre-Roll)</h4>
                     </div>
                     <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Podcast-Werbespot (Pre-Roll) auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
                     </button>
                   </div>
-                  <p class="offer-desc">Ihr Werbespot am Anfang von drei Episoden – dort, wo die Aufmerksamkeit am höchsten ist.</p>
+                  <p class="offer-desc">Ihr Spot am Anfang von drei Episoden, dort, wo die Aufmerksamkeit am höchsten ist.</p>
+                  <ul class="offer-includes">
+                    <li>Produktion des Spots durch das Insurance-Monday-Team</li>
+                    <li>Ausspielung als Pre-Roll in 3 Episoden</li>
+                    <li>Reporting der Downloads je Episode</li>
+                  </ul>
                   <div class="offer-bottom">
                     <div class="offer-price">
-                      <strong>2.500 €</strong><span>pro Paket (3 Episoden)</span>
+                      <strong>2.500 €</strong><span>pro Paket</span>
+                      <small class="offer-meta">ein Paket umfasst 3 Episoden</small>
                     </div>
                     <div class="stepper" aria-label="Menge wählen">
                       <button type="button" data-step="-1" aria-label="Weniger">−</button>
@@ -3434,80 +3423,107 @@
             <!-- Magazin: Reichweite & Sichtbarkeit -->
             <div class="config-group" id="magazin">
               <div class="config-group-head">
-                <h3>Magazin · Reichweite &amp; Sichtbarkeit</h3>
-                <p class="meta">Website, App und Newsletter des Partnermagazins</p>
+                <h3>Magazin-Leistungen · VersicherungsTech Magazin</h3>
+                <p class="meta">In Kooperation mit dem VTM · Leistungen &amp; Preise 2026</p>
               </div>
-              <div class="config-grid" data-group="reichweite">
-                <article class="offer-card" data-id="banner-web">
+              <div class="config-grid" data-group="vtm">
+                <article class="offer-card" data-id="themenkampagne">
                   <div class="offer-top">
                     <div>
                       <div class="offer-format-row">
-                        <p class="offer-format">Werbebanner</p>
-                        <span class="offer-badge">Bestseller</span>
+                        <p class="offer-format">Fokussierte Kampagne</p>
                       </div>
-                      <h4>Website-Werbebanner</h4>
+                      <h4>Themenkampagne</h4>
                     </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Website-Werbebanner auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Themenkampagne auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
                     </button>
                   </div>
-                  <p class="offer-desc">Ihr Banner auf allen Seiten von versicherungstech-magazin.de – dauerhaft präsent im redaktionellen Umfeld.</p>
+                  <p class="offer-desc">Ein klar abgegrenztes Produkt, Projekt oder Fachthema wird über sechs bis acht Wochen aus mehreren Blickwinkeln verständlich erklärt und gezielt verbreitet.</p>
+                  <ul class="offer-includes">
+                    <li>1 ausführlicher Praxis- oder Erklärbeitrag</li>
+                    <li>1 Experteninterview</li>
+                    <li>2 PDF-Zusammenfassungen</li>
+                    <li>4 LinkedIn-Beiträge und 2 Newsletterplatzierungen</li>
+                  </ul>
                   <div class="offer-bottom">
                     <div class="offer-price">
-                      <strong>1.200 €</strong><span>pro Monat</span>
+                      <strong>9.000 €</strong><span>einmalig</span>
+                      <small class="offer-meta">Umsetzung über 6 bis 8 Wochen</small>
                     </div>
                     <div class="stepper" aria-label="Menge wählen">
                       <button type="button" data-step="-1" aria-label="Weniger">−</button>
-                      <output>1 Monat(e)</output>
+                      <output>1 Kampagne(n)</output>
                       <button type="button" data-step="1" aria-label="Mehr">+</button>
                     </div>
                   </div>
                 </article>
-                <article class="offer-card" data-id="banner-app">
+                <article class="offer-card" data-id="fuehrungskraefte">
                   <div class="offer-top">
                     <div>
                       <div class="offer-format-row">
-                        <p class="offer-format">Werbebanner + App</p>
+                        <p class="offer-format">Persönliche Kommunikation</p>
                       </div>
-                      <h4>Werbebanner Website + VTM App</h4>
+                      <h4>Führungskräfte-Kommunikation</h4>
                     </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Werbebanner Website + VTM App auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Führungskräfte-Kommunikation auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
                     </button>
                   </div>
-                  <p class="offer-desc">Maximale Präsenz: Ihr Banner auf allen Webseiten und zusätzlich in der VTM App – direkt auf dem Startbildschirm der Entscheider.</p>
+                  <p class="offer-desc">Ein kontinuierlicher LinkedIn-Auftritt für eine Führungskraft: Aus einem monatlichen Redaktionsgespräch entstehen vier persönliche Beiträge, die die eigene Perspektive sichtbar machen.</p>
+                  <ul class="offer-includes">
+                    <li>4 persönliche LinkedIn-Beiträge pro Monat</li>
+                    <li>Monatliches Redaktionsgespräch</li>
+                    <li>Bis zu 2 Grafiken pro Monat</li>
+                    <li>Positionierung zum Auftakt, quartalsweise Auswertung</li>
+                  </ul>
                   <div class="offer-bottom">
                     <div class="offer-price">
-                      <strong>2.000 €</strong><span>pro Monat</span>
+                      <strong>1.500 €</strong><span>pro Monat</span>
+                      <small class="offer-meta">je Führungskraft</small>
                     </div>
-                    <div class="stepper" aria-label="Menge wählen">
-                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
-                      <output>1 Monat(e)</output>
-                      <button type="button" data-step="1" aria-label="Mehr">+</button>
+                    <div class="stepper-group">
+                      <div class="stepper" data-dim="persons" aria-label="Führungskräfte wählen">
+                        <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                        <output>1 Führungskraft</output>
+                        <button type="button" data-step="1" aria-label="Mehr">+</button>
+                      </div>
+                      <div class="stepper" data-dim="months" aria-label="Monate wählen">
+                        <button type="button" data-step="-1" aria-label="Weniger">−</button>
+                        <output>6 Monate</output>
+                        <button type="button" data-step="1" aria-label="Mehr">+</button>
+                      </div>
                     </div>
                   </div>
                 </article>
-                <article class="offer-card" data-id="newsletter">
+                <article class="offer-card" data-id="themenpartnerschaft">
                   <div class="offer-top">
                     <div>
                       <div class="offer-format-row">
-                        <p class="offer-format">Newsletter</p>
-                        <span class="offer-badge">Beliebt</span>
+                        <p class="offer-format">Jahrespartnerschaft</p>
+                        <span class="offer-badge">Empfehlung</span>
                       </div>
-                      <h4>Newsletter-Sponsoring</h4>
+                      <h4>Themenpartnerschaft</h4>
                     </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Newsletter-Sponsoring auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Themenpartnerschaft auswählen">
+                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
                     </button>
                   </div>
-                  <p class="offer-desc">Exklusive Präsenz im VTM Briefing – 6.000+ Empfänger, rund 50 % Öffnungsrate, direkt im Posteingang der Branche.</p>
+                  <p class="offer-desc">Zwölf Monate kontinuierliche Präsenz zu einem übergeordneten Jahresthema, das für die Versicherungsbranche relevant ist und zu Ihrer Expertise passt.</p>
+                  <ul class="offer-includes">
+                    <li>6 fundierte Inhalte (Fachbeiträge, Interviews, Praxisberichte)</li>
+                    <li>6 PDF-Zusammenfassungen</li>
+                    <li>12 LinkedIn-Beiträge und 6 Newsletterplatzierungen</li>
+                    <li>Auftaktworkshop und quartalsweise Auswertung</li>
+                  </ul>
                   <div class="offer-bottom">
                     <div class="offer-price">
-                      <strong>1.900 €</strong><span>pro Monat</span>
+                      <strong>36.000 €</strong><span>pro Jahr</span>
+                      <small class="offer-meta">entspricht 3.000 € pro Monat</small>
                     </div>
                     <div class="stepper" aria-label="Menge wählen">
                       <button type="button" data-step="-1" aria-label="Weniger">−</button>
-                      <output>1 Monat(e)</output>
+                      <output>1 Jahr(e)</output>
                       <button type="button" data-step="1" aria-label="Mehr">+</button>
                     </div>
                   </div>
@@ -3516,225 +3532,7 @@
             </div>
 
             <!-- Magazin: Content & Thought Leadership -->
-            <div class="config-group" id="content">
-              <div class="config-group-head">
-                <h3>Magazin · Content &amp; Thought Leadership</h3>
-                <p class="meta">Redaktionell produziert, werblich gekennzeichnet</p>
-              </div>
-              <div class="config-grid" data-group="content">
-                <article class="offer-card" data-id="fachartikel">
-                  <div class="offer-top">
-                    <div>
-                      <div class="offer-format-row">
-                        <p class="offer-format">Gesponserter Fachbeitrag</p>
-                      </div>
-                      <h4>Fachartikel</h4>
-                    </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Fachartikel auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                    </button>
-                  </div>
-                  <p class="offer-desc">Von unserer Redaktion geschriebener Fachbeitrag zu Ihrem Thema – auf der Website, in der App und angeteasert im Newsletter.</p>
-                  <div class="offer-bottom">
-                    <div class="offer-price">
-                      <strong>900 €</strong><span>pro Artikel</span>
-                    </div>
-                    <div class="stepper" aria-label="Menge wählen">
-                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
-                      <output>1 Artikel</output>
-                      <button type="button" data-step="1" aria-label="Mehr">+</button>
-                    </div>
-                  </div>
-                </article>
-                <article class="offer-card" data-id="interview">
-                  <div class="offer-top">
-                    <div>
-                      <div class="offer-format-row">
-                        <p class="offer-format">Interview</p>
-                      </div>
-                      <h4>Executive Interview</h4>
-                    </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Executive Interview auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                    </button>
-                  </div>
-                  <p class="offer-desc">Ihre Führungskraft im redaktionellen Interview – Positionierung über Person und Haltung statt Werbebotschaft.</p>
-                  <div class="offer-bottom">
-                    <div class="offer-price">
-                      <strong>1.200 €</strong><span>pro Interview</span>
-                    </div>
-                    <div class="stepper" aria-label="Menge wählen">
-                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
-                      <output>1 Interview(s)</output>
-                      <button type="button" data-step="1" aria-label="Mehr">+</button>
-                    </div>
-                  </div>
-                </article>
-                <article class="offer-card" data-id="casestudy">
-                  <div class="offer-top">
-                    <div>
-                      <div class="offer-format-row">
-                        <p class="offer-format">Praxisbericht + Kontakte</p>
-                      </div>
-                      <h4>Case Study inkl. Lead-Liste</h4>
-                    </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Case Study inkl. Lead-Liste auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                    </button>
-                  </div>
-                  <p class="offer-desc">Ihr Kundenprojekt als überzeugende Erfolgsgeschichte – inklusive Kontaktliste aller Interessenten, die den Bericht angefordert haben.</p>
-                  <div class="offer-bottom">
-                    <div class="offer-price">
-                      <strong>3.000 €</strong><span>pro Case Study</span>
-                    </div>
-                    <div class="stepper" aria-label="Menge wählen">
-                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
-                      <output>1 Case Studies</output>
-                      <button type="button" data-step="1" aria-label="Mehr">+</button>
-                    </div>
-                  </div>
-                </article>
-                <article class="offer-card" data-id="linkedin-service">
-                  <div class="offer-top">
-                    <div>
-                      <div class="offer-format-row">
-                        <p class="offer-format">LinkedIn as a Service</p>
-                      </div>
-                      <h4>LinkedIn as a Service</h4>
-                    </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="LinkedIn as a Service auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                    </button>
-                  </div>
-                  <p class="offer-desc">Wir liefern 4 fertige LinkedIn-Beiträge pro Monat für die Profile Ihrer Vertriebs- und Führungskräfte – damit sie zu relevanten Versicherungsthemen als Experten sichtbar werden.</p>
-                  <div class="offer-bottom">
-                    <div class="offer-price">
-                      <strong>2.500 €</strong><span>pro Monat</span>
-                    </div>
-                    <div class="stepper" aria-label="Menge wählen">
-                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
-                      <output>1 Monat(e)</output>
-                      <button type="button" data-step="1" aria-label="Mehr">+</button>
-                    </div>
-                  </div>
-                </article>
-                <article class="offer-card" data-id="sponsored-post">
-                  <div class="offer-top">
-                    <div>
-                      <div class="offer-format-row">
-                        <p class="offer-format">VTM LinkedIn-Kanal</p>
-                      </div>
-                      <h4>Sponsored LinkedIn Post</h4>
-                    </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Sponsored LinkedIn Post auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                    </button>
-                  </div>
-                  <p class="offer-desc">Ihr Beitrag über den VTM-Kanal – dort, wo die Branche täglich mitliest. Mengenrabatt: ab 5 Posts −10 %, ab 10 Posts −20 %.</p>
-                  <div class="offer-bottom">
-                    <div class="offer-price">
-                      <strong>750 €</strong><span>pro Post</span>
-                    </div>
-                    <div class="stepper" aria-label="Menge wählen">
-                      <button type="button" data-step="-1" aria-label="Weniger">−</button>
-                      <output>1 Post(s)</output>
-                      <button type="button" data-step="1" aria-label="Mehr">+</button>
-                    </div>
-                  </div>
-                </article>
-              </div>
-            </div>
-
             <!-- Programm-Bausteine -->
-            <div class="config-group" id="bausteine">
-              <div class="config-group-head">
-                <h3>Programm-Bausteine</h3>
-                <p class="meta">Individuell kalkuliert, Preis auf Anfrage</p>
-              </div>
-              <div class="config-grid" data-group="anfrage">
-                <article class="offer-card is-request" data-id="marktcheck">
-                  <div class="offer-top">
-                    <div>
-                      <div class="offer-format-row">
-                        <p class="offer-format">Marktbefragung</p>
-                      </div>
-                      <h4>Marktcheck im Entscheider-Panel</h4>
-                    </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Marktcheck im Entscheider-Panel auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                    </button>
-                  </div>
-                  <p class="offer-desc">Wir befragen unser Netzwerk aus Führungskräften der Versicherungsbranche zu Ihrem Thema. Das Ergebnis: eine zitierfähige Zahl für Presse und Vertrieb.</p>
-                  <div class="offer-bottom">
-                    <div class="offer-price">
-                      <strong class="price-request">Auf Anfrage</strong><span>individuell kalkuliert</span>
-                    </div>
-                    <span class="tag tag-brass">Im Gespräch klären</span>
-                  </div>
-                </article>
-                <article class="offer-card is-request" data-id="webinar">
-                  <div class="offer-top">
-                    <div>
-                      <div class="offer-format-row">
-                        <p class="offer-format">Webinar + Kontakte</p>
-                      </div>
-                      <h4>Fach-Webinar mit Teilnehmerliste</h4>
-                    </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Fach-Webinar mit Teilnehmerliste auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                    </button>
-                  </div>
-                  <p class="offer-desc">45 Minuten unter VTM-Flagge: Wir moderieren, Ihr Experte zeigt die Lösung an einem konkreten Fall. Die komplette Anmeldeliste geht an Ihren Vertrieb – jede Anmeldung ist echtes Interesse.</p>
-                  <div class="offer-bottom">
-                    <div class="offer-price">
-                      <strong class="price-request">Auf Anfrage</strong><span>individuell kalkuliert</span>
-                    </div>
-                    <span class="tag tag-brass">Im Gespräch klären</span>
-                  </div>
-                </article>
-                <article class="offer-card is-request" data-id="commentaries">
-                  <div class="offer-top">
-                    <div>
-                      <div class="offer-format-row">
-                        <p class="offer-format">Dauerpräsenz</p>
-                      </div>
-                      <h4>Experten-Statements</h4>
-                    </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Experten-Statements auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                    </button>
-                  </div>
-                  <p class="offer-desc">Kurze Zitate und Einschätzungen Ihres Experten in der laufenden VTM-Berichterstattung – wirken redaktionell statt werblich und halten Ihr Gesicht in der Branche präsent.</p>
-                  <div class="offer-bottom">
-                    <div class="offer-price">
-                      <strong class="price-request">Auf Anfrage</strong><span>individuell kalkuliert</span>
-                    </div>
-                    <span class="tag tag-brass">Im Gespräch klären</span>
-                  </div>
-                </article>
-                <article class="offer-card is-request" data-id="exklusiv">
-                  <div class="offer-top">
-                    <div>
-                      <div class="offer-format-row">
-                        <p class="offer-format">Exklusivität</p>
-                      </div>
-                      <h4>Kategorie-Exklusivität</h4>
-                    </div>
-                    <button type="button" class="offer-check" role="checkbox" aria-checked="false" aria-label="Kategorie-Exklusivität auswählen">
-                      <span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                    </button>
-                  </div>
-                  <p class="offer-desc">Ihr Thema gehört Ihnen allein: In Ihrer Kategorie tritt kein weiterer Werbepartner im VTM auf – die volle Aufmerksamkeit liegt bei Ihnen.</p>
-                  <div class="offer-bottom">
-                    <div class="offer-price">
-                      <strong class="price-request">Auf Anfrage</strong><span>individuell kalkuliert</span>
-                    </div>
-                    <span class="tag tag-brass">Im Gespräch klären</span>
-                  </div>
-                </article>
-              </div>
-            </div>
-
           </div>
 
           <!-- Zusammenfassung -->
@@ -3756,11 +3554,9 @@
                   <span class="total-label">Gesamt netto</span>
                   <span class="total-value" id="total-value">0&nbsp;€</span>
                 </div>
-                <p class="summary-savings" id="summary-savings" hidden></p>
                 <p class="total-note">
                   zzgl. gesetzlicher USt. · unverbindliche Konfiguration
                 </p>
-                <p class="total-note" id="request-note" hidden></p>
               </div>
 
               <div class="summary-actions">
@@ -3866,120 +3662,228 @@
     </section>
 
     <!-- =====================================================
-         03 · JAHRESPROGRAMME
+         03 · MAGAZIN-LEISTUNGEN (VTM)
     ====================================================== -->
-    <section class="chapter" id="programme" aria-labelledby="programme-title">
+    <section class="chapter" id="magazin-leistungen" aria-labelledby="magazin-title">
       <div class="wrap">
         <header class="chapter-head reveal" data-index="03">
           <div>
-            <h2 id="programme-title">Lieber ein geführtes Programm?</h2>
+            <p class="kicker">In Kooperation mit dem VersicherungsTech Magazin</p>
+            <h2 id="magazin-title">Magazin-Leistungen für Ihre Expertise</h2>
           </div>
           <p class="lead">
-            Einzelleistungen schaffen Sichtbarkeit – eine Marktposition
-            entsteht über zwölf Monate. Unsere Jahresprogramme bündeln die
-            Bausteine zu einem geführten Plan mit Quartals-Reviews.
+            Drei Leistungen unseres Kooperationspartners, die Ihre Expertise für
+            Entscheider verständlich, relevant und sichtbar machen: redaktionelle
+            Qualität, Praxisbeispiele und gezielte Verbreitung über Magazin,
+            Newsletter und LinkedIn.
           </p>
         </header>
 
-        <div class="program-hero reveal">
-          <img
-            src="assets/network-band.webp"
-            onerror="this.onerror=null;this.src='https://d8j0ntlcm91z4.cloudfront.net/user_3GK5fibZJUNs4KnXvEQ87FA3v46/hf_20260721_192908_bc06911d-317d-4267-81fb-d7286276d76e_min.webp';"
-            alt=""
-            loading="lazy"
-            decoding="async"
-          >
-          <div class="program-hero-copy">
-            <p class="meta">Präsenz, die ankommt</p>
-            <p>Sichtbarkeit, Fachautorität und die richtigen Kontakte – vernetzt über zwölf Monate.</p>
-          </div>
-        </div>
-
-        <div class="stack-wrap">
-          <article class="program-card stack-card">
-            <div class="program-main">
-              <p class="meta">Für Start-ups</p>
-              <h4>Startup Presence</h4>
-              <p>
-                Als auffindbarer, verständlicher Anbieter wahrgenommen
-                werden – das kompakte Jahrespaket mit monatlicher
-                Sichtbarkeit, bewusst schlank für Start-up-Budgets.
-              </p>
-              <p class="program-price">
-                ab 12.000&nbsp;€
-                <span>pro Jahr · netto · monatlich zahlbar</span>
-              </p>
-            </div>
-            <div class="program-side">
-              <ul class="offer-includes">
-                <li>1× Podcast-Episode bei Insurance Monday</li>
-                <li>2× Fachartikel</li>
-                <li>1× Gründerinterview oder Startup-Porträt</li>
-                <li>12× LinkedIn-Post über den VTM-Kanal (1× pro Monat)</li>
-              </ul>
-            </div>
+        <div class="leistungen-grid">
+          <article class="preset-card reveal">
+            <span class="preset-badge">Fokussierte Kampagne</span>
+            <h4>Themenkampagne</h4>
+            <p class="offer-desc">Ein klar abgegrenztes Produkt, Projekt oder Fachthema, über sechs bis acht Wochen aus mehreren Blickwinkeln erklärt.</p>
+            <ul class="offer-includes">
+              <li>1 ausführlicher Praxis- oder Erklärbeitrag</li>
+              <li>1 Experteninterview</li>
+              <li>2 PDF-Zusammenfassungen</li>
+              <li>4 LinkedIn-Beiträge und 2 Newsletterplatzierungen</li>
+            </ul>
+            <p class="preset-price">9.000&nbsp;€<span>einmalig · Umsetzung über 6 bis 8 Wochen</span></p>
+            <button type="button" class="button button-secondary" data-add="themenkampagne">In den Konfigurator</button>
+            <a class="detail-link" href="#detail-themenkampagne" data-open="detail-themenkampagne">Leistungsumfang im Detail</a>
           </article>
-
-          <article class="program-card is-alt stack-card">
-            <div class="program-main">
-              <p class="meta">Kontinuierliche Präsenz</p>
-              <h4>Category Presence</h4>
-              <p>
-                Zwölf Monate durchgehend in Ihrer Technologiekategorie
-                präsent – Ihre Marke begleitet als Sponsor alle Inhalte
-                Ihrer Kategorie, von Banner bis Newsletter.
-              </p>
-              <p class="program-price">
-                ab 25.000&nbsp;€
-                <span>pro Jahr · netto</span>
-              </p>
-            </div>
-            <div class="program-side">
-              <ul class="offer-includes">
-                <li>Positionierungs-Workshop zum Start</li>
-                <li>2× Podcast-Folge bei Insurance Monday</li>
-                <li>12 Monate Werbebanner &amp; Newsletter-Präsenz in Ihrer Kategorie</li>
-                <li>2× Executive Interview</li>
-                <li>1× Deep-Dive-Webinar, moderiert vom VTM</li>
-                <li>„sponsored by“-Logo auf allen Inhalten Ihrer Kategorie, 12 Monate</li>
-              </ul>
-            </div>
+          <article class="preset-card reveal d1">
+            <span class="preset-badge">Persönliche Kommunikation</span>
+            <h4>Führungskräfte-Kommunikation</h4>
+            <p class="offer-desc">Ein kontinuierlicher LinkedIn-Auftritt für eine Führungskraft, entwickelt aus einem monatlichen Redaktionsgespräch.</p>
+            <ul class="offer-includes">
+              <li>4 persönliche LinkedIn-Beiträge pro Monat</li>
+              <li>Monatliches Redaktionsgespräch</li>
+              <li>Bis zu 2 Grafiken pro Monat</li>
+              <li>Positionierung zum Auftakt, quartalsweise Auswertung</li>
+            </ul>
+            <p class="preset-price">1.500&nbsp;€<span>pro Monat · je Führungskraft</span></p>
+            <button type="button" class="button button-secondary" data-add="fuehrungskraefte">In den Konfigurator</button>
+            <a class="detail-link" href="#detail-fuehrungskraefte" data-open="detail-fuehrungskraefte">Leistungsumfang im Detail</a>
           </article>
-
-          <article class="program-card is-dark stack-card">
-            <div class="program-main">
-              <p class="meta">Thought Leadership</p>
-              <h4>Authority Program</h4>
-              <p>
-                Die Branchenautorität: maximale Präsenz über alle
-                Netzwerk-Kanäle, große Fachformate, Personal &amp; Corporate
-                Branding – und Ihr Auftritt beim Hamburger Insurance
-                Innovation Day.
-              </p>
-              <p class="program-price">
-                ab 70.000&nbsp;€
-                <span>pro Jahr · netto</span>
-              </p>
-            </div>
-            <div class="program-side">
-              <ul class="offer-includes">
-                <li>Quartalsweiser Workshop zur Markenpositionierung</li>
-                <li>4× Podcast-Folge bei Insurance Monday</li>
-                <li>12 Monate Banner auf der VTM-Startseite und in der App</li>
-                <li>4× große Fachinhalte (z.&nbsp;B. Studie, Whitepaper, Case Study)</li>
-                <li>2× Deep-Dive-Webinar, moderiert vom VTM</li>
-                <li>Sponsorslot, Tickets &amp; Ausstellerpaket beim Hamburger Insurance Innovation Day</li>
-                <li>12 Monate LinkedIn as a Service für einen Mitarbeiter – optional auch für den Unternehmens-Account (Personal &amp; Corporate Branding)</li>
-              </ul>
-            </div>
+          <article class="preset-card is-featured reveal d2">
+            <span class="preset-badge">Empfehlung · Jahrespartnerschaft</span>
+            <h4>Themenpartnerschaft</h4>
+            <p class="offer-desc" style="color: rgb(255 255 255 / 0.78);">Ein übergeordnetes Jahresthema, das für die Branche relevant ist und zu Ihrer Expertise passt, zwölf Monate kontinuierlich besetzt.</p>
+            <ul class="offer-includes">
+              <li>6 fundierte Inhalte und 6 PDF-Zusammenfassungen</li>
+              <li>12 LinkedIn-Beiträge und 6 Newsletterplatzierungen</li>
+              <li>Auftaktworkshop zur Themenplanung</li>
+              <li>Quartalsweise Auswertung und Nutzungsrechte</li>
+            </ul>
+            <p class="preset-price">36.000&nbsp;€<span>pro Jahr · entspricht 3.000&nbsp;€ pro Monat</span></p>
+            <button type="button" class="button button-primary" data-add="themenpartnerschaft">In den Konfigurator</button>
+            <a class="detail-link" href="#detail-themenpartnerschaft" data-open="detail-themenpartnerschaft">Leistungsumfang im Detail</a>
           </article>
         </div>
 
-        <div class="note">
-          Jahresprogramme werden individuell zugeschnitten und gemeinsam
-          kalkuliert. <a href="#anfrage">Sprechen Sie uns an</a> – wir
-          entwickeln den passenden Zwölf-Monats-Plan für Ihr Ziel.
+        <div class="details-kopf reveal">
+          <h3>Leistungsumfang im Detail</h3>
+          <p>Alle Bestandteile je Leistung, wie in den Mediadaten des VersicherungsTech Magazins beschrieben. Alle Preise netto, zuzüglich gesetzlicher Umsatzsteuer.</p>
         </div>
+        <details class="leistung-detail" id="detail-themenpartnerschaft">
+          <summary><span><span class="mono">01</span>Themenpartnerschaft</span><svg class="pfeil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="leistung-details" data-details="themenpartnerschaft">
+                <p class="detail-priceline">36.000 € pro Jahr · entspricht 3.000 € pro Monat · netto, zuzüglich gesetzlicher Umsatzsteuer</p>
+                <div class="detail-grid">
+                  <dl class="detail-blocks">
+                    <div class="detail-block">
+                      <dt>Strategische Themenplanung</dt>
+                      <dd>Auftaktworkshop zur Auswahl eines übergeordneten Jahresthemas, das für die Versicherungsbranche relevant ist und zu Ihrer Expertise passt. Definition von Zielgruppen, Kernbotschaften, Formaten und Veröffentlichungszeitpunkten.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Redaktionelle Inhalte</dt>
+                      <dd>6 fundierte Inhalte, zum Beispiel Fachbeiträge, Interviews, Praxisberichte oder Einordnungen. Jeder Inhalt wird redaktionell vorbereitet, strukturiert und auf einen konkreten Informationsbedarf der Leser ausgerichtet. Mögliche Themen: Digitalisierung, Schadenmanagement, Regulierung, Vertrieb, Daten, KI, Prozesse oder neue Geschäftsmodelle.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Praxis- und Leserorientierung</dt>
+                      <dd>Einbindung konkreter Anwendungsfälle, Erfahrungen, Kennzahlen, Entscheidungskriterien und Handlungsempfehlungen. Produkt- und Unternehmensbezüge werden transparent eingeordnet und nicht als reine Werbebotschaft aufbereitet.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Verwertbare Zusammenfassungen</dt>
+                      <dd>6 kompakte PDF-Zusammenfassungen mit Kernaussagen, Praxisimpulsen und weiterführenden Informationen für Marketing, Vertrieb, Kundentermine und interne Kommunikation.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Gezielte Verbreitung</dt>
+                      <dd>12 begleitende LinkedIn-Beiträge auf den VTM-Unternehmenskanälen, jeweils mit eigenständigem redaktionellem Aufhänger, sowie 6 Newsletterplatzierungen mit klarer Einordnung des jeweiligen Inhalts.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Laufende Optimierung</dt>
+                      <dd>Quartalsweise Auswertung der veröffentlichten Inhalte und Kanäle mit Erkenntnissen zu Reichweite, Interaktion, Themenresonanz und möglichen Folgeformaten.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Nutzungsrechte</dt>
+                      <dd>Nutzung der erstellten Inhalte und Zusammenfassungen auf den eigenen Kommunikationskanälen des Unternehmens unter Wahrung der redaktionellen Einordnung und Kennzeichnungspflichten.</dd>
+                    </div>
+                  </dl>
+                  <aside class="detail-benefits" aria-label="Nutzen">
+                    <div class="benefit">
+                      <p class="benefit-for">Für Leser</p>
+                      <p>Kontinuierliche Orientierung zu einem relevanten Branchenthema, unterschiedliche Perspektiven, konkrete Praxisbeispiele und verständlich aufbereitete Fachinformationen.</p>
+                    </div>
+                    <div class="benefit">
+                      <p class="benefit-for">Für Ihr Unternehmen</p>
+                      <p>Langfristiger Kompetenzaufbau, wiederholte Sichtbarkeit bei einer relevanten Fachzielgruppe, stärkere Themenführerschaft und eine belastbare Grundlage für Vertrieb, Marketing und Gespräche mit Kunden oder Partnern. Die regelmäßige Veröffentlichung schafft mehr Wirkung als eine einzelne Kampagne.</p>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+        </details>
+        <details class="leistung-detail" id="detail-fuehrungskraefte">
+          <summary><span><span class="mono">02</span>Führungskräfte-Kommunikation</span><svg class="pfeil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="leistung-details" data-details="fuehrungskraefte">
+                <p class="detail-priceline">1.500 € pro Monat je Führungskraft · netto, zuzüglich gesetzlicher Umsatzsteuer</p>
+                <div class="detail-grid">
+                  <dl class="detail-blocks">
+                    <div class="detail-block">
+                      <dt>Positionierung zum Auftakt</dt>
+                      <dd>Einmalige Analyse und Schärfung des LinkedIn-Profils, der fachlichen Themenfelder, der Zielgruppen und der persönlichen Kommunikationsrolle.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Monatliches Redaktionsgespräch</dt>
+                      <dd>Ein strukturiertes Interview mit der Führungskraft zu aktuellen Entwicklungen, eigenen Erfahrungen, Entscheidungen, Beobachtungen und relevanten Branchenthemen.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Individuelle Beiträge</dt>
+                      <dd>4 persönliche LinkedIn-Beiträge pro Monat. Die Inhalte werden aus dem Gespräch entwickelt und so formuliert, dass sie die Perspektive der Führungskraft sichtbar machen, ohne künstlich oder austauschbar zu wirken.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Inhaltliche Bandbreite</dt>
+                      <dd>Einordnung von Branchentrends, persönliche Learnings, Praxisbeispiele, Standpunkte, Kunden- und Marktbeobachtungen sowie Impulse zu Führung, Innovation und Veränderung.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Visuelle Unterstützung</dt>
+                      <dd>Bis zu 2 einfache Grafiken pro Monat, wenn sie zum Verständnis oder zur besseren Verbreitung eines Themas beitragen.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Freigabeprozess</dt>
+                      <dd>Die Führungskraft prüft und gibt die Beiträge frei. Die Veröffentlichung erfolgt durch die Führungskraft auf dem eigenen LinkedIn-Profil.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Auswertung</dt>
+                      <dd>Quartalsweise Analyse der Resonanz mit Empfehlungen zur Weiterentwicklung von Themen, Formaten und Tonalität.</dd>
+                    </div>
+                  </dl>
+                  <aside class="detail-benefits" aria-label="Nutzen">
+                    <div class="benefit">
+                      <p class="benefit-for">Für Leser</p>
+                      <p>Authentische Einblicke, persönliche Einordnung und verständliche Perspektiven zu Entwicklungen, die den Arbeitsalltag und die Zukunft der Versicherungsbranche betreffen.</p>
+                    </div>
+                    <div class="benefit">
+                      <p class="benefit-for">Für Ihre Führungskraft</p>
+                      <p>Ein glaubwürdiger und kontinuierlicher Auftritt ohne vollständige Eigenproduktion der Inhalte, klarere fachliche Positionierung und mehr Sichtbarkeit als Ansprechpartnerin oder Ansprechpartner.</p>
+                    </div>
+                    <div class="benefit">
+                      <p class="benefit-for">Für Ihr Unternehmen</p>
+                      <p>Stärkung von Vertrauen, Arbeitgebermarke, Kundenbeziehungen und Themenführerschaft. Persönliche Kommunikation erhöht die Chance auf Dialoge, Empfehlungen und qualifizierte Kontakte.</p>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+        </details>
+        <details class="leistung-detail" id="detail-themenkampagne">
+          <summary><span><span class="mono">03</span>Themenkampagne</span><svg class="pfeil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="leistung-details" data-details="themenkampagne">
+                <p class="detail-priceline">9.000 € einmalig · Umsetzung über 6 bis 8 Wochen · netto, zuzüglich gesetzlicher Umsatzsteuer</p>
+                <div class="detail-grid">
+                  <dl class="detail-blocks">
+                    <div class="detail-block">
+                      <dt>Kampagnenkonzeption</dt>
+                      <dd>Auftaktgespräch zur Eingrenzung eines konkreten Produkts, Projekts oder Fachthemas. Entwicklung einer verständlichen Leitfrage und eines redaktionellen Blickwinkels mit erkennbarem Nutzen für die Leser.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Praxis- oder Erklärbeitrag</dt>
+                      <dd>1 ausführlicher Beitrag, der ein Problem, eine Entwicklung oder eine Lösung nachvollziehbar erklärt. Der Schwerpunkt liegt auf Kontext, Nutzen, Voraussetzungen und praktischer Relevanz, nicht auf einer reinen Produktdarstellung.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Experteninterview</dt>
+                      <dd>1 Interview mit einer fachlich geeigneten Person aus Ihrem Unternehmen oder dem relevanten Umfeld. Das Interview ergänzt den Beitrag um persönliche Erfahrung, Einordnung und konkrete Beispiele.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Kompakte Weiterverwendung</dt>
+                      <dd>2 PDF-Zusammenfassungen mit den wichtigsten Erkenntnissen, Begriffen, Handlungsempfehlungen oder Entscheidungskriterien.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Verbreitung</dt>
+                      <dd>4 begleitende LinkedIn-Beiträge auf den VTM-Unternehmenskanälen und 2 Newsletterplatzierungen. Die Beiträge greifen unterschiedliche Aspekte der Kampagne auf und führen jeweils zum vollständigen Inhalt.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Abschlussauswertung</dt>
+                      <dd>Zusammenfassung der Ergebnisse zu Reichweite, Interaktion, Resonanz und möglichen Anschlussmaßnahmen.</dd>
+                    </div>
+                    <div class="detail-block">
+                      <dt>Zeitraum</dt>
+                      <dd>Umsetzung über 6 bis 8 Wochen mit abgestimmtem Redaktions- und Freigabeplan.</dd>
+                    </div>
+                  </dl>
+                  <aside class="detail-benefits" aria-label="Nutzen">
+                    <div class="benefit">
+                      <p class="benefit-for">Für Leser</p>
+                      <p>Ein klar abgegrenztes Thema wird aus mehreren Blickwinkeln verständlich erklärt. Leser erhalten Orientierung, Praxiswissen und konkrete Kriterien, die sie auf eigene Fragestellungen übertragen können.</p>
+                    </div>
+                    <div class="benefit">
+                      <p class="benefit-for">Für Ihr Unternehmen</p>
+                      <p>Fokussierte Sichtbarkeit für ein strategisch wichtiges Thema, Produkt oder Projekt. Die Kombination aus Erklärung, Interview, Zusammenfassung und Verbreitung schafft mehrere Kontaktpunkte und unterstützt Bekanntheit ebenso wie qualifizierte Gespräche.</p>
+                    </div>
+                    <div class="benefit">
+                      <p class="benefit-for">Besonders geeignet für</p>
+                      <p>Markteinführungen, neue Lösungen, Studienergebnisse, Transformationsprojekte, regulatorische Veränderungen, Kundenbeispiele oder Themen, bei denen erklärungsbedürftige Expertise sichtbar gemacht werden soll.</p>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+        </details>
+
+        <p class="koop-link" style="margin-top: 1.5rem;">
+          <a href="https://angebote.versicherungstech-magazin.de" rel="noopener">Alle Leistungen und Preise beim VersicherungsTech Magazin ansehen</a>
+        </p>
       </div>
     </section>
 
@@ -4000,82 +3904,39 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Wie schnell sind die ersten Inhalte live?</summary>
+            <summary>Wie schnell startet eine Zusammenarbeit?</summary>
             <div class="faq-body">
-              <p>
-                Erste Inhalte gehen in der Regel innerhalb von
-                10&nbsp;Werktagen nach Beauftragung live. Kein
-                komplizierter Agenturprozess, kein langer Vorlauf: Nach
-                Ihrer Anfrage folgt ein kurzes Feedbackgespräch, dann
-                startet die Redaktion.
-              </p>
+              <p>Nach Ihrer Anfrage melden wir uns innerhalb von 24 Stunden. Podcast-Episoden werden nach einem kurzen Vorgespräch terminiert, Magazin-Leistungen starten mit einem Auftaktgespräch und einem abgestimmten Redaktions- und Freigabeplan.</p>
             </div>
           </details>
-
           <details class="faq-item">
             <summary>Wie viel Aufwand entsteht auf unserer Seite?</summary>
             <div class="faq-body">
-              <p>
-                Bewusst wenig. Bei Content-Formaten reicht typischerweise
-                ein Gespräch von 30–45 Minuten pro Beitrag mit der
-                Redaktion – Produktion, Distribution und Reporting
-                übernimmt das VTM. Jeden Beitrag geben Sie vor
-                Veröffentlichung frei.
-              </p>
+              <p>Bewusst wenig. Für eine Episode reicht ein Aufnahmetermin, für Magazin-Inhalte ein Gespräch mit der Redaktion je Inhalt. Danach prüfen Sie und geben frei. Je Inhalt ist eine gebündelte Korrekturrunde enthalten.</p>
             </div>
           </details>
-
           <details class="faq-item">
             <summary>Garantieren Sie Leads oder Abschlüsse?</summary>
             <div class="faq-body">
-              <p>
-                Nein – das kann seriös niemand. Was wir liefern:
-                kontinuierliche Sichtbarkeit im Fachumfeld, messbare
-                Reichweite und je nach Format konkrete Kontakte (z.&nbsp;B.
-                die Lead-Liste einer Case Study oder eines Webinars). Die
-                Wirkung weisen wir transparent mit Reports nach.
-              </p>
+              <p>Nein. Wir versprechen Sichtbarkeit in einem klar umrissenen Fachpublikum, keine Leads und keine Abschlüsse. Was wir liefern: Reichweite im Podcast, Inhalte mit Nutzen für Leser und eine Auswertung zu Reichweite und Resonanz.</p>
             </div>
           </details>
-
           <details class="faq-item">
-            <summary>Ist die Reichweite nicht zu klein?</summary>
+            <summary>Wen erreichen wir?</summary>
             <div class="faq-body">
-              <p>
-                Wenn Sie eine Massenkampagne suchen, sind wir nicht der
-                richtige Partner. Unser Wert liegt in der engen
-                Spezialisierung: ca. 35.000 Podcast-Downloads pro Monat,
-                6.000+ Newsletter-Empfänger mit rund 50&nbsp;%
-                Öffnungsrate – und eine Leserschaft, zu der
-                Vorstandsmitglieder führender Versicherer zählen.
-                Fachrelevanz statt Streuverlust.
-              </p>
+              <p>Den Insurance Monday Podcast mit rund 35.000 Downloads pro Monat, den Newsletter VTM Briefing mit über 6.000 Empfängern bei rund 50&nbsp;% Öffnungsrate und ein LinkedIn-Netzwerk mit über 20.000 Followern. Zur Hörer- und Leserschaft zählen Entscheider unter anderem bei ERGO, HUK-COBURG, Provinzial und BarmeniaGothaer (Stand 08/2026).</p>
             </div>
           </details>
-
           <details class="faq-item">
-            <summary>Können wir klein starten und später erweitern?</summary>
+            <summary>Können wir klein anfangen?</summary>
             <div class="faq-body">
-              <p>
-                Ja – genau dafür ist der Konfigurator gedacht. Viele
-                Kunden starten mit einem Fachartikel oder einer
-                Podcast-Episode und bauen danach aus. Wer von Anfang an
-                eine dauerhafte Marktposition aufbauen will, fährt mit
-                einem <a href="#programme">Jahresprogramm</a> am besten.
-              </p>
+              <p>Ja. Eine einzelne Podcast-Episode oder die Themenkampagne des VersicherungsTech Magazins sind kompakte Einstiege. Wer ein Thema über zwölf Monate besetzen will, kombiniert Quartalssponsoring und Themenpartnerschaft.</p>
             </div>
           </details>
-
           <details class="faq-item">
-            <summary>Sind die Preise verhandelbar?</summary>
+            <summary>Wie läuft die Abrechnung über zwei Partner?</summary>
             <div class="faq-body">
-              <p>
-                Unsere Preise sind bewusst transparent und fair
-                kalkuliert. Statt zu rabattieren, passen wir lieber den
-                Leistungsumfang an Ihr Budget an – Mengenvorteile (etwa
-                bei Sponsored Posts) sind bereits im Konfigurator
-                hinterlegt.
-              </p>
+              <p>Sie erhalten einen Ansprechpartner und ein Angebot. Podcast-Formate rechnet Insurance Monday ab, Magazin-Leistungen das VersicherungsTech Magazin. Alle Preise verstehen sich netto zuzüglich gesetzlicher Umsatzsteuer.</p>
             </div>
           </details>
         </div>
@@ -4224,7 +4085,7 @@
           <p class="meta">Navigation</p>
           <ul class="footer-list">
             <li><a href="#konfigurator">Konfigurator</a></li>
-            <li><a href="#programme">Jahresprogramme</a></li>
+            <li><a href="#magazin-leistungen">Magazin-Leistungen</a></li>
             <li><a href="#anfrage">Anfrage</a></li>
             <li><a href="https://www.insurancemonday.de" rel="noopener">insurancemonday.de</a></li>
             <li><a class="footer-partner" href="https://www.versicherungstech-magazin.de" rel="noopener"><img class="footer-partner-logo" src="data:image/png;base64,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" alt="" width="144" height="144" loading="lazy" decoding="async">Kooperationspartner: VTM</a></li>
@@ -4271,40 +4132,38 @@
     /* =========================================================
        Formular-Backend
        ---------------------------------------------------------
-       Formspree-Formular, Ziel-Postfach:
-       info@insurancemonday.de
-       (Ziel-Adresse wird im Formspree-Dashboard verwaltet.)
-       Alternativ funktioniert jeder Endpoint, der ein JSON-POST
-       mit { name, company, email, ... } akzeptiert.
-       Fällt der Versand aus, bietet das Formular automatisch den
-       E-Mail-Fallback an.
+       Formspree-Formular, Ziel-Postfach info@insurancemonday.de (im Formspree-Dashboard hinterlegen)
+       (Ziel-Adresse wird im Formspree-Dashboard verwaltet). Fällt der
+       Versand aus, bietet das Formular einen mailto-Fallback an.
     ========================================================= */
-
     const FORM_ENDPOINT = window.VTM_FORM_ENDPOINT || "https://formspree.io/f/mzdnvzqq";
     const CONTACT_EMAIL = "info@insurancemonday.de";
+    const SITE_SOURCE = "Insurance Monday";
+    const SUBJECT_PREFIX = "[IM Angebotsplattform]";
+    const MAIL_GREETING = "Guten Tag Herr Badarne,";
+    const MAIL_INTRO = "über die Insurance-Monday-Angebotsplattform habe ich folgende Leistungen zusammengestellt:";
 
     /* =========================================================
-       Leistungskatalog
-       Alle Preise netto in Euro.
+       Leistungskatalog (generiert aus catalog.json)
     ========================================================= */
-
     /* CATALOG:BEGIN (generiert aus catalog.json – nicht von Hand ändern) */
     const CATALOG = [
       {
         "id": "quartalssponsoring",
         "group": "podcast",
         "format": "Sponsoring · pro Quartal",
+        "badge": "Empfehlung",
         "name": "Quartalssponsoring Insurance Monday",
-        "desc": "Das Flaggschiff: Ihr Unternehmen ein Quartal lang als offizieller Sponsor des reichweitenstärksten Podcasts der Branche.",
+        "desc": "Ihr Unternehmen ein Quartal lang als offizieller Sponsor des Podcasts mit rund 35.000 Downloads pro Monat.",
         "includes": [
           "3 komplette Podcast-Episoden zu Ihrem Thema",
-          "Bewerbung auf LinkedIn & allen gängigen Podcast-Plattformen",
-          "Produktion Ihres Audio-Werbespots + Ausspielung in 30 weiteren Episoden (mitten in der Folge)",
-          "Offizielle Nennung als Sponsor auf allen Materialien"
+          "Bewerbung auf LinkedIn und allen gängigen Podcast-Plattformen",
+          "Produktion Ihres Audio-Spots und Ausspielung in 30 weiteren Episoden",
+          "Nennung als Sponsor auf allen Materialien"
         ],
         "unit": 30000,
         "unitSuffix": "pro Quartal",
-        "mode": "qty",
+        "priceMeta": "3 Episoden plus 30 Spot-Ausspielungen",
         "qtyLabel": "Quartal(e)",
         "max": 4
       },
@@ -4312,12 +4171,16 @@
         "id": "podcast-episode",
         "group": "podcast",
         "format": "Einzelformat",
-        "badge": "Bestseller",
         "name": "Einzelne Podcast-Episode",
-        "desc": "Ihr Experte im Gespräch bei Insurance Monday – eine ganze Folge zu Ihrem Thema, erzählt an echten Fällen aus der Praxis.",
+        "desc": "Ihre Expertin oder Ihr Experte im Gespräch bei Insurance Monday: eine ganze Folge zu Ihrem Thema, erzählt an Fällen aus der Praxis.",
+        "includes": [
+          "Redaktionelle Vorbereitung und Aufzeichnung",
+          "Veröffentlichung auf allen gängigen Podcast-Plattformen",
+          "Bewerbung über die Insurance-Monday-Kanäle"
+        ],
         "unit": 3500,
         "unitSuffix": "pro Episode",
-        "mode": "qty",
+        "priceMeta": "Aufzeichnung remote oder im Studio",
         "qtyLabel": "Episode(n)",
         "max": 12
       },
@@ -4326,200 +4189,139 @@
         "group": "podcast",
         "format": "Podcast-Werbung",
         "name": "Podcast-Werbespot (Pre-Roll)",
-        "desc": "Ihr Werbespot am Anfang von drei Episoden – dort, wo die Aufmerksamkeit am höchsten ist.",
+        "desc": "Ihr Spot am Anfang von drei Episoden, dort, wo die Aufmerksamkeit am höchsten ist.",
+        "includes": [
+          "Produktion des Spots durch das Insurance-Monday-Team",
+          "Ausspielung als Pre-Roll in 3 Episoden",
+          "Reporting der Downloads je Episode"
+        ],
         "unit": 2500,
-        "unitSuffix": "pro Paket (3 Episoden)",
-        "mode": "qty",
+        "unitSuffix": "pro Paket",
+        "priceMeta": "ein Paket umfasst 3 Episoden",
         "qtyLabel": "Paket(e)",
         "max": 10
       },
       {
-        "id": "banner-web",
-        "group": "reichweite",
-        "format": "Werbebanner",
-        "badge": "Bestseller",
-        "name": "Website-Werbebanner",
-        "desc": "Ihr Banner auf allen Seiten von versicherungstech-magazin.de – dauerhaft präsent im redaktionellen Umfeld.",
-        "unit": 1200,
+        "id": "themenkampagne",
+        "group": "vtm",
+        "format": "Fokussierte Kampagne",
+        "name": "Themenkampagne",
+        "desc": "Ein klar abgegrenztes Produkt, Projekt oder Fachthema wird über sechs bis acht Wochen aus mehreren Blickwinkeln verständlich erklärt und gezielt verbreitet.",
+        "includes": [
+          "1 ausführlicher Praxis- oder Erklärbeitrag",
+          "1 Experteninterview",
+          "2 PDF-Zusammenfassungen",
+          "4 LinkedIn-Beiträge und 2 Newsletterplatzierungen"
+        ],
+        "unit": 9000,
+        "unitSuffix": "einmalig",
+        "priceMeta": "Umsetzung über 6 bis 8 Wochen",
+        "qtyLabel": "Kampagne(n)",
+        "max": 4
+      },
+      {
+        "id": "fuehrungskraefte",
+        "group": "vtm",
+        "format": "Persönliche Kommunikation",
+        "name": "Führungskräfte-Kommunikation",
+        "desc": "Ein kontinuierlicher LinkedIn-Auftritt für eine Führungskraft: Aus einem monatlichen Redaktionsgespräch entstehen vier persönliche Beiträge, die die eigene Perspektive sichtbar machen.",
+        "includes": [
+          "4 persönliche LinkedIn-Beiträge pro Monat",
+          "Monatliches Redaktionsgespräch",
+          "Bis zu 2 Grafiken pro Monat",
+          "Positionierung zum Auftakt, quartalsweise Auswertung"
+        ],
+        "unit": 1500,
         "unitSuffix": "pro Monat",
-        "mode": "months",
-        "qtyLabel": "Monat(e)",
-        "max": 12,
-        "excludes": "banner-app"
-      },
-      {
-        "id": "banner-app",
-        "group": "reichweite",
-        "format": "Werbebanner + App",
-        "name": "Werbebanner Website + VTM App",
-        "desc": "Maximale Präsenz: Ihr Banner auf allen Webseiten und zusätzlich in der VTM App – direkt auf dem Startbildschirm der Entscheider.",
-        "unit": 2000,
-        "unitSuffix": "pro Monat",
-        "mode": "months",
-        "qtyLabel": "Monat(e)",
-        "max": 12,
-        "excludes": "banner-web"
-      },
-      {
-        "id": "newsletter",
-        "group": "reichweite",
-        "format": "Newsletter",
-        "badge": "Beliebt",
-        "name": "Newsletter-Sponsoring",
-        "desc": "Exklusive Präsenz im VTM Briefing – 6.000+ Empfänger, rund 50 % Öffnungsrate, direkt im Posteingang der Branche.",
-        "unit": 1900,
-        "unitSuffix": "pro Monat",
-        "mode": "months",
-        "qtyLabel": "Monat(e)",
-        "max": 12
-      },
-      {
-        "id": "fachartikel",
-        "group": "content",
-        "format": "Gesponserter Fachbeitrag",
-        "name": "Fachartikel",
-        "desc": "Von unserer Redaktion geschriebener Fachbeitrag zu Ihrem Thema – auf der Website, in der App und angeteasert im Newsletter.",
-        "unit": 900,
-        "unitSuffix": "pro Artikel",
-        "mode": "qty",
-        "qtyLabel": "Artikel",
-        "max": 12
-      },
-      {
-        "id": "interview",
-        "group": "content",
-        "format": "Interview",
-        "name": "Executive Interview",
-        "desc": "Ihre Führungskraft im redaktionellen Interview – Positionierung über Person und Haltung statt Werbebotschaft.",
-        "unit": 1200,
-        "unitSuffix": "pro Interview",
-        "mode": "qty",
-        "qtyLabel": "Interview(s)",
-        "max": 12
-      },
-      {
-        "id": "casestudy",
-        "group": "content",
-        "format": "Praxisbericht + Kontakte",
-        "name": "Case Study inkl. Lead-Liste",
-        "desc": "Ihr Kundenprojekt als überzeugende Erfolgsgeschichte – inklusive Kontaktliste aller Interessenten, die den Bericht angefordert haben.",
-        "unit": 3000,
-        "unitSuffix": "pro Case Study",
-        "mode": "qty",
-        "qtyLabel": "Case Studies",
-        "max": 6
-      },
-      {
-        "id": "linkedin-service",
-        "group": "content",
-        "format": "LinkedIn as a Service",
-        "name": "LinkedIn as a Service",
-        "desc": "Wir liefern 4 fertige LinkedIn-Beiträge pro Monat für die Profile Ihrer Vertriebs- und Führungskräfte – damit sie zu relevanten Versicherungsthemen als Experten sichtbar werden.",
-        "unit": 2500,
-        "unitSuffix": "pro Monat",
-        "mode": "months",
-        "qtyLabel": "Monat(e)",
-        "max": 12
-      },
-      {
-        "id": "sponsored-post",
-        "group": "content",
-        "format": "VTM LinkedIn-Kanal",
-        "name": "Sponsored LinkedIn Post",
-        "desc": "Ihr Beitrag über den VTM-Kanal – dort, wo die Branche täglich mitliest. Mengenrabatt: ab 5 Posts −10 %, ab 10 Posts −20 %.",
-        "unit": 750,
-        "unitSuffix": "pro Post",
-        "mode": "qty",
-        "qtyLabel": "Post(s)",
-        "max": 30,
-        "tiers": [
+        "priceMeta": "je Führungskraft",
+        "dims": [
           {
-            "min": 10,
-            "discount": 0.2
+            "key": "persons",
+            "label": "Führungskraft/-kräfte",
+            "singular": "Führungskraft",
+            "plural": "Führungskräfte",
+            "min": 1,
+            "max": 5,
+            "default": 1
           },
           {
-            "min": 5,
-            "discount": 0.1
+            "key": "months",
+            "label": "Monat(e)",
+            "singular": "Monat",
+            "plural": "Monate",
+            "min": 1,
+            "max": 24,
+            "default": 6
           }
         ]
       },
       {
-        "id": "marktcheck",
-        "group": "anfrage",
-        "format": "Marktbefragung",
-        "name": "Marktcheck im Entscheider-Panel",
-        "desc": "Wir befragen unser Netzwerk aus Führungskräften der Versicherungsbranche zu Ihrem Thema. Das Ergebnis: eine zitierfähige Zahl für Presse und Vertrieb.",
-        "request": true
-      },
-      {
-        "id": "webinar",
-        "group": "anfrage",
-        "format": "Webinar + Kontakte",
-        "name": "Fach-Webinar mit Teilnehmerliste",
-        "desc": "45 Minuten unter VTM-Flagge: Wir moderieren, Ihr Experte zeigt die Lösung an einem konkreten Fall. Die komplette Anmeldeliste geht an Ihren Vertrieb – jede Anmeldung ist echtes Interesse.",
-        "request": true
-      },
-      {
-        "id": "commentaries",
-        "group": "anfrage",
-        "format": "Dauerpräsenz",
-        "name": "Experten-Statements",
-        "desc": "Kurze Zitate und Einschätzungen Ihres Experten in der laufenden VTM-Berichterstattung – wirken redaktionell statt werblich und halten Ihr Gesicht in der Branche präsent.",
-        "request": true
-      },
-      {
-        "id": "exklusiv",
-        "group": "anfrage",
-        "format": "Exklusivität",
-        "name": "Kategorie-Exklusivität",
-        "desc": "Ihr Thema gehört Ihnen allein: In Ihrer Kategorie tritt kein weiterer Werbepartner im VTM auf – die volle Aufmerksamkeit liegt bei Ihnen.",
-        "request": true
+        "id": "themenpartnerschaft",
+        "group": "vtm",
+        "format": "Jahrespartnerschaft",
+        "badge": "Empfehlung",
+        "name": "Themenpartnerschaft",
+        "desc": "Zwölf Monate kontinuierliche Präsenz zu einem übergeordneten Jahresthema, das für die Versicherungsbranche relevant ist und zu Ihrer Expertise passt.",
+        "includes": [
+          "6 fundierte Inhalte (Fachbeiträge, Interviews, Praxisberichte)",
+          "6 PDF-Zusammenfassungen",
+          "12 LinkedIn-Beiträge und 6 Newsletterplatzierungen",
+          "Auftaktworkshop und quartalsweise Auswertung"
+        ],
+        "unit": 36000,
+        "unitSuffix": "pro Jahr",
+        "priceMeta": "entspricht 3.000 € pro Monat",
+        "qtyLabel": "Jahr(e)",
+        "max": 3
       }
     ];
     /* CATALOG:END */
 
     /* =========================================================
        State & Helpers
+       state[id] = Zahl (eine Dimension) oder Objekt {dimKey: Zahl}
     ========================================================= */
+    const STORAGE_KEY = "im-konfigurator-v2";
+    const state = {};
 
-    const STORAGE_KEY = "vtm-konfigurator-v1";
-    const state = {}; // id -> qty (Number) | true (request items)
+    const fmt = new Intl.NumberFormat("de-DE", { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
 
-    const fmt = new Intl.NumberFormat("de-DE", {
-      style: "currency",
-      currency: "EUR",
-      maximumFractionDigits: 0
-    });
+    function itemById(id) { return CATALOG.find((i) => i.id === id); }
 
-    function itemById(id) {
-      return CATALOG.find((i) => i.id === id);
+    function defaultValue(item) {
+      if (!item.dims) return 1;
+      const v = {};
+      for (const d of item.dims) v[d.key] = d.default;
+      return v;
     }
 
-    function itemDiscount(item, qty) {
-      if (!item.tiers) return 0;
-      for (const t of item.tiers) {
-        if (qty >= t.min) return t.discount;
+    function normalize(item, val) {
+      if (!item.dims) {
+        const n = typeof val === "number" ? val : 1;
+        return Math.min(item.max || 99, Math.max(1, n));
       }
-      return 0;
+      const v = {};
+      for (const d of item.dims) {
+        const n = val && typeof val === "object" && typeof val[d.key] === "number" ? val[d.key] : d.default;
+        v[d.key] = Math.min(d.max, Math.max(d.min, n));
+      }
+      return v;
     }
 
-    function itemTotal(item, qty) {
-      const gross = item.unit * qty;
-      return Math.round(gross * (1 - itemDiscount(item, qty)));
+    function itemTotal(item, val) {
+      if (item.dims) return item.dims.reduce((sum, d) => sum * val[d.key], item.unit);
+      return item.unit * val;
     }
 
-    function itemDetail(item, qty) {
-      const unitWord = item.qtyLabel || "×";
-      let detail = qty + " " + unitWord;
-      const disc = itemDiscount(item, qty);
-      if (disc > 0) detail += " · −" + Math.round(disc * 100) + " % Rabatt";
-      return detail;
+    function dimWord(d, n) { return n + " " + (n === 1 ? d.singular : d.plural); }
+
+    function itemDetail(item, val) {
+      if (item.dims) return item.dims.map((d) => dimWord(d, val[d.key])).join(" · ");
+      return val + " " + (item.qtyLabel || "×");
     }
 
     function saveState() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch (e) { /* Private Mode etc. – Auswahl bleibt für die Sitzung erhalten */ }
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) { /* Private Mode */ }
     }
 
     function loadState() {
@@ -4528,218 +4330,88 @@
         if (!raw) return;
         const parsed = JSON.parse(raw);
         for (const [id, val] of Object.entries(parsed)) {
-          if (itemById(id)) state[id] = val;
+          const item = itemById(id);
+          if (item) state[id] = normalize(item, val);
         }
       } catch (e) { /* ignorieren */ }
     }
 
     /* =========================================================
-       Card-Hydration
-       Die Karten stehen vollständig als statisches HTML in der
-       Seite (Inhalte & Preise ohne JavaScript sichtbar). Hier
-       werden nur noch die Interaktionen angeschlossen.
+       Card-Hydration: Karten stehen statisch im HTML, hier
+       werden nur Interaktionen angeschlossen
     ========================================================= */
-
     function hydrateCards() {
       for (const item of CATALOG) {
         const card = document.querySelector('.offer-card[data-id="' + item.id + '"]');
         if (!card) continue;
-
-        /* Auswahl togglen: Klick auf Card oder Checkbox */
         card.addEventListener("click", (ev) => {
-          if (ev.target.closest(".stepper")) return;
-          if (ev.target.closest("a")) return;
+          if (ev.target.closest(".stepper") || ev.target.closest("a")) return;
           toggleItem(item.id);
         });
-
-        if (!item.request) {
-          card.querySelectorAll(".stepper button").forEach((btn) => {
+        card.querySelectorAll(".stepper").forEach((stepper) => {
+          const dim = stepper.dataset.dim || null;
+          stepper.querySelectorAll("button").forEach((btn) => {
             btn.addEventListener("click", (ev) => {
               ev.stopPropagation();
-              stepItem(item.id, Number(btn.dataset.step));
+              stepItem(item.id, dim, Number(btn.dataset.step));
             });
           });
-        }
-      }
-    }
-
-    /* =========================================================
-       Beliebte Kombinationen (Presets)
-    ========================================================= */
-
-    /* PRESETS:BEGIN (generiert aus catalog.json – nicht von Hand ändern) */
-    const PRESETS = [
-      {
-        "id": "starter",
-        "badge": "Schneller Einstieg",
-        "name": "Sichtbarkeits-Start",
-        "tagline": "Der kompakte Einstieg: gesehen werden, wo die Branche liest.",
-        "items": {
-          "fachartikel": 1,
-          "newsletter": 3,
-          "sponsored-post": 5
-        }
-      },
-      {
-        "id": "authority",
-        "badge": "Meistgewählt",
-        "featured": true,
-        "name": "Thought-Leader-Paket",
-        "tagline": "Ihr Kopf und Ihr Thema werden in der Branche verankert.",
-        "items": {
-          "podcast-episode": 1,
-          "interview": 1,
-          "fachartikel": 2,
-          "linkedin-service": 6
-        }
-      },
-      {
-        "id": "market",
-        "badge": "Maximale Präsenz",
-        "name": "Marktführer-Paket",
-        "tagline": "Volle Sichtbarkeit über alle Kanäle – ein Quartal lang.",
-        "items": {
-          "quartalssponsoring": 1,
-          "newsletter": 3,
-          "banner-app": 3,
-          "casestudy": 1
-        }
-      }
-    ];
-    /* PRESETS:END */
-
-    function presetTotal(preset) {
-      let total = 0;
-      for (const [id, qty] of Object.entries(preset.items)) {
-        const item = itemById(id);
-        if (item && !item.request) total += itemTotal(item, qty);
-      }
-      return total;
-    }
-
-    function hydratePresets() {
-      for (const preset of PRESETS) {
-        const card = document.querySelector('.preset-card[data-preset="' + preset.id + '"]');
-        if (!card) continue;
-
-        /* Preis aus dem Katalog nachrechnen, damit statisches HTML
-           und Einzelpreise nie auseinanderlaufen */
-        const price = card.querySelector(".preset-price");
-        if (price) {
-          price.innerHTML = fmt.format(presetTotal(preset)) + "<span>gesamt netto</span>";
-        }
-
-        card.querySelector("button").addEventListener("click", () => {
-          applyPreset(preset);
         });
       }
-    }
 
-    function applyPreset(preset, opts) {
-      opts = opts || {};
-      for (const key of Object.keys(state)) delete state[key];
-      for (const [id, qty] of Object.entries(preset.items)) {
-        if (itemById(id)) state[id] = qty;
-      }
-      update();
-      showToast("„" + preset.name + "“ übernommen – passen Sie es beliebig an.");
-
-      if (opts.scrollTarget) {
-        const target = document.querySelector(opts.scrollTarget);
-        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
-        return;
-      }
-
-      const summary = document.getElementById("zusammenfassung");
-      if (summary && window.matchMedia("(min-width: 1081px)").matches) {
-        summary.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      }
-    }
-
-    /* Ziel-Chips im Hero: Preset übernehmen + zum Konfigurator scrollen */
-    document.querySelectorAll(".goal-chip").forEach((chip) => {
-      chip.addEventListener("click", () => {
-        const goal = chip.dataset.goal;
-        if (goal === "custom") {
-          const target = document.getElementById("konfigurator");
-          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
-          return;
-        }
-        const preset = PRESETS.find((p) => p.id === goal);
-        if (preset) applyPreset(preset, { scrollTarget: "#pakete" });
-      });
-    });
-
-    /* Freitext-Ziel im Hero: wird in die Anfrage übernommen,
-       bei erkennbarem Ziel wird das passende Startpaket geladen */
-    const goalForm = document.getElementById("goal-form");
-    if (goalForm) {
-      goalForm.addEventListener("submit", (ev) => {
-        ev.preventDefault();
-        const input = document.getElementById("goal-input");
-        const text = input.value.trim();
-
-        if (text) {
-          const msg = document.getElementById("f-message");
-          if (msg) {
-            const line = "Mein Ziel: " + text;
-            if (!msg.value.includes(line)) {
-              msg.value = msg.value ? msg.value + "\n" + line : line;
-            }
+      /* „In den Konfigurator“-Buttons in den Leistungs-/Podcast-Sektionen */
+      document.querySelectorAll("[data-add]").forEach((btn) => {
+        btn.addEventListener("click", (ev) => {
+          const item = itemById(btn.dataset.add);
+          if (!item) return;
+          ev.preventDefault();
+          if (!state[item.id]) {
+            state[item.id] = defaultValue(item);
+            update();
+            showToast(item.name + " in den Konfigurator übernommen.");
+          } else {
+            showToast(item.name + " ist bereits ausgewählt.");
           }
-        }
+          const card = document.querySelector('.offer-card[data-id="' + item.id + '"]');
+          (card || document.getElementById("konfigurator")).scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+      });
 
-        const t = text.toLowerCase();
-        let preset = null;
-        if (/sichtbar|bekannt|reichweit|einstieg|erste|klein|start/.test(t)) {
-          preset = PRESETS.find((p) => p.id === "starter");
-        } else if (/thought|leader|expert|autori|positionier|thema|wissen|vertrauen/.test(t)) {
-          preset = PRESETS.find((p) => p.id === "authority");
-        } else if (/maximal|marktf|überall|ueberall|sponsor|gross|groß|premium|voll/.test(t)) {
-          preset = PRESETS.find((p) => p.id === "market");
-        }
-
-        if (preset) {
-          applyPreset(preset, { scrollTarget: "#pakete" });
-          if (text) showToast("Passendes Startpaket geladen – Ihr Ziel geht mit in die Anfrage.");
-        } else {
-          if (text) showToast("Ihr Ziel wird in die Anfrage übernommen.");
-          const target = document.getElementById("konfigurator");
-          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
-        }
+      /* „Leistungsumfang im Detail“ öffnet den passenden Detailblock */
+      document.querySelectorAll("[data-open]").forEach((link) => {
+        link.addEventListener("click", (ev) => {
+          const det = document.getElementById(link.dataset.open);
+          if (!det) return;
+          ev.preventDefault();
+          det.open = true;
+          det.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
       });
     }
 
     /* =========================================================
        Interaktion
     ========================================================= */
-
     function toggleItem(id) {
       const item = itemById(id);
-      if (state[id]) {
-        delete state[id];
+      if (state[id]) delete state[id];
+      else state[id] = defaultValue(item);
+      update();
+    }
+
+    function stepItem(id, dim, delta) {
+      const item = itemById(id);
+      if (!state[id]) state[id] = defaultValue(item);
+      if (item.dims) {
+        const d = item.dims.find((x) => x.key === dim) || item.dims[0];
+        state[id][d.key] = Math.min(d.max, Math.max(d.min, state[id][d.key] + delta));
       } else {
-        state[id] = item.request ? true : 1;
-        /* Gegenseitig ausschließende Banner-Varianten */
-        if (item.excludes && state[item.excludes]) {
-          delete state[item.excludes];
-        }
+        state[id] = Math.min(item.max || 99, Math.max(1, state[id] + delta));
       }
       update();
     }
 
-    function stepItem(id, delta) {
-      const item = itemById(id);
-      if (!state[id]) return;
-      const next = Math.min(item.max || 99, Math.max(1, state[id] + delta));
-      state[id] = next;
-      update();
-    }
-
-    function removeItem(id) {
-      delete state[id];
-      update();
-    }
+    function removeItem(id) { delete state[id]; update(); }
 
     function resetAll() {
       for (const key of Object.keys(state)) delete state[key];
@@ -4748,121 +4420,38 @@
     }
 
     /* =========================================================
-       Rendering: Cards synchronisieren + Summary
+       Rendering: Karten synchronisieren + Zusammenfassung
     ========================================================= */
-
     function update() {
-      /* Cards */
       for (const item of CATALOG) {
         const card = document.querySelector('.offer-card[data-id="' + item.id + '"]');
         if (!card) continue;
         const selected = Boolean(state[item.id]);
         card.classList.toggle("is-selected", selected);
         card.querySelector(".offer-check").setAttribute("aria-checked", String(selected));
-
-        if (!item.request) {
-          const out = card.querySelector(".stepper output");
-          const qty = state[item.id] || 1;
-          out.textContent = qty + " " + (item.qtyLabel || "");
-          card.querySelector('[data-step="-1"]').disabled = qty <= 1;
-          card.querySelector('[data-step="1"]').disabled = qty >= (item.max || 99);
+        const val = state[item.id] || defaultValue(item);
+        if (item.dims) {
+          for (const d of item.dims) {
+            const st = card.querySelector('.stepper[data-dim="' + d.key + '"]');
+            if (!st) continue;
+            st.querySelector("output").textContent = dimWord(d, val[d.key]);
+            st.querySelector('[data-step="-1"]').disabled = val[d.key] <= d.min;
+            st.querySelector('[data-step="1"]').disabled = val[d.key] >= d.max;
+          }
+        } else {
+          const st = card.querySelector(".stepper");
+          if (st) {
+            st.querySelector("output").textContent = val + " " + (item.qtyLabel || "");
+            st.querySelector('[data-step="-1"]').disabled = val <= 1;
+            st.querySelector('[data-step="1"]').disabled = val >= (item.max || 99);
+          }
         }
       }
 
-      /* Summary */
       const list = document.getElementById("summary-list");
       const empty = document.getElementById("summary-empty");
       const totalBox = document.getElementById("summary-total");
       const totalValue = document.getElementById("total-value");
-      const savingsEl = document.getElementById("summary-savings");
-      const requestNote = document.getElementById("request-note");
-
-      list.innerHTML = "";
-      let total = 0;
-      let savings = 0;
-      let priced = 0;
-      let requests = 0;
-
-      for (const item of CATALOG) {
-        const val = state[item.id];
-        if (!val) continue;
-
-        const li = document.createElement("li");
-
-        if (item.request) {
-          requests++;
-          li.innerHTML =
-            '<span class="item-name">' + item.name + "</span>" +
-            '<span class="item-amount is-request">auf Anfrage</span>' +
-            '<span class="item-detail">' + item.format + "</span>";
-        } else {
-          priced++;
-          const qty = val;
-          const sum = itemTotal(item, qty);
-          total += sum;
-          savings += item.unit * qty - sum;
-          li.innerHTML =
-            '<span class="item-name">' + item.name + "</span>" +
-            '<span class="item-amount">' + fmt.format(sum) + "</span>" +
-            '<span class="item-detail">' + itemDetail(item, qty) + "</span>";
-        }
-
-        const remove = document.createElement("button");
-        remove.type = "button";
-        remove.className = "item-remove";
-        remove.textContent = "Entfernen";
-        remove.setAttribute("aria-label", item.name + " entfernen");
-        remove.addEventListener("click", () => removeItem(item.id));
-        li.appendChild(remove);
-
-        list.appendChild(li);
-      }
-
-      const any = priced + requests > 0;
-      empty.hidden = any;
-      totalBox.hidden = !any;
-      totalValue.textContent = fmt.format(total);
-
-      savingsEl.hidden = savings <= 0;
-      if (savings > 0) {
-        savingsEl.textContent = "Sie sparen " + fmt.format(savings) + " durch Mengenrabatt.";
-      }
-
-      requestNote.hidden = requests === 0;
-      if (requests > 0) {
-        requestNote.textContent =
-          requests + (requests === 1
-            ? " Baustein wird individuell kalkuliert."
-            : " Bausteine werden individuell kalkuliert.");
-      }
-
-      /* Recap am Formular */
-      renderRecap();
-
-      /* Mobile Bar */
-      const bar = document.getElementById("mobile-bar");
-      const count = priced + requests;
-      document.getElementById("bar-label").textContent =
-        count + (count === 1 ? " Leistung" : " Leistungen") +
-        (requests > 0 ? " · " + requests + "× auf Anfrage" : "");
-      document.getElementById("bar-total").textContent = fmt.format(total);
-      bar.setAttribute("aria-hidden", String(!any));
-      bar.style.display = any ? "" : "none";
-
-      saveState();
-    }
-
-    /* =========================================================
-       Recap am Formular
-    ========================================================= */
-
-    function renderRecap() {
-      const list = document.getElementById("recap-list");
-      const empty = document.getElementById("recap-empty");
-      const totalBox = document.getElementById("recap-total");
-      const totalValue = document.getElementById("recap-total-value");
-      if (!list) return;
-
       list.innerHTML = "";
       let total = 0;
       let count = 0;
@@ -4871,65 +4460,90 @@
         const val = state[item.id];
         if (!val) continue;
         count++;
-
+        const sum = itemTotal(item, val);
+        total += sum;
         const li = document.createElement("li");
-        if (item.request) {
-          li.innerHTML =
-            "<span>" + item.name + "</span>" +
-            '<span class="recap-price">auf Anfrage</span>';
-        } else {
-          const sum = itemTotal(item, val);
-          total += sum;
-          li.innerHTML =
-            "<span>" + item.name + " · " + val + " " + (item.qtyLabel || "×") + "</span>" +
-            '<span class="recap-price">' + fmt.format(sum) + "</span>";
-        }
+        li.innerHTML =
+          '<span class="item-name"></span>' +
+          '<span class="item-amount">' + fmt.format(sum) + "</span>" +
+          '<span class="item-detail"></span>';
+        li.querySelector(".item-name").textContent = item.name;
+        li.querySelector(".item-detail").textContent = itemDetail(item, val);
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "item-remove";
+        remove.textContent = "Entfernen";
+        remove.setAttribute("aria-label", item.name + " entfernen");
+        remove.addEventListener("click", () => removeItem(item.id));
+        li.appendChild(remove);
         list.appendChild(li);
       }
 
+      const any = count > 0;
+      empty.hidden = any;
+      totalBox.hidden = !any;
+      totalValue.textContent = fmt.format(total);
+
+      renderRecap();
+
+      const bar = document.getElementById("mobile-bar");
+      document.getElementById("bar-label").textContent = count + (count === 1 ? " Leistung" : " Leistungen");
+      document.getElementById("bar-total").textContent = fmt.format(total);
+      bar.hidden = !any;
+      bar.setAttribute("aria-hidden", String(!any));
+      document.body.classList.toggle("has-bar", any && window.innerWidth <= 980);
+
+      saveState();
+    }
+
+    function renderRecap() {
+      const list = document.getElementById("recap-list");
+      const empty = document.getElementById("recap-empty");
+      const totalBox = document.getElementById("recap-total");
+      const totalValue = document.getElementById("recap-total-value");
+      if (!list) return;
+      list.innerHTML = "";
+      let total = 0;
+      let count = 0;
+      for (const item of CATALOG) {
+        const val = state[item.id];
+        if (!val) continue;
+        count++;
+        const sum = itemTotal(item, val);
+        total += sum;
+        const li = document.createElement("li");
+        const name = document.createElement("span");
+        name.textContent = item.name + " · " + itemDetail(item, val);
+        const price = document.createElement("span");
+        price.className = "recap-price";
+        price.textContent = fmt.format(sum);
+        li.append(name, price);
+        list.appendChild(li);
+      }
       empty.hidden = count > 0;
       totalBox.hidden = count === 0;
       totalValue.textContent = fmt.format(total);
     }
 
-    /* =========================================================
-       Konfiguration als Text
-    ========================================================= */
-
     function configAsText() {
       const lines = [];
       let total = 0;
-      let requests = 0;
-
       for (const item of CATALOG) {
         const val = state[item.id];
         if (!val) continue;
-        if (item.request) {
-          requests++;
-          lines.push("- " + item.name + " (Preis auf Anfrage)");
-        } else {
-          const sum = itemTotal(item, val);
-          total += sum;
-          lines.push("- " + item.name + " · " + itemDetail(item, val) + " · " + fmt.format(sum));
-        }
+        const sum = itemTotal(item, val);
+        total += sum;
+        lines.push("- " + item.name + " · " + itemDetail(item, val) + " · " + fmt.format(sum));
       }
-
-      if (lines.length === 0) {
-        return "Noch keine Leistungen ausgewählt.";
-      }
-
+      if (lines.length === 0) return "Noch keine Leistungen ausgewählt.";
       lines.push("");
       lines.push("Zwischensumme (netto, zzgl. USt.): " + fmt.format(total));
-      if (requests > 0) {
-        lines.push("Zzgl. " + requests + " Baustein(e) auf Anfrage.");
-      }
       return lines.join("\n");
     }
 
     /* =========================================================
-       Toast
+       Toast, Aktionen, Formular
     ========================================================= */
-
     let toastTimer = null;
     function showToast(msg) {
       const toast = document.getElementById("toast");
@@ -4939,48 +4553,32 @@
       toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 2600);
     }
 
-    /* =========================================================
-       Aktionen
-    ========================================================= */
-
     document.getElementById("copy-config").addEventListener("click", async () => {
-      const text = "Meine VTM-Konfiguration\n\n" + configAsText();
+      const text = "Meine Konfiguration (" + SITE_SOURCE + ")\n\n" + configAsText();
       try {
         await navigator.clipboard.writeText(text);
         showToast("Konfiguration in die Zwischenablage kopiert.");
       } catch (e) {
-        showToast("Kopieren nicht möglich – bitte manuell markieren.");
+        showToast("Kopieren nicht möglich, bitte manuell markieren.");
       }
     });
 
     document.getElementById("reset-config").addEventListener("click", resetAll);
 
     function buildMailto(name, company, email, message) {
-      const subject = "Anfrage VTM Leistungspaket – " + company;
+      const subject = "Anfrage Leistungspaket · " + company;
       const body =
-        "Guten Tag Herr Badarne,\n\n" +
-        "über die VTM Angebotsplattform habe ich folgende Leistungen zusammengestellt:\n\n" +
-        configAsText() +
-        "\n\n" +
+        MAIL_GREETING + "\n\n" + MAIL_INTRO + "\n\n" + configAsText() + "\n\n" +
         (message ? "Anmerkungen:\n" + message + "\n\n" : "") +
-        "Kontakt:\n" +
-        name + "\n" +
-        company + "\n" +
-        email + "\n";
-
-      return (
-        "mailto:" + CONTACT_EMAIL +
-        "?subject=" + encodeURIComponent(subject) +
-        "&body=" + encodeURIComponent(body)
-      );
+        "Kontakt:\n" + name + "\n" + company + "\n" + email + "\n";
+      return "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     }
 
     function showFormError(mailtoUrl) {
       const errBox = document.getElementById("form-error");
       errBox.hidden = false;
       errBox.innerHTML =
-        "Die Anfrage konnte gerade nicht übertragen werden. " +
-        "Bitte versuchen Sie es erneut oder senden Sie Ihre Konfiguration " +
+        "Die Anfrage konnte gerade nicht übertragen werden. Bitte versuchen Sie es erneut oder senden Sie Ihre Konfiguration " +
         '<a href="' + mailtoUrl + '">direkt per E-Mail</a>.';
     }
 
@@ -4995,22 +4593,15 @@
       ev.preventDefault();
       const form = ev.target;
       if (!form.reportValidity()) return;
-
-      /* Honeypot: von Bots ausgefüllt → still verwerfen */
-      if (form.elements._gotcha.value) {
-        showFormSuccess();
-        return;
-      }
+      if (form.elements._gotcha.value) { showFormSuccess(); return; }
 
       const name = form.elements.name.value.trim();
       const company = form.elements.company.value.trim();
       const email = form.elements.email.value.trim();
       const message = form.elements.message.value.trim();
       const mailtoUrl = buildMailto(name, company, email, message);
-
       document.getElementById("form-error").hidden = true;
 
-      /* Ohne konfigurierten Endpoint: Fallback auf E-Mail-Programm */
       if (!FORM_ENDPOINT) {
         window.location.href = mailtoUrl;
         showToast("Ihr E-Mail-Programm öffnet sich mit der Anfrage.");
@@ -5021,14 +4612,10 @@
       const btnLabel = btn.textContent;
       btn.classList.add("is-loading");
       btn.textContent = "Wird gesendet …";
-
       try {
         const res = await fetch(FORM_ENDPOINT, {
           method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            "Accept": "application/json"
-          },
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
           body: JSON.stringify({
             name: name,
             company: company,
@@ -5036,11 +4623,10 @@
             _replyto: email,
             message: message,
             konfiguration: configAsText(),
-            quelle: "Insurance Monday",
-            _subject: "[IM Angebotsplattform] Anfrage von " + company
+            quelle: SITE_SOURCE,
+            _subject: SUBJECT_PREFIX + " Anfrage von " + company
           })
         });
-
         if (!res.ok) throw new Error("HTTP " + res.status);
         showFormSuccess();
       } catch (e) {
@@ -5158,7 +4744,6 @@
     }
 
     hydrateCards();
-    hydratePresets();
     loadState();
     update();
   </script>
@@ -5207,19 +4792,6 @@
         gsap.from(h.querySelectorAll(".word-wrap > span"), {
           yPercent: 110, duration: 0.7, stagger: 0.06, ease: "power3.out",
           scrollTrigger: { trigger: h, start: "top 85%" }
-        });
-      });
-
-      /* 4. Jahresprogramme: Karten dimmen, wenn die nächste sie überdeckt */
-      const stackCards = gsap.utils.toArray(".stack-wrap .stack-card");
-      stackCards.forEach((card, i) => {
-        if (i === stackCards.length - 1) return;
-        gsap.to(card, {
-          scale: 0.94, opacity: 0.55, ease: "none",
-          scrollTrigger: {
-            trigger: stackCards[i + 1],
-            start: "top bottom", end: "top top", scrub: true
-          }
         });
       });
 
